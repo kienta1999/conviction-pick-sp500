@@ -1,0 +1,108 @@
+> Run by: Muse Spark (Muse Spark 1.3) — full panel
+
+# Research Batch 4 — NEM / CSCO / DECK — Dip panel, run 2026-11-28
+
+Screen snapshot (2026-11-28, `output/dip/shortlist_2026-11-28.json`): all three trade below the 200-day SMA and off their 52-week highs. NEM composite 0.529, fwd PE 10.8, −20.5% off high, −3.7% vs SMA200, rev +19.3% TTM, op margin 55.6%, ROE 27.3%, net debt/EBITDA −0.18, analyst upside +25.2%, next earnings 2027-02-18. CSCO composite 0.458, fwd PE 16.0, −24.8% off high, −5.2% vs SMA200, rev +13.8% TTM, op margin 27.2%, ROE 30.4%, net debt/EBITDA 0.75, analyst upside +33.0%, next earnings 2027-02-10. DECK composite 0.343, fwd PE 10.6, −28.1% off high, −10.5% vs SMA200, rev +5.1% TTM, op margin 23.6%, ROE 44.3%, net debt/EBITDA −0.48, analyst upside +11.6%, next earnings 2027-01-28. Sources below are primary (company releases/10-Q) and reputable press, dated where stated; "not found" marks figures not verified in this pass.
+
+---
+
+## 1. NEM — Newmont Corporation (gold mining)
+
+### 1. Why it's down — temporary vs permanent
+Gold, not Newmont, is the driver. Spot gold fell to ~$3,550–3,575/oz by 26–27 Nov 2026, ~12% in November and ~19% YTD from a January peak above $5,589/oz (Finnhub/SKN, 27 Nov 2026); it briefly pierced $3,500 to ~$3,427–3,456, a 15-month low. Cause: hawkish Fed — Oct Core PCE 3.3% YoY, Q3 GDP revised to 4.3%, jobless claims 189k — pushed Dec 8–9 FOMC hike odds to ~95–99%, DXY to ~103.8–104.2 (22-month highs) and 10y yields to ~4.8–4.9%. NEM fell ~13% in 30 days to ~$94.68 and ~28% in 3 months from ~$132 in late August (Tickeron, ~20 Nov 2026). Company-specific news was actually good: Q3 2026 (reported 22 Oct 2026) was a record — adj. EPS $2.20 vs $2.11 consensus, revenue $6.363bn vs $6.278bn, realised gold $4,317/oz, AISC $1,454/oz. The stock fell 4.6% the next day anyway, and Freedom Broker cut Buy→Hold, $130→$116, citing cost inflation at Australian mines and risk at Lihir/Cadia (Webull/Benzinga, 24 Oct 2026). The forward-looking sting: Q4 AISC guided ~$1,900/oz (sustaining-capex timing, lower co-product credits, fuel/oil — Brent hit a 6-month high $116.72) — at gold ~$4,000 that cuts the per-ounce margin ~27% vs Q3 (FXStreet, 26 Oct 2026). Operating leverage cuts both ways: at $3,500 gold and $1,900 costs the margin is ~44% below Q3.
+**Verdict: TEMPORARY (cyclical/macro).** No lost moat, no demand destruction — gold demand/central-bank buying (321t in Q3, per SKN) is intact; the drawdown is a Fed/real-yield repricing of the metal plus a Q4 cost spike. Permanent only if gold settles structurally below ~$3,000–3,500 while costs stay ~$1,900.
+
+### 2. Moat / AI-irreplaceability — 8/10
+Moat is geology + scale + capital intensity, not technology: world's largest gold producer, diversified long-life assets (Nevada Gold Mines JV, Cadia, Lihir, Peñasquito, Red Chris), reserves that cannot be replicated quickly and permits that take a decade. AI cannot mine gold, synthesise it economically, or substitute it as a central-bank reserve / jewellery / haven asset. The vulnerability is not AI but price-taking: Newmont has zero pricing power over gold — it is a pure spread business (price minus AISC). Score 8, not 10, for that price-taking, plus jurisdictional/operational risk (Cadia seismic event, Lihir maintenance cut Q3 output to 1.30 Moz from 1.42 Moz YoY).
+
+### 3. Rebound catalyst
+(a) Fed turn: any Dec 8–9 FOMC dovish surprise, softer PCE/NFP (30 Nov–4 Dec data) or DXY/real-yield rollover re-rates gold and, via operating leverage, NEM faster. (b) Q4 production: guided 1.4 Moz, the year's highest quarter, with full-year 5.3 Moz on track; management expects production to resume growing in 2027 after a 2026 trough (Q3 release, 22 Oct 2026). (c) Q4 2026 results / FY2027 guidance, next earnings 2027-02-18 (screen). (d) Capital return: $2.8bn still authorised under the $6.0bn buyback (see §4). Timing: macro-dependent, weeks-to-quarters; no company-specific product launch to force it.
+
+### 4. Balance-sheet survival
+Fortress. Ended Q3 (30 Sep 2026) with $8.8bn cash, $12.8bn total liquidity, net cash $3.2bn — above the top of its $1bn ± $2bn net-cash target — before the ~$1.95bn Nevada Gold Mines JV amendment payment due in Q4 (Newmont release/Nasdaq call summary, 22 Oct 2026). Q3 operating cash flow $2.8bn, FCF $1.9bn in the quarter alone; 9M 2026 FCF $7.3bn, ≈ all of 2025. No distress or dilution risk at any plausible gold price above ~$2,500/oz; the risk is earnings, not survival.
+
+### 5. Margin of safety / valuation
+Fwd PE 10.8 (screen) / ~11.6 forward per FinanceCharts, 25 Nov 2026 (TTM PE 11.80, price $101.44, TTM EPS $8.60). That looks cheap vs the S&P and vs sector median ~18, but P/E history is treacherous for miners: FinanceCharts 3y/5y averages (4.2x/2.2x) are distorted by loss years, while Wisesheets puts the 10y average at 25.6x and the current 12.5x ~51% below it — the two series disagree because of N/M loss years, so do not anchor on either. Peer TTM P/E (FinanceCharts, Nov 2026): Agnico Eagle 13.2–14.1x, Barrick 8.8–9.3x, Kinross 7.0–7.4x, Gold Fields 8.5–9.1x — NEM sits mid-pack, not a peer bargain. The honest valuation is margin-based: at $3,550 gold and ~$1,520 FY AISC the spread is still ~$2,000/oz, enormously profitable by historical standards; at $3,000 it compresses hard. Analyst mean target implies +25.2% (screen). **Genuinely cheap only if gold holds ≥ ~$3,500; the low P/E is a peak-earnings multiple — the classic miner trap if gold keeps falling.**
+
+### 6. Category position
+Still #1: world's largest gold producer by output and market value (Tickeron). No share loss — Q3 output dip was planned maintenance (Lihir) and the Cadia seismic event, not competitive loss. Pricing power: none over gold, but lowest-quartile AISC among majors gives it the best margin resilience in the group.
+
+### 7. Value-trap risk
+The bear case is simple and live: gold is in a Fed-driven downtrend (hike priced Dec, more tightening discussed into early 2027; Gov. Waller even floated +50bp), and every $100/oz of gold is ~$500m+ of annual pre-tax profit at 5.3 Moz. If gold breaks $3,400–3,500 and stays there while AISC stays ~$1,900 in Q4 and oil stays high, the record earnings that justify the 11x P/E evaporate and the multiple re-rates up on falling E, not down on price. Also: Q4 AISC spike shows cost guidance can move against holders even when gold is flat.
+
+### 8. Rebound score: 7/10
+**Verdict: A leveraged, well-funded bet on gold stabilising above ~$3,500 — the cheapest-quality way to play a Fed pivot, but a falling knife while the Fed is still hiking.**
+
+---
+
+## 2. CSCO — Cisco Systems (networking / security / observability)
+
+### 1. Why it's down — temporary vs permanent
+A valuation/margin story, not a demand collapse — the stock ran ~47% YTD to a $130.4 high (first time above its dot-com peak in 20+ years) on AI expectations, then sold off on successive beat-and-falls. Q4 FY2026 (12 Aug 2026): revenue $17.3bn +18%, non-GAAP EPS $1.22, FY2026 revenue $63.3bn +12%, AI orders $4bn in Q4 / $9.3bn in FY2026 — and the stock fell ~9% (AInvest, Aug 2026). Q1 FY2027 (12 Nov 2026): revenue $18.5bn +24% (fastest in 15+ years), non-GAAP EPS $1.40 +40%, FY2027 guidance raised to $74.8–75.8bn (from $72.2–73.4bn) and the hyperscaler AI revenue target raised $7.5bn→$9bn — and the stock fell 6.2% to $95.64 on 13 Nov, ~$25bn of value (Fair Price Index, 16 Nov 2026). Three reasons the market gave: (i) non-GAAP gross margin fell to 65.6% from 68.1% (product GM −3.5pts to 63.7%) as lower-margin AI hardware and memory costs grew; (ii) non-hyperscaler orders grew 14% vs 25% in Q4 — the core franchise is decelerating while AI booms; (iii) Q2 guidance $18.0–18.2bn is below the quarter just reported — momentum peaking, not rolling over. It has now beaten on both lines five straight quarters and fallen after three of the last four reports.
+**Verdict: TEMPORARY (sentiment / multiple compression + margin-mix digestion).** Demand, orders and guidance are all rising; the impairment would only become permanent if AI networking commoditises (see §2/§7) or hyperscaler orders fail to convert to recognised, margin-accretive revenue.
+
+### 2. Moat / AI-irreplaceability — 7/10
+Moat: installed-base switching costs and certification lock-in in enterprise/campus networking (still the #1 enterprise networking vendor), the Silicon One ASIC platform, and the $28bn Splunk acquisition (closed Mar 2024) making it one of the largest security/observability software companies — networking telemetry feeding Splunk SIEM is a genuine cross-sell moat. AI is a tailwind, not a threat, to Cisco's core: AI clusters need more, faster networking (Ethernet fabrics). The disruption threat is concrete and named in Cisco's own FY2026 10-K risk factors: hyperscalers can design their own networking gear/semiconductors or buy direct from contract manufacturers, and white-box SONiC + Broadcom Tomahawk merchant silicon offers a disaggregated alternative to Cisco's integrated model; Arista holds the primary hyperscaler AI-switching design wins. Score 7: dominant in enterprise, a challenger — not the leader — inside the hyperscaler AI fabric, where the growth is.
+
+### 3. Rebound catalyst
+(a) AI revenue recognition: $9bn FY2027 hyperscaler AI revenue target (12% of sales vs 6% in FY2026) converting from the $9.3bn FY2026 order book — Q2 FY2027 earnings 2027-02-10 is the next checkpoint; (b) margin proof: non-GAAP operating margin already hit a record 37.8% in Q1 FY2027 (opex +2% on revenue +24%) despite gross-margin pressure, with full-year ~36% expected vs 34.8% in FY2026 — if product GM stabilises, the "low-margin AI hardware" fear fades; (c) buyback/dividend floor (see §4); (d) sentiment reset: the stock has now fallen after three of four beats, so the bar for a positive reaction is low — a clean Q2 beat without a GM disappointment could re-rate it. Timing: Feb 2027 earnings is the main near-term trigger; AI-order conversion plays out through FY2027 (ends Jul 2027).
+
+### 4. Balance-sheet survival
+Strong, no survival question. At 24 Oct 2026: cash + investments $15.8bn, total debt $29.8bn (short-term $10.4bn + long-term $19.4bn), net debt ~$14.0bn (Q1 FY2027 release, 12 Nov 2026) — net debt/EBITDA 0.75 per screen. Q1 operating cash flow $4.4bn (+36%), FCF $3.9bn (+33%), 20.8% of revenue. Returned $3.7bn in Q1 (dividends $1.7bn at $0.42/qtr + $2.0bn buybacks at $112.38 avg — 17% above the 13 Nov close), $6.1bn authorisation remaining. Caveat: distributions absorbed ~95% of FCF in Q1, and SBC ($911m in Q1) neutralised ~46% of gross buybacks; goodwill $59.5bn exceeds book equity $51.6bn (Splunk), so an impairment — not a liquidity event — is the balance-sheet risk to watch.
+
+### 5. Margin of safety / valuation
+Fwd PE 16.0 (screen); ~18.1x forward / 21.6x EV/EBITDA per AllWallSt (Nov 2026, price ~$102), FCF yield ~2.8% — thin for a hardware-heavy business when the 10y is ~4.8–4.9%. Historical context: Cisco spent a decade as a range-bound ~15–20x dividend stock before the 2026 AI re-rating to >25x at the June peak ($130.37 intraday, early Jun 2026); the dip has brought it back toward its pre-AI range, not below it. Fair Price Index (16 Nov 2026) put fair value at $96.23 vs $95.64 price — fairly valued, not cheap — while Wall Street's $135 median target sat 41% higher; the screen's +33.0% upside sits between the two and depends on which price/target vintage is used. **Not genuinely cheap: the dip removed the AI premium, but at 16–18x forward with a ~2.8% FCF yield it is fairly priced for a mid-teens grower, and cheap only if the $9bn AI target converts at acceptable margins.**
+
+### 6. Category position
+Still #1 in enterprise/campus networking with pricing power there (record orders, RPO $46.2bn +8%, deferred revenue $30.1bn +7%), and a top-5 security vendor post-Splunk — but Security revenue was flat YoY in Q3 FY2026 and Splunk cross-sell ARR acceleration is not yet measurable, while Palo Alto, Fortinet, CrowdStrike and Zscaler grow faster. In hyperscaler AI switching it is #2 behind Arista. The dip is not share loss in the core; it is the market doubting the AI-fabric share and margin.
+
+### 7. Value-trap risk
+The bear case: Cisco becomes the "AI picks-and-shovels" value trap — it books $9bn of low-margin hardware revenue, gross margin grinds down, hyperscalers insource with white-box/SONiC or shift share to Arista/Broadcom, Splunk never accelerates (goodwill impairment risk), and the stock re-rates back to a 13–15x ex-growth hardware multiple while management keeps buying back stock at $112 when it trades at $95. The repeated beat-and-fall pattern is the market already pricing this; another GM miss in Feb 2027 would confirm it.
+
+### 8. Rebound score: 6/10
+**Verdict: A real AI order book at a fair price — the rebound needs margin proof in February, not more orders.**
+
+**Earnings-quality flag — CSCO [INVENTORY_BUILD]:** Inventory $6.38bn at 24 Oct 2026 vs $3.40bn a year earlier (+88%; $5.69bn at 25 Jul 2026), and inventory purchase commitments $17.17bn vs $7.60bn in the FY2026 10-K, explicitly tied to Cisco Silicon One products and memory for hyperscaler AI; inventories absorbed $686m of operating cash flow in Q1 FY2027 (SEC-API/10-Q analysis, Nov 2026). **One-line verdict: largely benign — a deliberate pre-build against a $9.3bn AI order book and named optics supply constraints, not channel stuffing — but it converts to a trap if hyperscaler AI capex pauses and the $17bn of commitments becomes excess stock; watch inventory turns and Q2 AI revenue recognition.**
+
+---
+
+## 3. DECK — Deckers Outdoor (HOKA / UGG / Teva)
+
+### 1. Why it's down — temporary vs permanent
+A demand deceleration + guidance cut, the most company-specific drawdown of the three. Shares lost ~30% between late July and mid-September 2026, set a 52-week low of $77.20 on 30 Sep, and fell a further ~5% to $81.01 on 23 Oct after Q2 FY2027 (reported 22 Oct 2026): revenue $1.481bn +3.5% missed the $1.51bn consensus and management's own ~5% guide; HOKA +6.8% (below its high-single-digit guide; DTC only ~+4% vs +17% in Q1), UGG +3.5% but UGG DTC −~8%; comparable DTC sales −6.4%; heavier US discounting hurt online sales. Management then cut FY2027 revenue to $5.700–5.725bn from $5.86–5.91bn (reaffirmed only one quarter earlier), HOKA to high-single-digit from low-double-digit growth, UGG to low-single-digit from mid-single-digit — and admitted several calendar-2026 HOKA franchise updates (Transport, Kawana, Solimar) "failed to resonate" and HOKA is losing share below the $120 price point (Finviz/Earnings Whispers; Filecrux, Oct 2026). The EPS beat was cosmetic: GAAP EPS $2.31 (+27%) included ~$0.28 from $46m of IEEPA tariff refunds (Supreme Court struck down IEEPA tariffs, Feb 2026); ex-refunds EPS was $2.03, and ex-refunds FY2027 EPS guidance $7.28–7.43 is slightly *below* the prior $7.35–7.50. Add the longer arc: HOKA grew 15.9% in FY2026 and the stock was priced for that; high-single-digit is a regime change, not a blip.
+**Verdict: MIXED, leaning TEMPORARY-CYCLICAL with a real franchise question.** The consumer/discounting headwind and the tariff noise are transitory; HOKA losing share sub-$120 and franchise updates missing is a product-cycle problem that is fixable (new launches) but not yet fixed — permanent only if the 2027 pipeline also misses and HOKA's premium-running halo fades like a fad cycle.
+
+### 2. Moat / AI-irreplaceability — 6/10
+Moat is brand + product design, the weakest of the three moats here: HOKA's maximalist cushioning and UGG's sheepskin-boot identity command premium prices and loyal repeat buyers, with DTC (brand-controlled) distribution and international momentum (international +9%, wholesale +5.5% in Q2). AI cannot design taste, fit or brand heat, and cannot substitute a shoe — but it also cannot protect Deckers: footwear has low switching costs, no network effects, no patents that matter, and fashion cycles turn fast (the failed Transport/Kawana/Solimar updates prove it). Competition is direct and well-funded: Nike, On, Brooks, New Balance in running; UGG faces every shearling-boot imitator. Score 6: a genuine brand moat, but a fashion moat — durable while the product resonates, fragile when it doesn't.
+
+### 3. Rebound catalyst
+Back-end loaded, all product: Bondi 10 launches January 2027, Mach 8 and the $115 FlyPace and $325 Bondi Ultra X follow, Mach Pro bookings are already described as strong, and management says the second summer of 2027 and fall should look better; a heavy 2027 HOKA pipeline plus an external review of marketing deployment (Finviz, Oct 2026). Near-term checkpoints: the December quarter — UGG's peak, which management wants to be its largest ever, guided EPS $3.52–3.60 (incl. ~$0.24 refunds) — reported at next earnings 2027-01-28 (screen), and Q4 FY2027 (Mar 2027) acceleration, which the full-year HOKA target depends on (Q3 guidance is only low-single-digit growth). Buybacks ($1bn planned in FY2027) provide a floor meanwhile. Timing: Jan 2027 earnings for the holiday read; real product proof is H1 2027.
+
+### 4. Balance-sheet survival
+Impeccable. At 30 Sep 2026: cash $1.210bn (vs $1.414bn a year earlier), no outstanding borrowings, $500m revolver with ~$499.4m unused (Business Wire release, 22 Oct 2026; Zacks, Nov 2026). FY2026 FCF was >$1bn. H1 FY2027 buybacks $637.5m (6.5m shares at $98.77 avg — above the current price), $4.4bn authorisation remaining. Zero survival risk; the only cost of the drawdown is buybacks executed above today's price.
+
+### 5. Margin of safety / valuation
+Fwd PE 10.6 (screen); ~11x forward per Seeking Alpha, 27 Nov 2026. That is cheap vs Deckers' own history — a stock that traded at 20–30x during the HOKA hyper-growth years — and vs footwear peers at similar growth, but the multiple has compressed *because* growth compressed (FY2027 revenue +~4% vs +9.8% in FY2026). Gross margin is actually improving (FY2027 guide ~58.5% vs 56.5% prior; operating margin ~23% vs 21.5% prior), so the cheapness is not a margin collapse — it is a growth de-rating. Analyst mean target implies only +11.6% (screen), and the 26-analyst consensus is Hold (11 Holds, 4 Sells, per MarketBeat via TradingView, Oct 2026) — the Street does not see a big re-rating without product proof. **Genuinely cheap on earnings, but the earnings are flattered by $0.52 of tariff refunds in FY2027 guidance; ex-refunds the P/E is closer to ~12x on a lower growth rate — fairly cheap, not a screaming bargain.**
+
+### 6. Category position
+Still a leader, but no longer unchallenged. HOKA remains a top premium-running brand and UGG the #1 shearling-boot brand, with wholesale sell-in healthy (+9% HOKA wholesale) and international growing — the weakness is concentrated in US DTC and the sub-$120 running segment, where management concedes share loss. The dip is partly a share signal (sub-$120, DTC) and partly a consumer/discounting signal — not a collapse of the franchise.
+
+### 7. Value-trap risk
+The bear case: HOKA was a pandemic-era running boom that is normalising into a mid-single-digit grower while Nike/On/Brooks take the entry price point; UGG is a fashion cycle one cold winter away from a reset; the 2027 launches (Bondi 10, Mach 8) land flat like Transport/Kawana/Solimar; DTC comps stay negative; and the tariff-refund EPS cushion ($0.52 in FY2027) disappears in FY2028, exposing flat underlying EPS at a 10–11x multiple that then looks fair, not cheap. A weak December quarter (reported 28 Jan 2027) would confirm the trap.
+
+### 8. Rebound score: 5/10
+**Verdict: Debt-free and cheap, but the rebound is a product bet on January's Bondi 10 — buy the dip only if you believe HOKA's pipeline, not the P/E.**
+
+**Earnings-quality flag — DECK [RECEIVABLES_OUTRUN]:** Trade receivables $675.2m at 30 Sep 2026 vs $538.8m a year earlier (+25.3%) while Q2 sales grew only +3.5% (Business Wire balance sheet, 22 Oct 2026); receivables also jumped from $319.0m at 31 Mar 2026. **One-line verdict: mostly seasonal — wholesale sell-in ahead of the Dec holiday quarter always spikes September receivables (payables rose in parallel, $647.9m vs $590.3m YoY, and inventory rose only +3.0%, below sales growth) — but the YoY outrun is real and the test is Q3 cash conversion: if receivables do not collapse after the holiday quarter, it is channel stuffing, not seasonality.**
+
+---
+
+## Batch summary
+
+| Ticker | Drawdown cause | Verdict | Moat / AI score | Rebound score |
+|---|---|---|---|---|
+| NEM | Gold/Fed repricing + Q4 cost spike; record Q3 ignored | Temporary (macro) | 8/10 | 7/10 |
+| CSCO | AI-premium unwind + GM-mix fear after beats | Temporary (sentiment/margin) | 7/10 | 6/10 |
+| DECK | HOKA/UGG demand deceleration + guidance cut; EPS flattered by tariff refunds | Mixed — product-cycle question | 6/10 | 5/10 |
+
+Ranking on this dossier alone: NEM > CSCO > DECK. NEM is the cleanest dip (fortress balance sheet, #1 position, macro — not company — cause) but is a gold-price bet, not a stock-picking bet; CSCO has the strongest fundamentals and the weakest valuation case; DECK is the cheapest and the most fragile, with the rebound gated on unproven 2027 product. Key dates: NEM Q4/FY2026 earnings 2027-02-18; CSCO Q2 FY2027 earnings 2027-02-10; DECK Q3 FY2027 (holiday quarter) earnings 2027-01-28; FOMC Dec 8–9, 2026 (gold/NEM trigger). Figures not verified in this pass are marked "not found" — none material to the verdicts above; the main valuation caveat is that NEM's P/E history is distorted by loss years (see §NEM-5) and CSCO's analyst upside varies by vintage (+33.0% screen vs +41% FPI median, 16 Nov 2026).
