@@ -1,0 +1,454 @@
+ticker,security,gics_sector,gics_sub_industry,stage,reason
+META,Meta Platforms,Communication Services,Interactive Media & Services,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+CSCO,Cisco,Information Technology,Communications Equipment,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+ORCL,Oracle Corporation,Information Technology,Application Software,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+INTC,Intel,Information Technology,Semiconductors,1 profitable,netIncomeToCommon=-1.203e+10; profitMargins=-0.2009
+RTX,RTX Corporation,Industrials,Aerospace & Defense,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+CAT,Caterpillar Inc.,Industrials,Construction Machinery & Heavy Transportation Equipment,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+IBM,IBM,Information Technology,IT Consulting & Other Services,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+CRWD,CrowdStrike,Information Technology,Systems Software,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+GILD,Gilead Sciences,Health Care,Biotechnology,1 profitable,netIncomeToCommon=-3.862e+09; profitMargins=-0.1246
+MCD,McDonald's,Consumer Discretionary,Restaurants,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+APH,Amphenol,Information Technology,Electronic Components,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+BLK,BlackRock,Financials,Asset Management & Custody Banks,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+NEE,NextEra Energy,Utilities,Multi-Utilities,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+DHR,Danaher Corporation,Health Care,Life Sciences Tools & Services,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+SPGI,S&P Global,Financials,Financial Exchanges & Data,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+MRVL,Marvell Technology,Information Technology,Semiconductors,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+ADP,Automatic Data Processing,Industrials,Human Resource & Employment Services,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+MCK,McKesson,Health Care,Health Care Distributors,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+SBUX,Starbucks,Consumer Discretionary,Restaurants,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+MDT,Medtronic,Health Care,Health Care Equipment,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+CVS,CVS Health,Health Care,Health Care Services,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+NOW,ServiceNow,Information Technology,Systems Software,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+MRNA,Moderna,Health Care,Biotechnology,1 profitable,netIncomeToCommon=-2.789e+09; profitMargins=-1.105
+EMR,Emerson Electric,Industrials,Electrical Components & Equipment,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+PNC,PNC Financial Services,Financials,Diversified Banks,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+TRV,Travelers Companies (The),Financials,Property & Casualty Insurance,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+MNST,Monster Beverage,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+APO,Apollo Global Management,Financials,Asset Management & Custody Banks,1 profitable,netIncomeToCommon=-8.51e+08; profitMargins=-0.0301
+HON,Honeywell Technologies,Industrials,Industrial Conglomerates,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+CI,Cigna,Health Care,Health Care Services,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+DDOG,Datadog,Information Technology,Application Software,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+HONA,Honeywell Aerospace,Industrials,Aerospace & Defense,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+ETR,Entergy,Utilities,Electric Utilities,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+VMRK,Vivmark Residential,Real Estate,Multi-Family Residential REITs,1 profitable,netIncomeToCommon=-8.932e+07; profitMargins=-0.02538
+EBAY,eBay Inc.,Consumer Discretionary,Broadline Retail,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+F,Ford Motor Company,Consumer Discretionary,Automobile Manufacturers,1 profitable,netIncomeToCommon=-7.794e+09; profitMargins=-0.04169
+ROP,Roper Technologies,Information Technology,Electronic Equipment & Instruments,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+KEYS,Keysight Technologies,Information Technology,Electronic Equipment & Instruments,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+FITB,Fifth Third Bancorp,Financials,Regional Banks,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+LITE,Lumentum,Information Technology,Communications Equipment,1 profitable,netIncomeToCommon=-6.579e+09; profitMargins=-1.758
+STT,State Street Corporation,Financials,Asset Management & Custody Banks,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+CARR,Carrier Global,Industrials,Building Products,1 profitable,netIncomeToCommon=-1.826e+09; profitMargins=-0.07902
+ROK,Rockwell Automation,Industrials,Electrical Components & Equipment,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+TTWO,Take-Two Interactive,Communication Services,Interactive Home Entertainment,1 profitable,netIncomeToCommon=-2.405e+08; profitMargins=-0.03752
+LYV,Live Nation Entertainment,Communication Services,Movies & Entertainment,1 profitable,netIncomeToCommon=-2.44e+07; profitMargins=0.00542
+VST,Vistra Corp.,Utilities,Electric Utilities,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+HIG,Hartford (The),Financials,Property & Casualty Insurance,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+CCI,Crown Castle,Real Estate,Telecom Tower REITs,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+P,Everpure,Information Technology,"Technology Hardware, Storage & Peripherals",1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+SKYD,Skydance,Communication Services,Movies & Entertainment,1 profitable,netIncomeToCommon=-2.91e+08; profitMargins=-0.00989
+FISV,Fiserv,Financials,Transaction & Payment Processing Services,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+EQT,EQT Corporation,Energy,Oil & Gas Exploration & Production,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+RJF,Raymond James Financial,Financials,Investment Banking & Brokerage,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+KHC,Kraft Heinz,Consumer Staples,Packaged Foods & Meats,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+ILMN,"Illumina, Inc.",Health Care,Life Sciences Tools & Services,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+CPRT,Copart,Industrials,Diversified Support Services,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+HBAN,Huntington Bancshares,Financials,Regional Banks,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+CINF,Cincinnati Financial,Financials,Property & Casualty Insurance,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+DTE,DTE Energy,Utilities,Multi-Utilities,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+COIN,Coinbase,Financials,Financial Exchanges & Data,1 profitable,netIncomeToCommon=-7.016e+08; profitMargins=-0.1289
+DRI,Darden Restaurants,Consumer Discretionary,Restaurants,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+ES,Eversource Energy,Utilities,Electric Utilities,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+ULTA,Ulta Beauty,Consumer Discretionary,Other Specialty Retail,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+HAL,Halliburton,Energy,Oil & Gas Equipment & Services,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+ECHO,EchoStar,Communication Services,Wireless Telecommunication Services,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+FLEX,Flex Ltd.,Information Technology,Electronic Manufacturing Services,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+TPR,"Tapestry, Inc.",Consumer Discretionary,"Apparel, Accessories & Luxury Goods",1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+WSM,"Williams-Sonoma, Inc.",Consumer Discretionary,Homefurnishing Retail,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+JBL,Jabil,Information Technology,Electronic Manufacturing Services,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+RL,Ralph Lauren Corporation,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+Q,Qnity Electronics,Information Technology,Semiconductor Materials & Equipment,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+VTRS,Viatris,Health Care,Pharmaceuticals,1 profitable,netIncomeToCommon=-6.078e+08; profitMargins=-0.04127
+CMS,CMS Energy,Utilities,Multi-Utilities,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+L,Loews Corporation,Financials,Multi-line Insurance,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+DOW,Dow Inc.,Materials,Commodity Chemicals,1 profitable,netIncomeToCommon=-9.05e+08; profitMargins=-0.02105
+BBY,Best Buy,Consumer Discretionary,Computer & Electronics Retail,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+IFF,International Flavors & Fragrances,Materials,Specialty Chemicals,1 profitable,netIncomeToCommon=-1.017e+09; profitMargins=0.01677
+EVRG,Evergy,Utilities,Electric Utilities,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+GIS,General Mills,Consumer Staples,Packaged Foods & Meats,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+IP,International Paper,Materials,Paper & Plastic Packaging Products & Materials,1 profitable,netIncomeToCommon=-3.396e+09; profitMargins=-0.1432
+CF,CF Industries,Materials,Fertilizers & Agricultural Chemicals,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+GPC,Genuine Parts Company,Consumer Discretionary,Distributors,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+IEX,IDEX Corporation,Industrials,Industrial Machinery & Supplies & Components,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+FSLR,First Solar,Information Technology,Semiconductors,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+NWS,News Corp (Class B),Communication Services,Publishing,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+SOLV,Solventum,Health Care,Health Care Technology,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+FIS,Fidelity National Information Services,Financials,Transaction & Payment Processing Services,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+NWSA,News Corp (Class A),Communication Services,Publishing,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+TXT,Textron,Industrials,Aerospace & Defense,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+BAX,Baxter International,Health Care,Health Care Equipment,1 profitable,netIncomeToCommon=-6.19e+08; profitMargins=-0.06227
+BF-B,Brown–Forman,Consumer Staples,Distillers & Vintners,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+UDR,"UDR, Inc.",Real Estate,Multi-Family Residential REITs,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+TRMB,Trimble Inc.,Information Technology,Application Software,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+IVZ,Invesco,Financials,Asset Management & Custody Banks,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+HII,Huntington Ingalls Industries,Industrials,Aerospace & Defense,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+DPZ,Domino's,Consumer Discretionary,Restaurants,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+IT,Gartner,Information Technology,IT Consulting & Other Services,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+WYNN,Wynn Resorts,Consumer Discretionary,Casinos & Gaming,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+MGM,MGM Resorts,Consumer Discretionary,Casinos & Gaming,1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+NCLH,Norwegian Cruise Line Holdings,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",1 profitable,netIncomeToCommon=NaN; profitMargins=NaN
+ARE,Alexandria Real Estate Equities,Real Estate,Office REITs,1 profitable,netIncomeToCommon=-1.433e+09; profitMargins=-0.5181
+MOS,Mosaic Company (The),Materials,Fertilizers & Agricultural Chemicals,1 profitable,netIncomeToCommon=-1.122e+09; profitMargins=-0.09431
+LIN,Linde plc,Materials,Industrial Gases,2 US company,country=United Kingdom
+CB,Chubb Limited,Financials,Property & Casualty Insurance,2 US company,country=Switzerland
+ACN,Accenture,Information Technology,IT Consulting & Other Services,2 US company,country=Ireland
+ETN,Eaton Corporation,Industrials,Electrical Components & Equipment,2 US company,country=Ireland
+STX,Seagate Technology,Information Technology,"Technology Hardware, Storage & Peripherals",2 US company,country=Singapore
+TT,Trane Technologies,Industrials,Building Products,2 US company,country=Ireland
+JCI,Johnson Controls,Industrials,Building Products,2 US company,country=Ireland
+AON,Aon plc,Financials,Insurance Brokers,2 US company,country=Ireland
+CRH,CRH plc,Materials,Construction Materials,2 US company,country=Ireland
+NXPI,NXP Semiconductors,Information Technology,Semiconductors,2 US company,country=Netherlands
+TEL,TE Connectivity,Information Technology,Electronic Manufacturing Services,2 US company,country=Ireland
+GRMN,Garmin,Consumer Discretionary,Consumer Electronics,2 US company,country=Switzerland
+ACGL,Arch Capital Group,Financials,Property & Casualty Insurance,2 US company,country=Bermuda
+MTD,Mettler Toledo,Health Care,Life Sciences Tools & Services,2 US company,country=Switzerland
+WTW,Willis Towers Watson,Financials,Insurance Brokers,2 US company,country=United Kingdom
+SW,Smurfit Westrock,Materials,Paper & Plastic Packaging Products & Materials,2 US company,country=Ireland
+AMCR,Amcor,Materials,Paper & Plastic Packaging Products & Materials,2 US company,country=Switzerland
+LYB,LyondellBasell,Materials,Specialty Chemicals,2 US company,country=Netherlands
+ALLE,Allegion,Industrials,Building Products,2 US company,country=Ireland
+EG,Everest Group,Financials,Reinsurance,2 US company,country=Bermuda
+LULU,Lululemon Athletica,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",2 US company,country=Canada
+PNR,Pentair,Industrials,Industrial Machinery & Supplies & Components,2 US company,country=United Kingdom
+APTV,Aptiv,Consumer Discretionary,Automotive Parts & Equipment,2 US company,country=Switzerland
+BRK-B,Berkshire Hathaway,Financials,Multi-Sector Holdings,3 TTM rev growth>0,rev_growth=-0.03967; rev_growth_ttm=-0.03967; revenueGrowth=0.112
+WFC,Wells Fargo,Financials,Diversified Banks,3 TTM rev growth>0,rev_growth=-0.005587; rev_growth_ttm=-0.005587; revenueGrowth=0.004
+QCOM,Qualcomm,Information Technology,Semiconductors,3 TTM rev growth>0,rev_growth=-0.02199; rev_growth_ttm=-0.02199; revenueGrowth=-0.084
+C,Citigroup,Financials,Diversified Banks,3 TTM rev growth>0,rev_growth=-0.01798; rev_growth_ttm=-0.01798; revenueGrowth=0.08
+IBKR,Interactive Brokers,Financials,Investment Banking & Brokerage,3 TTM rev growth>0,rev_growth=-0.3043; rev_growth_ttm=-0.3043; revenueGrowth=0.135
+COF,Capital One,Financials,Consumer Finance,3 TTM rev growth>0,rev_growth=-0.06351; rev_growth_ttm=-0.06351; revenueGrowth=0.062
+MAR,Marriott International,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",3 TTM rev growth>0,rev_growth=-0.7095; rev_growth_ttm=-0.7095; revenueGrowth=0.113
+ICE,Intercontinental Exchange,Financials,Financial Exchanges & Data,3 TTM rev growth>0,rev_growth=-0.1315; rev_growth_ttm=-0.1315; revenueGrowth=0.147
+CMCSA,Comcast,Communication Services,Cable & Satellite,3 TTM rev growth>0,rev_growth=-0.005691; rev_growth_ttm=-0.005691; revenueGrowth=-0.061
+USB,U.S. Bancorp,Financials,Diversified Banks,3 TTM rev growth>0,rev_growth=-0.01937; rev_growth_ttm=-0.01937; revenueGrowth=0.084
+HLT,Hilton Worldwide,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",3 TTM rev growth>0,rev_growth=-0.5672; rev_growth_ttm=-0.5672; revenueGrowth=0.058
+AFL,Aflac,Financials,Life & Health Insurance,3 TTM rev growth>0,rev_growth=-0.05179; rev_growth_ttm=-0.05179; revenueGrowth=-0.31
+NDAQ,"Nasdaq, Inc.",Financials,Financial Exchanges & Data,3 TTM rev growth>0,rev_growth=-0.2941; rev_growth_ttm=-0.2941; revenueGrowth=0.126
+BDX,Becton Dickinson,Health Care,Health Care Equipment,3 TTM rev growth>0,rev_growth=-0.1091; rev_growth_ttm=-0.1091; revenueGrowth=0.054
+TFC,Truist Financial,Financials,Diversified Banks,3 TTM rev growth>0,rev_growth=-0.07301; rev_growth_ttm=-0.07301; revenueGrowth=-0.158
+NKE,"Nike, Inc.",Consumer Discretionary,"Apparel, Accessories & Luxury Goods",3 TTM rev growth>0,rev_growth=-0.00998; rev_growth_ttm=-0.00998; revenueGrowth=-0.043
+SRE,Sempra,Utilities,Multi-Utilities,3 TTM rev growth>0,rev_growth=-0.004815; rev_growth_ttm=-0.004815; revenueGrowth=0.013
+ARES,Ares Management,Financials,Asset Management & Custody Banks,3 TTM rev growth>0,rev_growth=-0.08689; rev_growth_ttm=-0.08689; revenueGrowth=-0.187
+DHI,D. R. Horton,Consumer Discretionary,Homebuilding,3 TTM rev growth>0,rev_growth=-0.02953; rev_growth_ttm=-0.02953; revenueGrowth=-0.032
+PRU,Prudential Financial,Financials,Life & Health Insurance,3 TTM rev growth>0,rev_growth=-5.817e-05; rev_growth_ttm=-5.817e-05; revenueGrowth=-0.192
+CNC,Centene Corporation,Health Care,Managed Health Care,3 TTM rev growth>0,rev_growth=-0.06068; rev_growth_ttm=-0.06068; revenueGrowth=0.002
+AEE,Ameren,Utilities,Multi-Utilities,3 TTM rev growth>0,rev_growth=-0.01315; rev_growth_ttm=-0.01315; revenueGrowth=0.067
+MTB,M&T Bank,Financials,Regional Banks,3 TTM rev growth>0,rev_growth=-0.01393; rev_growth_ttm=-0.01393; revenueGrowth=0.005
+PHM,PulteGroup,Consumer Discretionary,Homebuilding,3 TTM rev growth>0,rev_growth=-0.08005; rev_growth_ttm=-0.08005; revenueGrowth=-0.098
+EIX,Edison International,Utilities,Electric Utilities,3 TTM rev growth>0,rev_growth=-0.03187; rev_growth_ttm=-0.03187; revenueGrowth=-0.15
+STZ,Constellation Brands,Consumer Staples,Distillers & Vintners,3 TTM rev growth>0,rev_growth=-0.0207; rev_growth_ttm=-0.0207; revenueGrowth=0.061
+RF,Regions Financial Corporation,Financials,Regional Banks,3 TTM rev growth>0,rev_growth=-0.02085; rev_growth_ttm=-0.02085; revenueGrowth=0.052
+SYF,Synchrony Financial,Financials,Consumer Finance,3 TTM rev growth>0,rev_growth=-0.3473; rev_growth_ttm=-0.3473; revenueGrowth=-0.047
+PTC,PTC Inc.,Information Technology,Application Software,3 TTM rev growth>0,rev_growth=-0.001763; rev_growth_ttm=-0.001763; revenueGrowth=-0.247
+LEN,Lennar,Consumer Discretionary,Homebuilding,3 TTM rev growth>0,rev_growth=-0.06478; rev_growth_ttm=-0.06478; revenueGrowth=-0.087
+SWKS,Skyworks Solutions,Information Technology,Semiconductors,3 TTM rev growth>0,rev_growth=-0.02608; rev_growth_ttm=-0.02608; revenueGrowth=-0.05
+FDXF,FedEx Freight,Industrials,Cargo Ground Transportation,3 TTM rev growth>0,rev_growth=-0.005473; rev_growth_ttm=-0.005473; revenueGrowth=0.081
+CRL,Charles River Laboratories,Health Care,Life Sciences Tools & Services,3 TTM rev growth>0,rev_growth=-0.01032; rev_growth_ttm=-0.01032; revenueGrowth=-0.022
+NVR,"NVR, Inc.",Consumer Discretionary,Homebuilding,3 TTM rev growth>0,rev_growth=-0.09125; rev_growth_ttm=-0.09125; revenueGrowth=-0.082
+ERIE,Erie Indemnity,Financials,Insurance Brokers,3 TTM rev growth>0,rev_growth=-0.000349; rev_growth_ttm=-0.000349; revenueGrowth=0.003
+BXP,"BXP, Inc.",Real Estate,Office REITs,3 TTM rev growth>0,rev_growth=-0.06902; rev_growth_ttm=-0.06902; revenueGrowth=0.053
+AOS,A. O. Smith,Industrials,Building Products,3 TTM rev growth>0,rev_growth=-0.006859; rev_growth_ttm=-0.006859; revenueGrowth=-0.002
+AXP,American Express,Financials,Consumer Finance,4 leverage ok,net_debt_ebitda=NaN; net_debt=1.652e+10; ebitda=NaN
+VZ,Verizon,Communication Services,Integrated Telecommunication Services,4 leverage ok,net_debt_ebitda=3.663; net_debt=1.908e+11; ebitda=5.208e+10
+WELL,Welltower,Real Estate,Health Care REITs,4 leverage ok,net_debt_ebitda=5.119; net_debt=1.891e+10; ebitda=3.695e+09
+TMUS,T-Mobile US,Communication Services,Wireless Telecommunication Services,4 leverage ok,net_debt_ebitda=3.206; net_debt=1.134e+11; ebitda=3.536e+10
+DE,Deere & Company,Industrials,Agricultural & Farm Machinery,4 leverage ok,net_debt_ebitda=6.239; net_debt=5.588e+10; ebitda=8.957e+09
+T,AT&T,Communication Services,Integrated Telecommunication Services,4 leverage ok,net_debt_ebitda=3.697; net_debt=1.698e+11; ebitda=4.594e+10
+BX,Blackstone Inc.,Financials,Asset Management & Custody Banks,4 leverage ok,net_debt_ebitda=NaN; net_debt=1.229e+10; ebitda=NaN
+LOW,Lowe's,Consumer Discretionary,Home Improvement Retail,4 leverage ok,net_debt_ebitda=3.013; net_debt=3.829e+10; ebitda=1.271e+10
+BA,Boeing,Industrials,Aerospace & Defense,4 leverage ok,net_debt_ebitda=13.81; net_debt=2.779e+10; ebitda=2.012e+09
+PLD,Prologis,Real Estate,Industrial REITs,4 leverage ok,net_debt_ebitda=5.097; net_debt=3.52e+10; ebitda=6.906e+09
+SO,Southern Company,Utilities,Electric Utilities,4 leverage ok,net_debt_ebitda=5.008; net_debt=7.375e+10; ebitda=1.473e+10
+HCA,HCA Healthcare,Health Care,Health Care Facilities,4 leverage ok,net_debt_ebitda=3.255; net_debt=5.141e+10; ebitda=1.579e+10
+DUK,Duke Energy,Utilities,Electric Utilities,4 leverage ok,net_debt_ebitda=5.569; net_debt=9.333e+10; ebitda=1.676e+10
+EQIX,Equinix,Real Estate,Data Center REITs,4 leverage ok,net_debt_ebitda=5.128; net_debt=2.405e+10; ebitda=4.69e+09
+SPG,Simon Property Group,Real Estate,Retail REITs,4 leverage ok,net_debt_ebitda=5.417; net_debt=2.864e+10; ebitda=5.287e+09
+KKR,KKR & Co.,Financials,Asset Management & Custody Banks,4 leverage ok,net_debt_ebitda=NaN; net_debt=7.161e+09; ebitda=NaN
+SHW,Sherwin-Williams,Materials,Specialty Chemicals,4 leverage ok,net_debt_ebitda=3.042; net_debt=1.454e+10; ebitda=4.778e+09
+ECL,Ecolab,Materials,Specialty Chemicals,4 leverage ok,net_debt_ebitda=3.086; net_debt=1.322e+10; ebitda=4.283e+09
+AMT,American Tower,Real Estate,Telecom Tower REITs,4 leverage ok,net_debt_ebitda=6.136; net_debt=4.342e+10; ebitda=7.077e+09
+RCL,Royal Caribbean Group,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",4 leverage ok,net_debt_ebitda=3.119; net_debt=2.232e+10; ebitda=7.156e+09
+WMB,Williams Companies,Energy,Oil & Gas Storage & Transportation,4 leverage ok,net_debt_ebitda=4.575; net_debt=3.218e+10; ebitda=7.033e+09
+SNPS,Synopsys,Information Technology,Application Software,4 leverage ok,net_debt_ebitda=3.486; net_debt=7.234e+09; ebitda=2.075e+09
+GM,General Motors,Consumer Discretionary,Automobile Manufacturers,4 leverage ok,net_debt_ebitda=5.469; net_debt=1.029e+11; ebitda=1.882e+10
+KMI,Kinder Morgan,Energy,Oil & Gas Storage & Transportation,4 leverage ok,net_debt_ebitda=4.229; net_debt=3.248e+10; ebitda=7.68e+09
+APD,Air Products,Materials,Industrial Gases,4 leverage ok,net_debt_ebitda=3.658; net_debt=1.713e+10; ebitda=4.683e+09
+AEP,American Electric Power,Utilities,Electric Utilities,4 leverage ok,net_debt_ebitda=5.759; net_debt=5.446e+10; ebitda=9.456e+09
+URI,United Rentals,Industrials,Trading Companies & Distributors,4 leverage ok,net_debt_ebitda=3.117; net_debt=1.571e+10; ebitda=5.041e+09
+DLR,Digital Realty,Real Estate,Data Center REITs,4 leverage ok,net_debt_ebitda=5.955; net_debt=2.005e+10; ebitda=3.368e+09
+TDG,TransDigm Group,Industrials,Aerospace & Defense,4 leverage ok,net_debt_ebitda=6.078; net_debt=3.256e+10; ebitda=5.357e+09
+PSA,Public Storage,Real Estate,Self-Storage REITs,4 leverage ok,net_debt_ebitda=3.3; net_debt=1.163e+10; ebitda=3.524e+09
+TRGP,Targa Resources,Energy,Oil & Gas Storage & Transportation,4 leverage ok,net_debt_ebitda=3.383; net_debt=1.97e+10; ebitda=5.824e+09
+D,Dominion Energy,Utilities,Multi-Utilities,4 leverage ok,net_debt_ebitda=6.214; net_debt=5.517e+10; ebitda=8.877e+09
+O,Realty Income,Real Estate,Retail REITs,4 leverage ok,net_debt_ebitda=5.768; net_debt=3.171e+10; ebitda=5.497e+09
+OKE,Oneok,Energy,Oil & Gas Storage & Transportation,4 leverage ok,net_debt_ebitda=3.679; net_debt=2.833e+10; ebitda=7.702e+09
+XEL,Xcel Energy,Utilities,Multi-Utilities,4 leverage ok,net_debt_ebitda=6.354; net_debt=4.025e+10; ebitda=6.335e+09
+KDP,Keurig Dr Pepper,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,4 leverage ok,net_debt_ebitda=5.793; net_debt=3.105e+10; ebitda=5.359e+09
+EXC,Exelon,Utilities,Electric Utilities,4 leverage ok,net_debt_ebitda=6.208; net_debt=5.172e+10; ebitda=8.332e+09
+VTR,Ventas,Real Estate,Health Care REITs,4 leverage ok,net_debt_ebitda=5.056; net_debt=1.247e+10; ebitda=2.466e+09
+MSCI,MSCI,Financials,Financial Exchanges & Data,4 leverage ok,net_debt_ebitda=3.286; net_debt=6.633e+09; ebitda=2.018e+09
+YUM,Yum! Brands,Consumer Discretionary,Restaurants,4 leverage ok,net_debt_ebitda=3.479; net_debt=1.065e+10; ebitda=3.06e+09
+ED,Consolidated Edison,Utilities,Multi-Utilities,4 leverage ok,net_debt_ebitda=4.421; net_debt=2.789e+10; ebitda=6.308e+09
+IQV,IQVIA,Health Care,Life Sciences Tools & Services,4 leverage ok,net_debt_ebitda=4.455; net_debt=1.389e+10; ebitda=3.118e+09
+CBRE,CBRE Group,Real Estate,Real Estate Services,4 leverage ok,net_debt_ebitda=4.091; net_debt=9e+09; ebitda=2.2e+09
+WEC,WEC Energy Group,Utilities,Electric Utilities,4 leverage ok,net_debt_ebitda=5.658; net_debt=2.311e+10; ebitda=4.085e+09
+MLM,Martin Marietta Materials,Materials,Construction Materials,4 leverage ok,net_debt_ebitda=5.876; net_debt=1.311e+10; ebitda=2.231e+09
+CCL,Carnival Corporation,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",4 leverage ok,net_debt_ebitda=3.283; net_debt=2.394e+10; ebitda=7.292e+09
+PEG,Public Service Enterprise Group,Utilities,Electric Utilities,4 leverage ok,net_debt_ebitda=5.86; net_debt=2.493e+10; ebitda=4.254e+09
+EXR,Extra Space Storage,Real Estate,Self-Storage REITs,4 leverage ok,net_debt_ebitda=6.073; net_debt=1.406e+10; ebitda=2.314e+09
+PCG,PG&E Corporation,Utilities,Multi-Utilities,4 leverage ok,net_debt_ebitda=6.047; net_debt=6.458e+10; ebitda=1.068e+10
+IRM,Iron Mountain,Real Estate,Other Specialized REITs,4 leverage ok,net_debt_ebitda=7.693; net_debt=2.03e+10; ebitda=2.639e+09
+NTRS,Northern Trust,Financials,Asset Management & Custody Banks,4 leverage ok,net_debt_ebitda=NaN; net_debt=7.94e+09; ebitda=NaN
+DG,Dollar General,Consumer Staples,Consumer Staples Merchandise Retail,4 leverage ok,net_debt_ebitda=3.96; net_debt=1.418e+10; ebitda=3.582e+09
+AWK,American Water Works,Utilities,Water Utilities,4 leverage ok,net_debt_ebitda=5.488; net_debt=1.628e+10; ebitda=2.966e+09
+OTIS,Otis Worldwide,Industrials,Industrial Machinery & Supplies & Components,4 leverage ok,net_debt_ebitda=3.117; net_debt=7.828e+09; ebitda=2.511e+09
+AXON,Axon Enterprise,Industrials,Aerospace & Defense,4 leverage ok,net_debt_ebitda=7.593; net_debt=1.333e+09; ebitda=1.755e+08
+ATO,Atmos Energy,Utilities,Gas Utilities,4 leverage ok,net_debt_ebitda=4.041; net_debt=1.085e+10; ebitda=2.686e+09
+FE,FirstEnergy,Utilities,Electric Utilities,4 leverage ok,net_debt_ebitda=5.845; net_debt=3e+10; ebitda=5.133e+09
+VICI,Vici Properties,Real Estate,Hotel & Resort REITs,4 leverage ok,net_debt_ebitda=5.455; net_debt=1.756e+10; ebitda=3.218e+09
+CHTR,Charter Communications,Communication Services,Cable & Satellite,4 leverage ok,net_debt_ebitda=4.917; net_debt=1.094e+11; ebitda=2.224e+10
+CNP,CenterPoint Energy,Utilities,Multi-Utilities,4 leverage ok,net_debt_ebitda=5.977; net_debt=2.435e+10; ebitda=4.073e+09
+PPL,PPL Corporation,Utilities,Electric Utilities,4 leverage ok,net_debt_ebitda=5.307; net_debt=2.055e+10; ebitda=3.872e+09
+CFG,Citizens Financial Group,Financials,Regional Banks,4 leverage ok,net_debt_ebitda=NaN; net_debt=4.274e+09; ebitda=NaN
+GPN,Global Payments,Financials,Transaction & Payment Processing Services,4 leverage ok,net_debt_ebitda=3.665; net_debt=1.813e+10; ebitda=4.948e+09
+HUBB,Hubbell Incorporated,Industrials,Industrial Machinery & Supplies & Components,4 leverage ok,net_debt_ebitda=3.088; net_debt=4.952e+09; ebitda=1.603e+09
+CDW,CDW Corporation,Information Technology,Technology Distributors,4 leverage ok,net_debt_ebitda=3.014; net_debt=6.328e+09; ebitda=2.1e+09
+NI,NiSource,Utilities,Multi-Utilities,4 leverage ok,net_debt_ebitda=5.875; net_debt=1.825e+10; ebitda=3.106e+09
+KEY,KeyCorp,Financials,Regional Banks,4 leverage ok,net_debt_ebitda=NaN; net_debt=1.518e+10; ebitda=NaN
+TSCO,Tractor Supply,Consumer Discretionary,Other Specialty Retail,4 leverage ok,net_debt_ebitda=3.423; net_debt=6.521e+09; ebitda=1.905e+09
+NRG,NRG Energy,Utilities,Independent Power Producers & Energy Traders,4 leverage ok,net_debt_ebitda=5.596; net_debt=2.298e+10; ebitda=4.106e+09
+ESS,Essex Property Trust,Real Estate,Multi-Family Residential REITs,4 leverage ok,net_debt_ebitda=5.104; net_debt=6.539e+09; ebitda=1.281e+09
+LNT,Alliant Energy,Utilities,Electric Utilities,4 leverage ok,net_debt_ebitda=6.665; net_debt=1.254e+10; ebitda=1.881e+09
+SBAC,SBA Communications,Real Estate,Telecom Tower REITs,4 leverage ok,net_debt_ebitda=8.145; net_debt=1.484e+10; ebitda=1.822e+09
+GEN,Gen Digital,Information Technology,Systems Software,4 leverage ok,net_debt_ebitda=3.017; net_debt=7.533e+09; ebitda=2.497e+09
+BG,Bunge Global,Consumer Staples,Agricultural Products & Services,4 leverage ok,net_debt_ebitda=5.139; net_debt=1.784e+10; ebitda=3.471e+09
+BALL,Ball Corporation,Materials,"Metal, Glass & Plastic Containers",4 leverage ok,net_debt_ebitda=3.447; net_debt=7.224e+09; ebitda=2.096e+09
+KIM,Kimco Realty,Real Estate,Retail REITs,4 leverage ok,net_debt_ebitda=5.954; net_debt=8.033e+09; ebitda=1.349e+09
+INVH,Invitation Homes,Real Estate,Single-Family Residential REITs,4 leverage ok,net_debt_ebitda=5.834; net_debt=8.668e+09; ebitda=1.486e+09
+DOC,Healthpeak Properties,Real Estate,Health Care REITs,4 leverage ok,net_debt_ebitda=5.744; net_debt=9.127e+09; ebitda=1.589e+09
+FICO,Fair Isaac,Information Technology,Application Software,4 leverage ok,net_debt_ebitda=3.873; net_debt=5.072e+09; ebitda=1.31e+09
+WY,Weyerhaeuser,Real Estate,Timber REITs,4 leverage ok,net_debt_ebitda=6.85; net_debt=5.028e+09; ebitda=7.34e+08
+REG,Regency Centers,Real Estate,Retail REITs,4 leverage ok,net_debt_ebitda=4.554; net_debt=4.982e+09; ebitda=1.094e+09
+MAA,Mid-America Apartment Communities,Real Estate,Multi-Family Residential REITs,4 leverage ok,net_debt_ebitda=4.72; net_debt=5.836e+09; ebitda=1.237e+09
+SJM,J.M. Smucker Company (The),Consumer Staples,Packaged Foods & Meats,4 leverage ok,net_debt_ebitda=3.161; net_debt=6.876e+09; ebitda=2.175e+09
+CLX,Clorox,Consumer Staples,Household Products,4 leverage ok,net_debt_ebitda=4.171; net_debt=5.41e+09; ebitda=1.297e+09
+MKC,McCormick & Company,Consumer Staples,Packaged Foods & Meats,4 leverage ok,net_debt_ebitda=3.116; net_debt=4.687e+09; ebitda=1.504e+09
+AKAM,Akamai Technologies,Information Technology,Internet Services & Infrastructure,4 leverage ok,net_debt_ebitda=5.729; net_debt=5.929e+09; ebitda=1.035e+09
+PNW,Pinnacle West Capital,Utilities,Multi-Utilities,4 leverage ok,net_debt_ebitda=7.673; net_debt=1.696e+10; ebitda=2.21e+09
+AES,AES Corporation,Utilities,Independent Power Producers & Energy Traders,4 leverage ok,net_debt_ebitda=7.277; net_debt=3.17e+10; ebitda=4.356e+09
+DVA,DaVita,Health Care,Health Care Services,4 leverage ok,net_debt_ebitda=4.506; net_debt=1.283e+10; ebitda=2.846e+09
+FRT,Federal Realty Investment Trust,Real Estate,Retail REITs,4 leverage ok,net_debt_ebitda=5.703; net_debt=4.845e+09; ebitda=8.496e+08
+CPT,Camden Property Trust,Real Estate,Multi-Family Residential REITs,4 leverage ok,net_debt_ebitda=4.591; net_debt=4.085e+09; ebitda=8.898e+08
+HSIC,Henry Schein,Health Care,Health Care Distributors,4 leverage ok,net_debt_ebitda=3.379; net_debt=3.707e+09; ebitda=1.097e+09
+NVDA,Nvidia,Information Technology,Semiconductors,5 above 200d SMA,dist_sma200=-0.2566
+GOOGL,Alphabet Inc. (Class A),Communication Services,Interactive Media & Services,5 above 200d SMA,dist_sma200=-0.1814
+GOOG,Alphabet Inc. (Class C),Communication Services,Interactive Media & Services,5 above 200d SMA,dist_sma200=-0.1836
+AVGO,Broadcom,Information Technology,Semiconductors,5 above 200d SMA,dist_sma200=-0.1473
+JPM,JPMorgan Chase,Financials,Diversified Banks,5 above 200d SMA,dist_sma200=-4.014e-05
+MU,Micron Technology,Information Technology,Semiconductors,5 above 200d SMA,dist_sma200=-0.1679
+AMD,Advanced Micro Devices,Information Technology,Semiconductors,5 above 200d SMA,dist_sma200=-0.02183
+BAC,Bank of America,Financials,Diversified Banks,5 above 200d SMA,dist_sma200=-0.09559
+UNH,UnitedHealth Group,Health Care,Managed Health Care,5 above 200d SMA,dist_sma200=-0.04329
+MS,Morgan Stanley,Financials,Investment Banking & Brokerage,5 above 200d SMA,dist_sma200=-0.1116
+AMAT,Applied Materials,Information Technology,Semiconductor Materials & Equipment,5 above 200d SMA,dist_sma200=-0.2778
+NFLX,Netflix,Communication Services,Movies & Entertainment,5 above 200d SMA,dist_sma200=-0.2336
+LRCX,Lam Research,Information Technology,Semiconductor Materials & Equipment,5 above 200d SMA,dist_sma200=-0.3175
+GS,Goldman Sachs,Financials,Investment Banking & Brokerage,5 above 200d SMA,dist_sma200=-0.1412
+DELL,Dell Technologies,Information Technology,"Technology Hardware, Storage & Peripherals",5 above 200d SMA,dist_sma200=-0.09749
+GEV,GE Vernova,Industrials,Heavy Electrical Equipment,5 above 200d SMA,dist_sma200=-0.2258
+KLAC,KLA Corporation,Information Technology,Semiconductor Materials & Equipment,5 above 200d SMA,dist_sma200=-0.2229
+ADI,Analog Devices,Information Technology,Semiconductors,5 above 200d SMA,dist_sma200=-0.08277
+SCHW,Charles Schwab Corporation,Financials,Investment Banking & Brokerage,5 above 200d SMA,dist_sma200=-0.01973
+TJX,TJX Companies,Consumer Discretionary,Apparel Retail,5 above 200d SMA,dist_sma200=-0.03428
+UBER,Uber,Industrials,Passenger Ground Transportation,5 above 200d SMA,dist_sma200=-0.07774
+APP,AppLovin,Communication Services,Advertising,5 above 200d SMA,dist_sma200=-0.009984
+PH,Parker Hannifin,Industrials,Industrial Machinery & Supplies & Components,5 above 200d SMA,dist_sma200=-0.03233
+BKNG,Booking Holdings,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",5 above 200d SMA,dist_sma200=-0.129
+NEM,Newmont,Materials,Gold,5 above 200d SMA,dist_sma200=-0.03711
+WDC,Western Digital,Information Technology,"Technology Hardware, Storage & Peripherals",5 above 200d SMA,dist_sma200=-0.3084
+SNDK,Sandisk,Information Technology,"Technology Hardware, Storage & Peripherals",5 above 200d SMA,dist_sma200=-0.4126
+ADBE,Adobe Inc.,Information Technology,Application Software,5 above 200d SMA,dist_sma200=-0.04439
+GLW,Corning Inc.,Information Technology,Electronic Components,5 above 200d SMA,dist_sma200=-0.3234
+PWR,Quanta Services,Industrials,Construction & Engineering,5 above 200d SMA,dist_sma200=-0.08746
+HWM,Howmet Aerospace,Industrials,Aerospace & Defense,5 above 200d SMA,dist_sma200=-0.1242
+CEG,Constellation Energy,Utilities,Electric Utilities,5 above 200d SMA,dist_sma200=-0.1401
+CDNS,Cadence Design Systems,Information Technology,Application Software,5 above 200d SMA,dist_sma200=-0.07566
+NOC,Northrop Grumman,Industrials,Aerospace & Defense,5 above 200d SMA,dist_sma200=-0.02363
+SLB,Schlumberger,Energy,Oil & Gas Equipment & Services,5 above 200d SMA,dist_sma200=-0.03103
+DASH,DoorDash,Consumer Discretionary,Specialized Consumer Services,5 above 200d SMA,dist_sma200=-0.06781
+FCX,Freeport-McMoRan,Materials,Copper,5 above 200d SMA,dist_sma200=-0.2122
+ROST,Ross Stores,Consumer Discretionary,Apparel Retail,5 above 200d SMA,dist_sma200=-0.006275
+INTU,Intuit,Information Technology,Application Software,5 above 200d SMA,dist_sma200=-0.204
+VRT,Vertiv,Industrials,Electrical Components & Equipment,5 above 200d SMA,dist_sma200=-0.3398
+BSX,Boston Scientific,Health Care,Health Care Equipment,5 above 200d SMA,dist_sma200=-0.1375
+MPWR,Monolithic Power Systems,Information Technology,Semiconductors,5 above 200d SMA,dist_sma200=-0.04857
+HOOD,Robinhood Markets,Financials,Investment Banking & Brokerage,5 above 200d SMA,dist_sma200=-0.2506
+CMI,Cummins,Industrials,Construction Machinery & Heavy Transportation Equipment,5 above 200d SMA,dist_sma200=-0.2629
+PCAR,Paccar,Industrials,Construction Machinery & Heavy Transportation Equipment,5 above 200d SMA,dist_sma200=-0.06493
+HPE,Hewlett Packard Enterprise,Information Technology,"Technology Hardware, Storage & Peripherals",5 above 200d SMA,dist_sma200=-0.004872
+OXY,Occidental Petroleum,Energy,Oil & Gas Exploration & Production,5 above 200d SMA,dist_sma200=-0.04703
+AME,Ametek,Industrials,Electrical Components & Equipment,5 above 200d SMA,dist_sma200=-0.01861
+FANG,Diamondback Energy,Energy,Oil & Gas Exploration & Production,5 above 200d SMA,dist_sma200=-0.03779
+LHX,L3Harris,Industrials,Aerospace & Defense,5 above 200d SMA,dist_sma200=-0.09843
+DVN,Devon Energy,Energy,Oil & Gas Exploration & Production,5 above 200d SMA,dist_sma200=-0.067
+BE,Bloom Energy,Industrials,Electrical Components & Equipment,5 above 200d SMA,dist_sma200=-0.2725
+BKR,Baker Hughes,Energy,Oil & Gas Equipment & Services,5 above 200d SMA,dist_sma200=-0.1955
+VYLR,Vylor,Consumer Staples,Agricultural Products & Services,5 above 200d SMA,dist_sma200=NaN
+COHR,Coherent Corp.,Information Technology,Electronic Components,5 above 200d SMA,dist_sma200=-0.2442
+FIX,Comfort Systems USA,Industrials,Construction & Engineering,5 above 200d SMA,dist_sma200=-0.2935
+HSY,Hershey Company (The),Consumer Staples,Packaged Foods & Meats,5 above 200d SMA,dist_sma200=-0.002133
+CIEN,Ciena,Information Technology,Communications Equipment,5 above 200d SMA,dist_sma200=-0.3677
+ODFL,Old Dominion,Industrials,Cargo Ground Transportation,5 above 200d SMA,dist_sma200=-0.1213
+UAL,United Airlines Holdings,Industrials,Passenger Airlines,5 above 200d SMA,dist_sma200=-9.809e-05
+TER,Teradyne,Information Technology,Semiconductor Materials & Equipment,5 above 200d SMA,dist_sma200=-0.3578
+ZTS,Zoetis,Health Care,Pharmaceuticals,5 above 200d SMA,dist_sma200=-0.06799
+MCHP,Microchip Technology,Information Technology,Semiconductors,5 above 200d SMA,dist_sma200=-0.2188
+ADM,Archer Daniels Midland,Consumer Staples,Agricultural Products & Services,5 above 200d SMA,dist_sma200=-0.1041
+STLD,Steel Dynamics,Materials,Steel,5 above 200d SMA,dist_sma200=-0.02233
+EXPE,Expedia Group,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",5 above 200d SMA,dist_sma200=-0.0439
+TWLO,Twilio,Information Technology,Systems Software,5 above 200d SMA,dist_sma200=-0.0538
+EME,Emcor,Industrials,Construction & Engineering,5 above 200d SMA,dist_sma200=-0.1791
+DOV,Dover Corporation,Industrials,Industrial Machinery & Supplies & Components,5 above 200d SMA,dist_sma200=-0.008321
+CASY,Casey's,Consumer Staples,Food Retail,5 above 200d SMA,dist_sma200=-0.04242
+LVS,Las Vegas Sands,Consumer Discretionary,Casinos & Gaming,5 above 200d SMA,dist_sma200=-0.1172
+ON,ON Semiconductor,Information Technology,Semiconductors,5 above 200d SMA,dist_sma200=-0.2004
+XYL,Xylem Inc.,Industrials,Industrial Machinery & Supplies & Components,5 above 200d SMA,dist_sma200=-0.146
+JBHT,J.B. Hunt,Industrials,Cargo Ground Transportation,5 above 200d SMA,dist_sma200=-0.06022
+EXE,Expand Energy,Energy,Oil & Gas Exploration & Production,5 above 200d SMA,dist_sma200=-0.06545
+SNA,Snap-on,Industrials,Industrial Machinery & Supplies & Components,5 above 200d SMA,dist_sma200=-0.03036
+FFIV,"F5, Inc.",Information Technology,Communications Equipment,5 above 200d SMA,dist_sma200=-0.1212
+ROL,"Rollins, Inc.",Industrials,Environmental & Facilities Services,5 above 200d SMA,dist_sma200=-0.1292
+TPL,Texas Pacific Land Corporation,Energy,Oil & Gas Exploration & Production,5 above 200d SMA,dist_sma200=-0.3315
+RDDT,Reddit,Communication Services,Interactive Media & Services,5 above 200d SMA,dist_sma200=-0.3777
+CHRW,C.H. Robinson,Industrials,Air Freight & Logistics,5 above 200d SMA,dist_sma200=-0.1018
+LDOS,Leidos,Industrials,Diversified Support Services,5 above 200d SMA,dist_sma200=-0.02411
+SMCI,Supermicro,Information Technology,"Technology Hardware, Storage & Peripherals",5 above 200d SMA,dist_sma200=-0.2616
+GNRC,Generac,Industrials,Heavy Electrical Equipment,5 above 200d SMA,dist_sma200=-0.005638
+LII,Lennox International,Industrials,Building Products,5 above 200d SMA,dist_sma200=-0.2282
+GL,Globe Life,Financials,Life & Health Insurance,5 above 200d SMA,dist_sma200=-0.02288
+COO,Cooper Companies (The),Health Care,Health Care Supplies,5 above 200d SMA,dist_sma200=-0.0712
+ALGN,Align Technology,Health Care,Health Care Supplies,5 above 200d SMA,dist_sma200=-0.0123
+DECK,Deckers Brands,Consumer Discretionary,Footwear,5 above 200d SMA,dist_sma200=-0.1052
+PODD,Insulet Corporation,Health Care,Health Care Equipment,5 above 200d SMA,dist_sma200=-0.172
+ALB,Albemarle Corporation,Materials,Specialty Chemicals,5 above 200d SMA,dist_sma200=-0.413
+AMZN,Amazon,Consumer Discretionary,Broadline Retail,6 op margin>sector med,operatingMargins=0.1309; sector_median_of_stage5_survivors=0.1472
+TSLA,"Tesla, Inc.",Consumer Discretionary,Automobile Manufacturers,6 op margin>sector med,operatingMargins=0.03403; sector_median_of_stage5_survivors=0.1472
+WMT,Walmart,Consumer Staples,Consumer Staples Merchandise Retail,6 op margin>sector med,operatingMargins=0.04453; sector_median_of_stage5_survivors=0.1321
+XOM,ExxonMobil,Energy,Integrated Oil & Gas,6 op margin>sector med,operatingMargins=0.1288; sector_median_of_stage5_survivors=0.1399
+COST,Costco,Consumer Staples,Consumer Staples Merchandise Retail,6 op margin>sector med,operatingMargins=0.03797; sector_median_of_stage5_survivors=0.1321
+HD,Home Depot (The),Consumer Discretionary,Home Improvement Retail,6 op margin>sector med,operatingMargins=0.1192; sector_median_of_stage5_survivors=0.1472
+PANW,Palo Alto Networks,Information Technology,Systems Software,6 op margin>sector med,operatingMargins=0.04947; sector_median_of_stage5_survivors=0.2523
+TMO,Thermo Fisher Scientific,Health Care,Life Sciences Tools & Services,6 op margin>sector med,operatingMargins=0.1906; sector_median_of_stage5_survivors=0.235
+DIS,Walt Disney Company (The),Communication Services,Movies & Entertainment,6 op margin>sector med,operatingMargins=0.1657; sector_median_of_stage5_survivors=0.223
+ABT,Abbott Laboratories,Health Care,Health Care Equipment,6 op margin>sector med,operatingMargins=0.1565; sector_median_of_stage5_survivors=0.235
+CRM,Salesforce,Information Technology,Application Software,6 op margin>sector med,operatingMargins=0.2152; sector_median_of_stage5_survivors=0.2523
+LMT,Lockheed Martin,Industrials,Aerospace & Defense,6 op margin>sector med,operatingMargins=0.1083; sector_median_of_stage5_survivors=0.1865
+PGR,Progressive Corporation,Financials,Property & Casualty Insurance,6 op margin>sector med,operatingMargins=0.1637; sector_median_of_stage5_survivors=0.2505
+MRSH,Marsh McLennan,Financials,Insurance Brokers,6 op margin>sector med,operatingMargins=0.245; sector_median_of_stage5_survivors=0.2505
+GD,General Dynamics,Industrials,Aerospace & Defense,6 op margin>sector med,operatingMargins=0.1039; sector_median_of_stage5_survivors=0.1865
+MPC,Marathon Petroleum,Energy,Oil & Gas Refining & Marketing,6 op margin>sector med,operatingMargins=0.1165; sector_median_of_stage5_survivors=0.1399
+UPS,United Parcel Service,Industrials,Air Freight & Logistics,6 op margin>sector med,operatingMargins=0.09121; sector_median_of_stage5_survivors=0.1865
+PSX,Phillips 66,Energy,Oil & Gas Refining & Marketing,6 op margin>sector med,operatingMargins=0.082; sector_median_of_stage5_survivors=0.1399
+VLO,Valero Energy,Energy,Oil & Gas Refining & Marketing,6 op margin>sector med,operatingMargins=0.1222; sector_median_of_stage5_survivors=0.1399
+WAT,Waters Corporation,Health Care,Life Sciences Tools & Services,6 op margin>sector med,operatingMargins=0.1598; sector_median_of_stage5_survivors=0.235
+MSI,Motorola Solutions,Information Technology,Communications Equipment,6 op margin>sector med,operatingMargins=0.2443; sector_median_of_stage5_survivors=0.2523
+ELV,Elevance Health,Health Care,Managed Health Care,6 op margin>sector med,operatingMargins=0.03977; sector_median_of_stage5_survivors=0.235
+TGT,Target Corporation,Consumer Staples,Consumer Staples Merchandise Retail,6 op margin>sector med,operatingMargins=0.05172; sector_median_of_stage5_survivors=0.1321
+CVNA,Carvana,Consumer Discretionary,Automotive Retail,6 op margin>sector med,operatingMargins=0.08743; sector_median_of_stage5_survivors=0.1472
+AJG,Arthur J. Gallagher & Co.,Financials,Insurance Brokers,6 op margin>sector med,operatingMargins=0.2061; sector_median_of_stage5_survivors=0.2505
+FDX,FedEx,Industrials,Air Freight & Logistics,6 op margin>sector med,operatingMargins=0.07892; sector_median_of_stage5_survivors=0.1865
+COR,Cencora,Health Care,Health Care Distributors,6 op margin>sector med,operatingMargins=0.01385; sector_median_of_stage5_survivors=0.235
+ALL,Allstate,Financials,Property & Casualty Insurance,6 op margin>sector med,operatingMargins=0.217; sector_median_of_stage5_survivors=0.2505
+GWW,W. W. Grainger,Industrials,Industrial Machinery & Supplies & Components,6 op margin>sector med,operatingMargins=0.1594; sector_median_of_stage5_survivors=0.1865
+CAH,Cardinal Health,Health Care,Health Care Distributors,6 op margin>sector med,operatingMargins=0.01326; sector_median_of_stage5_survivors=0.235
+MET,MetLife,Financials,Life & Health Insurance,6 op margin>sector med,operatingMargins=0.08514; sector_median_of_stage5_survivors=0.2505
+NUE,Nucor,Materials,Steel,6 op margin>sector med,operatingMargins=0.1329; sector_median_of_stage5_survivors=0.1332
+DAL,Delta Air Lines,Industrials,Passenger Airlines,6 op margin>sector med,operatingMargins=0.07294; sector_median_of_stage5_survivors=0.1865
+FERG,Ferguson Enterprises,Industrials,Trading Companies & Distributors,6 op margin>sector med,operatingMargins=0.0861; sector_median_of_stage5_survivors=0.1865
+A,Agilent Technologies,Health Care,Life Sciences Tools & Services,6 op margin>sector med,operatingMargins=0.2258; sector_median_of_stage5_survivors=0.235
+WAB,Wabtec,Industrials,Construction Machinery & Heavy Transportation Equipment,6 op margin>sector med,operatingMargins=0.1838; sector_median_of_stage5_survivors=0.1865
+PYPL,PayPal,Financials,Transaction & Payment Processing Services,6 op margin>sector med,operatingMargins=0.177; sector_median_of_stage5_survivors=0.2505
+HUM,Humana,Health Care,Managed Health Care,6 op margin>sector med,operatingMargins=0.01822; sector_median_of_stage5_survivors=0.235
+CMG,Chipotle Mexican Grill,Consumer Discretionary,Restaurants,6 op margin>sector med,operatingMargins=0.1472; sector_median_of_stage5_survivors=0.1472
+XYZ,"Block, Inc.",Financials,Transaction & Payment Processing Services,6 op margin>sector med,operatingMargins=0.04869; sector_median_of_stage5_survivors=0.2505
+WDAY,"Workday, Inc.",Information Technology,Application Software,6 op margin>sector med,operatingMargins=0.128; sector_median_of_stage5_survivors=0.2523
+AIG,American International Group,Financials,Multi-line Insurance,6 op margin>sector med,operatingMargins=0.1821; sector_median_of_stage5_survivors=0.2505
+SYY,Sysco,Consumer Staples,Food Distributors,6 op margin>sector med,operatingMargins=0.04133; sector_median_of_stage5_survivors=0.1321
+KR,Kroger,Consumer Staples,Food Retail,6 op margin>sector med,operatingMargins=0.03204; sector_median_of_stage5_survivors=0.1321
+EL,Estée Lauder Companies (The),Consumer Staples,Personal Care Products,6 op margin>sector med,operatingMargins=0.1186; sector_median_of_stage5_survivors=0.1321
+BIIB,Biogen,Health Care,Biotechnology,6 op margin>sector med,operatingMargins=0.235; sector_median_of_stage5_survivors=0.235
+GEHC,GE HealthCare,Health Care,Health Care Equipment,6 op margin>sector med,operatingMargins=0.1375; sector_median_of_stage5_survivors=0.235
+FOXA,Fox Corporation (Class A),Communication Services,Broadcasting,6 op margin>sector med,operatingMargins=0.223; sector_median_of_stage5_survivors=0.223
+OKTA,"Okta, Inc.",Information Technology,Application Software,6 op margin>sector med,operatingMargins=0.0768; sector_median_of_stage5_survivors=0.2523
+IR,Ingersoll Rand,Industrials,Industrial Machinery & Supplies & Components,6 op margin>sector med,operatingMargins=0.1822; sector_median_of_stage5_survivors=0.1865
+LH,Labcorp,Health Care,Health Care Services,6 op margin>sector med,operatingMargins=0.1118; sector_median_of_stage5_survivors=0.235
+TDY,Teledyne Technologies,Information Technology,Electronic Equipment & Instruments,6 op margin>sector med,operatingMargins=0.2017; sector_median_of_stage5_survivors=0.2523
+WRB,W. R. Berkley Corporation,Financials,Property & Casualty Insurance,6 op margin>sector med,operatingMargins=0.1648; sector_median_of_stage5_survivors=0.2505
+HPQ,HP Inc.,Information Technology,"Technology Hardware, Storage & Peripherals",6 op margin>sector med,operatingMargins=0.06156; sector_median_of_stage5_survivors=0.2523
+DGX,Quest Diagnostics,Health Care,Health Care Services,6 op margin>sector med,operatingMargins=0.1492; sector_median_of_stage5_survivors=0.235
+CTSH,Cognizant,Information Technology,IT Consulting & Other Services,6 op margin>sector med,operatingMargins=0.1634; sector_median_of_stage5_survivors=0.2523
+DLTR,Dollar Tree,Consumer Staples,Consumer Staples Merchandise Retail,6 op margin>sector med,operatingMargins=0.08761; sector_median_of_stage5_survivors=0.1321
+PPG,PPG Industries,Materials,Specialty Chemicals,6 op margin>sector med,operatingMargins=0.1332; sector_median_of_stage5_survivors=0.1332
+EXPD,Expeditors International,Industrials,Air Freight & Logistics,6 op margin>sector med,operatingMargins=0.1031; sector_median_of_stage5_survivors=0.1865
+WST,West Pharmaceutical Services,Health Care,Health Care Supplies,6 op margin>sector med,operatingMargins=0.2288; sector_median_of_stage5_survivors=0.235
+STE,Steris,Health Care,Health Care Equipment,6 op margin>sector med,operatingMargins=0.1918; sector_median_of_stage5_survivors=0.235
+OMC,Omnicom Group,Communication Services,Advertising,6 op margin>sector med,operatingMargins=0.1449; sector_median_of_stage5_survivors=0.223
+FOX,Fox Corporation (Class B),Communication Services,Broadcasting,6 op margin>sector med,operatingMargins=0.223; sector_median_of_stage5_survivors=0.223
+PFG,Principal Financial Group,Financials,Life & Health Insurance,6 op margin>sector med,operatingMargins=0.1501; sector_median_of_stage5_survivors=0.2505
+LUV,Southwest Airlines,Industrials,Passenger Airlines,6 op margin>sector med,operatingMargins=0.04546; sector_median_of_stage5_survivors=0.1865
+TSN,Tyson Foods,Consumer Staples,Packaged Foods & Meats,6 op margin>sector med,operatingMargins=0.02843; sector_median_of_stage5_survivors=0.1321
+BR,Broadridge Financial Solutions,Industrials,Data Processing & Outsourced Services,6 op margin>sector med,operatingMargins=0.1701; sector_median_of_stage5_survivors=0.1865
+ZBH,Zimmer Biomet,Health Care,Health Care Equipment,6 op margin>sector med,operatingMargins=0.1674; sector_median_of_stage5_survivors=0.235
+DD,DuPont,Industrials,Industrial Conglomerates,6 op margin>sector med,operatingMargins=0.1439; sector_median_of_stage5_survivors=0.1865
+BEN,Franklin Resources,Financials,Asset Management & Custody Banks,6 op margin>sector med,operatingMargins=0.1662; sector_median_of_stage5_survivors=0.2505
+J,Jacobs Solutions,Industrials,Construction & Engineering,6 op margin>sector med,operatingMargins=0.07957; sector_median_of_stage5_survivors=0.1865
+RVTY,Revvity,Health Care,Health Care Equipment,6 op margin>sector med,operatingMargins=0.1666; sector_median_of_stage5_survivors=0.235
+MAS,Masco,Industrials,Building Products,6 op margin>sector med,operatingMargins=0.1694; sector_median_of_stage5_survivors=0.1865
+TYL,Tyler Technologies,Information Technology,Application Software,6 op margin>sector med,operatingMargins=0.1573; sector_median_of_stage5_survivors=0.2523
+SWK,Stanley Black & Decker,Industrials,Industrial Machinery & Supplies & Components,6 op margin>sector med,operatingMargins=0.07646; sector_median_of_stage5_survivors=0.1865
+AIZ,Assurant,Financials,Multi-line Insurance,6 op margin>sector med,operatingMargins=0.1081; sector_median_of_stage5_survivors=0.2505
+ZBRA,Zebra Technologies,Information Technology,Electronic Equipment & Instruments,6 op margin>sector med,operatingMargins=0.1653; sector_median_of_stage5_survivors=0.2523
+AVY,Avery Dennison,Materials,Paper & Plastic Packaging Products & Materials,6 op margin>sector med,operatingMargins=0.1276; sector_median_of_stage5_survivors=0.1332
+CSGP,CoStar Group,Real Estate,Real Estate Services,6 op margin>sector med,operatingMargins=0.0577; sector_median_of_stage5_survivors=0.1037
+HRL,Hormel Foods,Consumer Staples,Packaged Foods & Meats,6 op margin>sector med,operatingMargins=0.08177; sector_median_of_stage5_survivors=0.1321
+TECH,Bio-Techne,Health Care,Life Sciences Tools & Services,6 op margin>sector med,operatingMargins=0.2169; sector_median_of_stage5_survivors=0.235
+UHS,Universal Health Services,Health Care,Health Care Facilities,6 op margin>sector med,operatingMargins=0.1085; sector_median_of_stage5_survivors=0.235
+PLTR,Palantir Technologies,Information Technology,Application Software,7 0<fwdPE<60,forwardPE=67.65
+TXN,Texas Instruments,Information Technology,Semiconductors,"8 niche leaders (N=2,R=0.2,R2=0.5)",subind_rank=6; mc_vs_subind_leader=0.07087; mc_vs_2nd=0.1727; marketCap=257546158080
+PFE,Pfizer,Health Care,Pharmaceuticals,"8 niche leaders (N=2,R=0.2,R2=0.5)",subind_rank=4; mc_vs_subind_leader=0.1311; mc_vs_2nd=0.2451; marketCap=162559836160
+BMY,Bristol Myers Squibb,Health Care,Pharmaceuticals,"8 niche leaders (N=2,R=0.2,R2=0.5)",subind_rank=5; mc_vs_subind_leader=0.1007; mc_vs_2nd=0.1884; marketCap=124934529024
+REGN,Regeneron Pharmaceuticals,Health Care,Biotechnology,"8 niche leaders (N=2,R=0.2,R2=0.5)",subind_rank=5; mc_vs_subind_leader=0.1972; mc_vs_2nd=0.4002; marketCap=102634758144
+FTNT,Fortinet,Information Technology,Systems Software,"8 niche leaders (N=2,R=0.2,R2=0.5)",subind_rank=4; mc_vs_subind_leader=0.028; mc_vs_2nd=0.3403; marketCap=102477316096
+ADSK,Autodesk,Information Technology,Application Software,"8 niche leaders (N=2,R=0.2,R2=0.5)",subind_rank=9; mc_vs_subind_leader=0.1263; mc_vs_2nd=0.1569; marketCap=52391038976
+TKO,TKO Group Holdings,Communication Services,Movies & Entertainment,"8 niche leaders (N=2,R=0.2,R2=0.5)",subind_rank=4; mc_vs_subind_leader=0.146; mc_vs_2nd=0.1681; marketCap=36531597312
+RMD,ResMed,Health Care,Health Care Equipment,"8 niche leaders (N=2,R=0.2,R2=0.5)",subind_rank=10; mc_vs_subind_leader=0.1827; mc_vs_2nd=0.2291; marketCap=34168416256
+NTAP,NetApp,Information Technology,"Technology Hardware, Storage & Peripherals","8 niche leaders (N=2,R=0.2,R2=0.5)",subind_rank=7; mc_vs_subind_leader=0.006509; mc_vs_2nd=0.1683; marketCap=33915670528
+DXCM,Dexcom,Health Care,Health Care Equipment,"8 niche leaders (N=2,R=0.2,R2=0.5)",subind_rank=11; mc_vs_subind_leader=0.1698; mc_vs_2nd=0.213; marketCap=31756771328
+CPAY,Corpay,Financials,Transaction & Payment Processing Services,"8 niche leaders (N=2,R=0.2,R2=0.5)",subind_rank=6; mc_vs_subind_leader=0.03658; mc_vs_2nd=0.05046; marketCap=29318287360
+INCY,Incyte,Health Care,Biotechnology,"8 niche leaders (N=2,R=0.2,R2=0.5)",subind_rank=8; mc_vs_subind_leader=0.04802; mc_vs_2nd=0.09747; marketCap=24995979264
+TROW,T. Rowe Price,Financials,Asset Management & Custody Banks,"8 niche leaders (N=2,R=0.2,R2=0.5)",subind_rank=10; mc_vs_subind_leader=0.1262; mc_vs_2nd=0.151; marketCap=22734145536
+FTV,Fortive,Industrials,Industrial Machinery & Supplies & Components,"8 niche leaders (N=2,R=0.2,R2=0.5)",subind_rank=9; mc_vs_subind_leader=0.1708; mc_vs_2nd=0.2434; marketCap=19653462016
+NDSN,Nordson Corporation,Industrials,Industrial Machinery & Supplies & Components,"8 niche leaders (N=2,R=0.2,R2=0.5)",subind_rank=11; mc_vs_subind_leader=0.1569; mc_vs_2nd=0.2236; marketCap=18056065024
+APA,APA Corporation,Energy,Oil & Gas Exploration & Production,"8 niche leaders (N=2,R=0.2,R2=0.5)",subind_rank=9; mc_vs_subind_leader=0.0957; mc_vs_2nd=0.2008; marketCap=15478350848
+JKHY,Jack Henry & Associates,Financials,Transaction & Payment Processing Services,"8 niche leaders (N=2,R=0.2,R2=0.5)",subind_rank=9; mc_vs_subind_leader=0.01581; mc_vs_2nd=0.02181; marketCap=12673042432
+FDS,FactSet,Financials,Financial Exchanges & Data,"8 niche leaders (N=2,R=0.2,R2=0.5)",subind_rank=9; mc_vs_subind_leader=0.0852; mc_vs_2nd=0.1016; marketCap=11391808512
+WM,Waste Management,Industrials,Environmental & Facilities Services,9 trim to target,composite_score=0.2862; composite_rank=51
+PEP,PepsiCo,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,9 trim to target,composite_score=0.283; composite_rank=52
+RSG,Republic Services,Industrials,Environmental & Facilities Services,9 trim to target,composite_score=0.2823; composite_rank=53
+SYK,Stryker Corporation,Health Care,Health Care Equipment,9 trim to target,composite_score=0.2762; composite_rank=54
+AZO,AutoZone,Consumer Discretionary,Automotive Retail,9 trim to target,composite_score=0.2548; composite_rank=55
+MDLZ,Mondelez International,Consumer Staples,Packaged Foods & Meats,9 trim to target,composite_score=0.2195; composite_rank=56
+VMC,Vulcan Materials Company,Materials,Construction Materials,9 trim to target,composite_score=0.1798; composite_rank=57
