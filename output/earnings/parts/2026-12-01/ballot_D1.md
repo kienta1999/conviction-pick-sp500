@@ -1,0 +1,40 @@
+> Run by: Muse Spark (Muse Spark) — full panel
+
+# Ballot D — Contrarian / Risk Skeptic — earnings 2026-12-01
+
+## SINGLE-PICK BALLOT
+
+- **Top pick:** VEEV
+- **Runner-up:** AZO
+- **Thesis (3-5 sentences):** VEEV is the only actionable name whose downside case is already substantially priced in: the stock is down ~15% in a month and ~19% off its high on sector-wide AI-disruption fear, not on a Veeva-specific miss, while the record is 8/8 beats and a guide raise at every print in the last year. The contrarian read is that the market is mis-modelling the disruption threat against a GxP-validated system of record with extreme switching costs and a Vault CRM migration already halfway done. But the beat itself is worth almost nothing — the CFO pre-announced on Nov 5 that Q3 will "meet or exceed" guidance — so the entire trade is the Q4 guide and the size of the fifth straight raise. That makes VEEV the least-bad actionable name, not a name to hold blindly through the print.
+- **Key evidence from the record:** 8/8 EPS beats with a +5.42% average surprise over four quarters; revenue accelerating to +17.6–18% YoY in Q2 FY27 (from +16.0%); Q2 FY27 beat-and-raise produced a ~+17% next-session reaction; guide raised at all four prints in the last year (Q1 FY27 +$45M revenue / +$0.20 EPS; Q2 FY27 +$42M / +$0.16).
+- **Priced-in risk (THE TRAP):** medium-high. The 15–19% selloff has de-risked the *beat* — a miss is the less likely branch — but the *raise* is what is priced in: five straight raises are now the expectation, and options imply ±12.1%, larger than the 9.13% average absolute historical reaction. A token raise or a reaffirm reads as a cut at ~34–35x forward earnings, and the Q3 FY26 precedent (beat + raise, stock DOWN) proves this name can fall on a good quarter. The trap is credible: the market is not paying for the beat, it is paying for a bigger-than-usual raise.
+- **The guide:** The market is carrying Q4 FY27 revenue of ~$940.75M and EPS of ~$2.29 (FY27 EPS $9.22, revenue ~$3.69B; FY28 EPS $10.16, revenue $4.13B). The run-rate supports the Q4 number *arithmetically*: FY27 guide $3.682–$3.687B minus nine-month actuals ($1,810.9M) minus Q3 at guide (~$933.5M) leaves ~$937–$942M for Q4, right on consensus. But arithmetic is not demand: Q3 guide already implies revenue deceleration to ~+15% YoY and only +0.4–0.8% QoQ, and a Q4 guide at consensus implies further deceleration to ~+12.5% YoY. The loss case is explicit: **beat but guided soft — Q4 guide below ~$938M, or an FY27 raise materially smaller than the usual ~$40M, and the stock falls despite beating its own numbers.** I disagree with research's guide-risk 4; the guide is the whole event and the bar for a rally is a raise, not a meet — guide risk is a 6 on my lens.
+- **Plan B**, with one sentence of justification. Plan A (hold through the print) carries the burden of proof, and a pre-telegraphed beat plus an implied move (±12.1%) larger than the historical average reaction (9.13%) does not meet it — the upside requires a larger-than-usual raise while the downside case (reaffirm reads as a cut) is the more probable disappointment.
+- **Fallback if the print disappoints:** Yes, hold 12–18 months. The moat case (system of record, GxP validation, Vault CRM commitments from 14 of the top 20, $6B 2030 run-rate reiterated) does not break on one soft guide; a gap-down-15%-and-hold is an opportunity, not a disaster, provided Vault CRM commitments hold and the Q4 guide is not cut outright.
+- **Event scenario:** beat-and-raise (raise ≥ ~$40M, Q4 guide ≥ ~$945M): +8% to +12%; in-line (Q3 beat, Q4 ~$938–942M, token or no raise): −2% to −6% (pre-announced beat earns no rally; cf. Q3 FY26 down on beat+raise, Q1 FY27 −0.6% to −3.4% on a raise); miss or soft guide (Q4 < ~$938M, FY raise < ~$20M or none): −10% to −15%.
+- **Top risk:** "Beat but guided soft" — a Q4 guide or FY raise that lands below the fifth-straight-raise expectation, compounded by the AI-disruption narrative swamping a clean quarter.
+- **Conviction (1-10):** 5
+
+## RANKED BALLOT
+
+1. VEEV — Sold-off beater; guide is the event
+2. MS — Cheapest setup; derated, no binary
+3. CTAS — Best business; worst risk/reward
+4. PAYX — Likely beat; sells off on tone
+5. AZO — Revenue missed 4/4; CFO gone
+
+### 1. VEEV
+The most compelling record in the field: 8/8 beats, revenue accelerating to +17.6–18%, and a raise at every print in the last year, now sitting ~19% off its high after a sector de-rating rather than a company miss. Reaction history is genuinely mixed — +17% on the Q2 FY27 beat-and-raise, but DOWN on the Q3 FY26 beat-and-raise — which is exactly why the guide, not the beat, decides this print. Guide risk is the whole trade: Q4 consensus ~$940.75M is arithmetically supported by the FY guide, but only a raise near the usual ~$40M clears the bar, and the Q3 guide already implies deceleration to ~15%. Priced-in risk is medium-high (implied ±12.1% vs 9.13% historical average absolute move). Rough moves: beat-and-raise +8% to +12% / in-line −2% to −6% / miss or soft guide −10% to −15%. **Plan B.**
+
+### 2. MS
+The cheapest setup in the field and the best risk/reward on valuation: ~12.5x forward against a ~15x five-year median, ~26% below its high, 8/8 beats with the largest average surprise (+11.18%), ROTCE above 20% for five straight quarters, and no deal binary or guide treadmill. The skeptic's caveats are real but second-order: two of the last four beats produced flat-to-down reactions (the market has stopped rewarding peak trading prints), equities +41% in Q3 is a hard comp, Q4 is seasonally the weakest trading quarter, and the date is unconfirmed (Jan 14 vs Jan 21). No formal guide exists to cut, so guide risk is low; the risk is the comp and the reaction, not the number. Rough moves: beat +3% to +6% / in-line −1% to −3% / miss −4% to −7%. **Plan B** — watchlist only; re-verify the date in early January.
+
+### 3. CTAS
+The best business in the field (41.4% ROE, record margins, revenue +10.9% and accelerating, first $3B+ quarter) and the worst risk/reward to hold through: it manages earnings to the decimal (+0.99% average surprise), so there is no beat cushion, and five straight raises are now expected — a token raise does nothing and a reaffirm reads as a cut. The FTC/UniFirst binary is the veto-grade risk: the decision window opens Dec 11, days before the Dec 17 print, with a $350M reverse termination fee if the ~$5.5B deal dies, and the stock sits at all-time highs at 37x forward with the mean target below the price. Rough moves: beat + meaningful raise + FTC clearance +5% to +10% / in-line or token raise −3% to −6% / reaffirm or FTC block −8% to −12%. **Plan B.**
+
+### 4. PAYX
+The bar is genuinely low — consensus equals management's own soft Q2 guide (~+4% revenue, ~40% margin) — and the beat record is 8/8, but this is the field's proven tone trade: the last print beat and sold off −9% to −11% on Management Solutions coming in "slightly below" expectations, and the average reaction across prints is negative despite the perfect beat record. Guide risk is moderate (consensus sits at the midpoint of management's own FY ranges), but ADP raised its guide while PAYX only reaffirmed, and the +9.2% 21-day run has recovered most of the September selloff into a print management pre-warned is soft. Rough moves: beat + clean tone +2% to +4% / in-line −2% to −5% / soft tone or margin-mix miss −7% to −10%. **Plan B.**
+
+### 5. AZO
+Left out of the top of the ranking deliberately: revenue has missed 4/4, the Zacks ESP is −3.4%, estimates were cut $38.10 → $35.39 in 60 days, the CFO resigned effective Nov 25 leaving an interim to defend LIFO/tariff accounting on his first call, and the comp engine is decelerating (domestic comps +1.6%, DIY −0.6%) while O'Reilly just printed +7.2% comps and raised its guide. Flat-comp guidance against SG&A growth of +8.5–9% is outright deleverage if comps go negative. It ranks last because it is the only name where the beat, the guide, the management transition, and the peer comparison all point the same way — down.
