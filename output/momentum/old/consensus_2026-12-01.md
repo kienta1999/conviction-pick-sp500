@@ -1,5 +1,3 @@
-> Run by: Muse Spark (muse-spark-1.3) — full panel
-
 # momentum consensus — as of 2026-12-01 (5 runs: 2026-11-27 → 2026-12-01)
 
 **Consensus top 3:** LLY, ISRG, EW
