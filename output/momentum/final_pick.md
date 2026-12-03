@@ -1,118 +1,100 @@
-> Run by: Muse Spark (muse-spark-1.3) — full panel
+> Run by: Muse Spark (unknown) — full panel
 
-# Final pick — stock-pick-momentum, run 2026-11-30
+# Momentum single pick — 2026-12-03
 
-## THE PICK: GE — GE Aerospace
+## THE PICK
 
-**GE Aerospace** (Industrials / Aerospace & Defense), price **\$323.94** (Fri 27 Nov 2026 close), market cap ~**\$334.7bn** (screen), analyst upside **+16.8%** (implied mean target ~\$378). It won 3 of 4 single-pick votes (A, C, D; B's top pick was LLY with GE as runner-up), 7 single-pick points, and the Borda ranking (38 pts, 3 #1 votes, average placement 1.50). Its probability-weighted expected value clears **+17.1%** over 12–18 months — above the protocol's **+15% EV guardrail** — so this run publishes as an actionable pick, not a pass.
+**GE — GE Aerospace**, Aerospace & Defense. Current price **\$337.01** (screen price field, Dec 1, 2026 close). Market cap **\$334.7bn**. Next earnings **2027-01-21** (49 days away — no POLICY.md earnings halving applies).
 
 ## One-paragraph thesis
 
-GE Aerospace is the only name in this field with a genuine, contracted, dollar-denominated shortage that got *bigger* under verification: a total backlog materially above **\$200bn** — commercial services alone above \$170bn, defence above \$30bn — with Q3 orders up 49% YoY while the only rival narrowbody engine has hundreds of aircraft grounded for 250–300-day shop visits. GE/CFM is the beneficiary: LEAP is the only engine on the 737 MAX and ~60% of A320neo deliveries, the installed base is expected to more than double from 2025 to 2030, and the spare-parts backlog still grew sequentially despite 26% year-to-date services growth — demand is outrunning GE's ability to deliver, and the customer cannot go elsewhere. The market prices it at 34.8x forward earnings, which is not cheap, but the backlog converts at today's pricing into low-double-digit services growth and \$3.5–4bn of incremental services revenue in 2027 alone. The debate is execution, not demand: LEAP deliveries must hit the +15% target and the receivables flag from Q3 must clear in Q4.
+GE Aerospace is the purest structural-shortage bet in the field: a decade of booked aircraft demand sits behind a sole-source engine franchise that airlines and airframers cannot in-source, build around, or wait out. CFM is the sole engine on the 737 MAX and ~60% of A320neo orders, with a \$212.1bn total remaining performance obligation — \$178.7bn of it services, a 40-plus-year aftermarket annuity — while Q4 shop visits are 100% booked with engines waiting and the spare-parts backlog exceeds 95%. The bottleneck (castings) is being bought outright via the \$11.75bn CPP acquisition, so the constraint is capacity to deliver, not demand to find. Three of the four panelists picked GE outright; the fourth picked its cheaper cousin PH and had GE as runner-up.
 
-## The shortage + backlog evidence (GE)
+## The shortage + backlog evidence
 
-- **Confirmed (corrected upward in Phase 3.5):** total backlog **materially above \$200bn** — commercial services backlog **>\$170bn** plus defence backlog **>\$30bn** (up >\$5bn in 2026). The dossier originally labelled the \$170bn figure as the total; verification showed it is the commercial-services figure alone, so the true total is higher, not lower. GE cited a ~\$190bn total as recently as Q4 2025.
-- **Confirmed:** Q3 2026 orders **\$19.0bn, +49% YoY**; Commercial Engines & Services orders **+58%** (services +23%, equipment +235%); defence orders +18% (GE Q3 2026 earnings release, 20 Oct 2026; verified).
-- **Confirmed:** the rival is crippled — **~650–835 GTF-powered A320neos grounded** at peak (RTX's own projection ~650; observed ~835 per Cirium, late 2025), with shop visits running **250–300 days** (vs ~60 days normal) and the recall running to the end of the decade (verified).
-- **Confirmed:** LEAP is the only engine on the 737 MAX and ~60% of A320neo deliveries; record **1,802 LEAP deliveries in 2025 (+28%)**, +15% targeted in 2026; Farnborough Jul 2026 commitments >1,800 engines including the largest LEAP agreement ever (>1,000 LEAP-1A, IndiGo); Oct 2026: >300 LEAP-1B with Turkish Airlines; LEAP installed base expected to more than double 2025→2030.
-- **Confirmed:** Q3 2026 adj. EPS **\$2.25 (+36%)**, adj. revenue \$13.3bn (+18%), op profit \$3.0bn (+30%); FCF **\$2.0bn in-quarter**, \$6.7bn year-to-date (+13%, 105% conversion); FY2026 FCF guidance raised to **\$9.1–9.4bn** (verified). Note: in-quarter FCF *fell* 14% YoY even as EPS rose 36% — the receivables flag below.
-- **2027 outlook (Baird, 10 Nov 2026):** commercial services growth low-double-digits, **\$3.5–4bn incremental services revenue** "mostly driven by the backlog". Defence: \$2.9bn five-year F414 support contract; NGAP down-selected to the next phase (Nov 2026).
-- **Backlog scale:** a >\$200bn backlog is more than 4x FY2025 revenue (\$45.9bn) — multi-year visibility, not a quarterly bump.
+- Total RPO **\$212.1bn at Sep 30, 2026** (+20.3% YoY), services **\$178.7bn**, equipment \$33.4bn (Q3 2026 10-Q; the \$180.4bn figure in an earlier dossier was the Commercial Engines & Services segment only — verified Dec 3).
+- Q3 total orders **\$19.0bn, +49% YoY**; CES orders \$15.3bn, +58%; defense backlog >\$30bn, up >\$5bn since Jan 1, 2026, 1.5x YTD book-to-bill.
+- Global commercial aircraft order backlog surpassed 17,000 units for the first time by mid-2026; Boeing 737 MAX backlog 4,381 aircraft ≈ 7.8 years at 47/month; Airbus ~7,500 A320 backlog ≈ 9 years at 70/month. 94% of 150+ aerospace leaders expect the shortage to persist at least another year (McKinsey/Aviation Week 2026 survey).
+- Q4 internal shop visits "100% booked, with additional engines waiting to enter the facilities"; spare-parts backlog exceeding 95%; LEAP shop-visit revenue +40% in Q3; spare-parts revenue +20%.
+- CFM ended 2025 with >12,900 LEAP engines on order (~6 years of production); 3,450 LEAP orders booked in 2025 vs 1,802 deliveries (1.9x book-to-bill).
 
 ## Why it's the category leader
 
-GE led by every scale measure in FY2025: revenue **\$45.9bn (+18%)** vs Pratt & Whitney \$32.9bn and Rolls-Royce \$19.7bn; Commercial Engines & Services operating margin **27.3%** (Q2 2026) vs P&W 8.3%. CFM powers ~3 in 4 commercial flights (GE Aerospace's own wording, covering GE and its joint-venture partners), and LEAP holds roughly 60–70% of new narrowbody engine selections — ~70% is the top of that estimate range, not a company-reported figure (verified). The Airbus A320neo order book is essentially sold out through 2032, and the Boeing + Airbus combined backlog is 15,461 aircraft — 11+ years of deliveries.
+CFM International (GE/Safran 50/50 JV through 2050) is the sole engine on the Boeing 737 MAX (100%) and holds ~60% of A320neo orders vs Pratt & Whitney's GTF at ~40%. CFM has ~70% share of the narrowbody engine market and GE alone holds ~40% of the global engine MRO market. Installed base ~50,000 commercial + ~30,000 military engines. Q3 2026: revenue +18% adjusted (\$13.3bn), adj EPS \$2.25 (+36%, beat \$2.02 consensus), operating profit +30%, margin 22.5% (+220bps); FY2026 FCF guidance raised to \$9.1–9.4bn.
 
-## Why it's irreplaceable — and the honest disintermediation caveat
+## Why it's irreplaceable
 
-The moat is certification plus capital intensity, not a patent wall: a commercial jet engine takes a decade and billions to certify, only ~3 firms on earth can make one at scale, and an airline or airframer cannot in-source it — the customer buys the engine, the spares, and the service contract, or it does not fly. The rival's grounding is the proof: when the GTF failed, airlines did not build their own engines, they waited — and ordered LEAP. The panel rates GE's disintermediation risk **low** — all four lenses agree — so the trap filter does **not** veto GE. The honest caveat is not in-sourcing but **the rival recovering**: if Pratt & Whitney fixes the GTF faster than expected and shop visits normalize, the share-gain leg stalls — and the second caveat is the cycle: a sharp air-travel downturn would stretch the backlog rather than cancel it, but the stock at 34.8x forward would still de-rate. A third watch item is the **receivables flag**: Q3 CFOA \$2.2bn (−14% YoY) and FCF \$2.0bn (−14%) despite profit +12%, on receivables growing with services billings and a larger balance due from airframers. Research judged it benign (timing, not deterioration), and verification confirmed the numbers — but if Q4 receivables grow again while full-year FCF conversion slips below 100%, the verdict reopens.
+No realistic in-sourcing threat: airlines and airframers do not build engines; Boeing/Airbus "will not risk a new airframe on an unproven supplier." The moat is certification + metallurgy + installed-base economics: LEAP took 8 years from launch (2008) to entry into service (2016) with 60 test engines; Safran only began recognizing profit on LEAP-1A service contracts 17 years later (2025). "No new company has entered commercial jet engines in more than 50 years." The aftermarket annuity runs 40+ years per engine, mostly under long-term flight-hour agreements (\$178.7bn services RPO). Substitute risk is limited to the next airframe generation (CFM RISE open-fan program) — a decade away — and to Pratt & Whitney's GTF, which is currently losing share due to its own durability/grounding crisis (~650 A320neo-family aircraft grounded at peak mid-2026). Disintermediation risk: **low**.
 
-## Scenarios & expected value (GE, price \$323.94, 27 Nov 2026 close)
+## Scenarios & expected value
 
-Built on the shortage math, not bare multiples — backlog-to-revenue conversion × pricing, anchored to the Q3 2026 baseline (total backlog >\$200bn, Q3 orders \$19.0bn, FY2025 revenue \$45.9bn, FY2026 FCF guide \$9.1–9.4bn).
+Adjudicated from the four ballots (supply-chain base +12–18% / bull +25–35%; growth base +20–30% / bull +40–50%; quality base +12–18% / bull +25–35%; contrarian base for GE +10–15% / bull +25–35%). All numbers are research scenarios, not guarantees.
 
-| Scenario | Target | Change | By when | What drives it |
+| Scenario | Price | Return vs \$337.01 | By when | What drives it |
 |---|---|---|---|---|
-| Bear | \$259 | −20.1% | 2027-Q2 | GTF repairs accelerate and LEAP's share-gain window narrows; LEAP deliveries miss the +15% target; services pricing rolls over; the Q3 receivables flag proves real and FCF conversion slips below 100%; the 34.8x multiple compresses toward ~28x on flat earnings |
-| Base | \$389 | +20.1% | 2027-Q2 | The >\$200bn backlog converts at today's pricing, services grow low-double-digits with \$3.5–4bn incremental services revenue in 2027, LEAP deliveries hit +15%, and the stock tracks toward its analyst mean target (~\$378) plus backlog-driven delivery |
-| Bull | \$454 | +40.2% | 2027-Q4 | The shortage extends: GTF repairs drag on, LEAP deliveries beat +15%, spares pricing compounds, defence backlog keeps growing, and the market re-rates GE from a cyclical industrial toward a backlog-backed compounder (~40x forward) |
+| Bear | \$290 | −14.0% | 2027-Q2 | Castings constraint persists, LEAP deliveries stall near the Q3 +5% pace, and an air-travel demand shock hits the aftermarket; Q3 FCF fell 14% YoY and the receivables flag (see below) turns out not to be benign |
+| Base | \$405 | +20.2% | 2027-Q4 | The \$178.7bn services RPO converts through the fully booked shop network; LEAP shop-visit revenue keeps compounding near the Q3 +40% pace; FY2026 FCF lands at \$9.1–9.4bn |
+| Bull | \$465 | +38.0% | 2028-Q2 | CPP castings capacity (closing H2 2027) unblocks LEAP deliveries materially above the Q3 pace, the defence backlog keeps its 1.5x book-to-bill, and the market pays up for the annuity |
 
-**Probabilities — 20% bear / 55% base / 25% bull.** The base is the most likely path: the backlog is contracted and dollar-denominated, ~\$19bn of orders arrived in a single quarter, and the 2027 services outlook is already published — this is delivery, not hope. The bear is held at 20%, not lower, because the stock is priced at 34.8x forward and the receivables flag is genuinely unresolved until Q4 — but not higher, because a >\$200bn backlog cushions a demand air-pocket in a way a spot-price thesis cannot. The bull is held at 25% — not higher despite a genuine shortage — because it requires both the GTF problem to persist *and* a re-rating the market has not yet granted.
+**Probabilities: bear 25% / base 50% / bull 25%.** Base gets the weight because the demand is already contracted (\$212.1bn RPO, shops 100% booked) — the question is delivery pace, not whether the demand exists. Bear gets 25%, not the default, because the doctrine's names are late-cycle cyclicals and the delivery constraint is real (LEAP deliveries grew only 5% in Q3); bull gets 25% because the 2027 delivery acceleration depends on a CPP close that is still two quarters away.
 
-**Expected value:** EV = 0.20 × \$259 + 0.55 × \$389 + 0.25 × \$454 = **\$379.25**, i.e. **+17.1%** vs the current price of \$323.94.
+**Expected value:** EV = 0.25 × \$290 + 0.50 × \$405 + 0.25 × \$465 = \$72.50 + \$202.50 + \$116.25 = **\$391.25, +16.1% over the current \$337.01**. That clears the +15% EV guardrail — narrowly, as it did yesterday (+16.0%).
 
-**EV guardrail: PASSED.** +17.1% > +15% over 12–18 months. The clear is not thin in the way yesterday's was, but it is carried by the base case landing near the analyst mean target — if the base case delivered only +15% instead of +20%, the EV would fall to ~+14.3% and fail. This run publishes as an actionable pick, with that sensitivity stated, not smoothed over.
-
-**Market-implied scenario:** the current price sits between bear and base, roughly midway — the market is pricing backlog delivery but not the bull case of shortage extension plus re-rating. GE trades ~14% below its implied analyst mean target (~\$378, from +16.8% screen upside), but analyst upside is not the same as EV upside, and the EV is what the guardrail measures.
+**Market-implied scenario:** the current price sits closest to base — the \$337.01 close is below the base target but the 36.2x forward PE already prices much of the shortage; the stock trades above neither the analyst mean target (analyst upside +12.3%) nor the bull case, so the market is paying for the shortage but not for a delivery acceleration.
 
 ## Key swing factors
 
-1. **LEAP delivery execution** — +15% targeted in 2026; a miss is the fastest way the bear case fires, since the share-gain leg depends on shipping engines the rival cannot.
-2. **GTF repair pace** — shop visits at 250–300 days are the shortage; every month they shorten is a month of GE's window closing.
-3. **Services conversion** — the spare-parts backlog growing sequentially despite 26% YTD services growth is the thesis in one line; a sequential decline would be the first crack.
-4. **Receivables / cash conversion** — Q4 must show FCF conversion back above 100% for the full year; a second quarter of receivables outrunning profit reopens the flag.
-5. **Multiple** — at 34.8x forward, GE is the most expensive name in the top 3; the bull leg needs a re-rating, and a de-rating is the bear leg.
+1. LEAP delivery pace — Q3 grew only 5% (+26% YTD); the castings constraint is the gating factor.
+2. Shop-visit and spare-parts conversion — LEAP shop-visit revenue +40% in Q3 is the annuity compounding; a slowdown is the first sign of demand softening.
+3. CPP acquisition close (H2 2027) and its \$11.75bn price (~26x 2027 EBITDA pre-synergies, funded with \$7bn cash + new debt).
+4. Cash conversion — Q3 FCF fell 14% YoY to \$2.0bn; YTD FCF conversion is 105%, but Q4 must confirm the receivables story (see below).
+5. Air-travel demand — any demand shock hits the aftermarket annuity first.
 
-## EPIC driver table (GE)
+## EPIC driver table
 
 | Driver | Effect | Predictability | Independence | Consensus-gap |
 |---|---|---|---|---|
-| Contracted backlog (>\$200bn total) + Q3 orders +49% | ✓ — the revenue engine, more than 4x FY2025 revenue in backlog alone | ✓ — dollar-denominated, multi-year, with a published conversion profile | ✓ — the market sees "aerospace cyclical", not a certified-duopoly shortage with contracted visibility | ✓ — the dossier itself under-labelled the backlog at \$170bn; the verified total is materially larger |
-| Certified-duopoly lock-in (LEAP only engine on 737 MAX; GTF grounded) | ✓ — protects share and pricing through the cycle | ✓ — certification timelines, not sentiment | ✓ — systematically underweighted vs patent moats | ✓ — few investors model an engine grounding as a multi-year share transfer |
-| Services annuity (spare-parts backlog rising despite 26% YTD growth) | ✓ — the compounding leg | — — depends on flight hours and airline capex, which can pause | — — the market already knows services are profitable | — — no gap here; this leg is consensus |
+| \$178.7bn services RPO converting through 100%-booked shops | ✓ | ✓ | ✓ | The market prices GE as a 36x industrial; the services annuity is a 40-year toll, not a cycle — the gap is duration, not demand |
+| LEAP delivery acceleration once CPP castings capacity lands | ✓ | — | ✓ | Consensus models the Q3 +5% delivery pace forward; the CPP close is the binary that changes it |
+| Defence backlog compounding (>\$30bn, 1.5x book-to-bill) | ✓ | ✓ | — | Defence is a smaller, well-flagged part of the story — less of a gap |
 
-Why these drivers beat the deprioritized ones: the first two are the only ones that are both material and mis-weighted — the backlog is the growth engine and the lock-in is what keeps it. The services annuity is real but fully consensus, and the defence backlog (>\$30bn) is a stabilizer, not the thesis driver.
+Why these drivers beat the deprioritised ones: the narrowbody share gains and the Turkish Airlines order are already in the backlog; the FCF guide raise is the outcome, not the driver. A thesis with no consensus gap would be buying beta — here the gap is that the market treats a contracted 40-year annuity as a cyclical industrial multiple.
 
 ## Sizing note (from POLICY.md)
 
-The owner's pre-committed policy, applied to this pick's numbers — not personalised advice. raw = (EV/price − 1) / (1 − bear/price) = 0.171 / (1 − 259/323.94) = 0.171 / 0.201 = 0.85. size = min(5%, 2.5 × 0.85) = min(5%, 2.13%) = **2.13%** of investable capital. POLICY.md §1.4 (pilot regime) halves that again until the §5 conditions are met, so the policy size is **1.06%**. Next earnings are 21 Jan 2027 — not within 10 days — so no earnings halving applies. The 15% system cap across all open picks from this system still applies (scorecard.py prints current recorded exposure). Cash-only per POLICY.md §2: no margin, no options as leverage substitutes. The scenario numbers feeding raw are AI-panel research estimates, not measurements — treat the formula as a discipline that forces downside math before money moves, and the caps as the real risk control. Never size up because the formula "says so"; only ever size down from it. Before any order, run the POLICY.md §3 deployment checklist (overlap with existing holdings, total open exposure ≤ 15%, record the actually deployed size in the ledger row).
+The repo's pre-committed policy, applied with this pick's numbers: raw = (EV/price − 1) / (1 − bear/price) = (391.25/337.01 − 1) / (1 − 290/337.01) = 0.161 / 0.140 = 1.15. Size = min(5%, 2.5 × raw) = min(5%, 2.89%) = **2.89% of investable capital**. No earnings halving: next earnings are 2027-01-21, 49 days away. 15% system cap, cash-only. This is the owner's written policy being applied, never personalised advice.
 
 ## Holding period & exit plan
 
-Recommended hold horizon 12–18 months, tied to the thesis timeline: the Q4 2026 print (Jan 2027) confirms LEAP delivery execution and whether the receivables flag clears, H1 2027 prints show the backlog converting into services revenue, and the re-rating — if it comes — arrives through 2027 as the GTF shortage persists. Base target \$389 by ~2027-Q2; bull target \$454 by ~2027-Q4 if the shortage extends and the market re-rates; exit if it hits the downside trigger price **\$259** (the bear target, which doubles as the stop) or any thesis-break trigger fires.
+Recommended hold horizon 12–18 months, tied to the thesis timeline: base target \$405 by ~2027-Q4; bull target \$465 by ~2028-Q2 if CPP castings capacity unblocks LEAP deliveries. Exit if it hits the downside trigger price \$290 or any thesis-break trigger fires. Thesis-break exit triggers: backlog shrinking (total RPO falling YoY or Q3's +49% order growth reversing), pricing rolling over (LEAP shop-visit revenue growth turning negative), margins peaking QoQ (operating margin falling from the Q3 22.5% print), a customer announcing in-sourcing (not applicable here — the equivalent is Pratt & Whitney's GTF recovering share on the A320neo), or Q4 FCF falling again while receivables keep climbing (the receivables flag turning non-benign).
 
-**Thesis-break exit triggers (sell now, the story changed):** backlog shrinking QoQ; LEAP deliveries missing the +15% target two quarters running; spare-parts backlog declining sequentially; Q4 receivables growing again with full-year FCF conversion below 100%; Pratt & Whitney announcing a materially faster GTF fix with shop visits normalizing; a customer announcing in-sourced engine work (not credible today, which is why it would matter if it ever happened).
-
-**Leverage-safety note:** a cyclical aerospace name at 34.8x forward can draw down 20%+ fast on a delivery miss or a travel downturn, and the payoff is back-end loaded — the bad news would arrive in 2027 guidance while the stock is still priced for delivery. That is brutal with margin. Size for the possibility that the cycle, not the backlog, is what moves first. This is risk education, not a leverage recommendation — never a specific leverage ratio or position size.
+Leverage-safety note: GE is a high-beta cyclical industrial at 36.2x forward earnings; a demand shock or delivery stall can draw the stock down 30%+ fast, which is brutal with margin. This is risk education, not a leverage recommendation — never a specific leverage ratio or position size.
 
 ## Key risks
 
-- **Receivables flag unresolved:** Q3 CFOA and FCF both fell 14% YoY while profit rose; judged benign on timing, but Q4 is the test.
-- **Delivery execution:** LEAP +15% in 2026 is a target, not a fact; a supply-chain slip hands the window back to the rival.
-- **Rival recovery:** a faster-than-expected GTF fix is the single biggest thesis risk — the shortage is the thesis.
-- **Valuation:** 34.8x forward leaves little room for a stumble; the stock is only +11.0% over 12 months and sits 14.9% below its 52-week high, but the multiple is full.
-- **Cyclicality:** air travel is cyclical; a sharp downturn stretches the backlog rather than cancelling it, but the stock would still de-rate.
-- **The trap case:** a customer in-sourcing jet engines is not credible — airlines and airframers cannot build certified engines — so the trap is a rival fix or a cycle turn, not disintermediation.
+- **Valuation:** 36.2x forward PE — the shortage is well known and largely priced in; any air-travel demand shock hits the aftermarket annuity.
+- **Execution:** LEAP deliveries grew only 5% in Q3 (vs +26% YTD); CPP does not close until H2 2027 and is priced at ~26x 2027 EBITDA pre-synergies, funded with \$7bn cash + new debt.
+- **Cash conversion:** Q3 FCF fell 14% YoY to \$2.0bn; cash from operations also −14%.
+- **Earnings-quality flag — RECEIVABLES_OUTRUN: judged benign (re-checked Dec 3).** Receivables \$14,019m at Sep 30, 2026, +31.4% YoY vs revenue +16–18% — volume-driven on a +49% order book; YTD FCF \$6.7bn, +13% YoY, 105% FCF conversion. Watch item, not a reversal: confirm in Q4.
+- **Customer concentration in airframers** (Boeing/Airbus production rates cap engine deliveries) and defence budget risk; GTF recovery could restore A320neo share balance over time.
 
 ## What was verified
 
-Phase 3.5 (independent verifier subagent, `parts/2026-11-30/verification.md`): **12 CONFIRMED, 1 CONTRADICTED, 1 UNVERIFIED** across 14 claims.
-
-- **GE:** orders \$19.0bn +49% / CES +58%, adj. EPS \$2.25 +36%, FCF \$2.0bn with FY26 guidance raised to \$9.1–9.4bn, GTF groundings 650–835 with 250–300-day shop visits — all confirmed from the 20 Oct 2026 earnings release and call. **Contradicted:** the dossier's backlog arithmetic — total >\$170B / commercial services >\$170B / defence >\$30B cannot all hold. The \$170bn+ figure is the **commercial-services** backlog alone; defence adds \$30bn+ on top, so the true total is materially above **\$200bn**. The correction *strengthens* the thesis, and the dossier has been corrected in both its dated and pointer copies. LEAP ~70% share is the top of a 60–70% estimate range (trade press), and "CFM powers ~3 in 4 commercial flights" is GE Aerospace's wording covering GE and its joint-venture partners, not CFM alone.
-- **LLY:** Q3 incretins \$16.07bn (Mounjaro \$10.72bn, Zepbound \$5.35bn), ~63% vs Novo 36.6% US share, realized prices −15%, Novo \$675/month from 1 Jan 2027 — all confirmed. Retatrutide's two figures resolve into two trials: 20.9% head-to-head in T2D (TRANSCEND-T2D-2, 28 Oct 2026) vs 28.3% in obesity without diabetes (TRIUMPH-1, 21 May 2026). **Unverified:** the "4–6 years and \$5–10B to replicate" manufacturing estimate — no source found; patents to 2036+ confirmed, and the dossier now softens the replication figures to an unsourced estimate.
-- **CBOE:** 25-year S&P DJI licence through 2051, October index ADV 6.9m record, SPX 0DTE 3.58m record, Q3 net revenue \$712.2m — all confirmed. Two sub-details were unsourced and have been dropped from the dossier: "longest S&P agreement ever" and "S&P binary options".
-- **ANET:** deferred revenue \$6,839.5m, down \$26.4m sequentially (first decline since Q2 2023, not "since 2024" as the dossier said), 46.9% of Q3 revenue drawn from the opening balance — confirmed; Nvidia passing Arista in datacenter Ethernet switching confirmed (IDC Q1 2026: 21.5% vs 20.7%).
-
-No verification finding is load-bearing against the GE pick or the ranking — the one contradiction makes the backlog bigger, and the ranking stands.
+Phase 3.5 verification (`parts/2026-12-03/verification.md`): 14 claims checked on GE, PH and WAB — **14 CONFIRMED / 0 CONTRADICTED / 0 UNVERIFIED**. For GE: total RPO \$212.1bn (services \$178.7bn) confirmed against the Q3 10-Q; Q3 orders \$19.0bn +49%, Q4 shops 100% booked, spare-parts backlog >95% confirmed; CFM sole engine on 737 MAX and ~60% of A320neo orders confirmed; Q3 adj EPS \$2.25 (+36%) and FY2026 FCF guide \$9.1–9.4bn confirmed (one press source cited a \$2.01 rather than \$2.02 consensus — the beat holds either way); CPP \$11.75bn acquisition confirmed via 8-K. Minor notes: Boeing's \$745bn backlog figure is total company backlog (commercial + defence + services), not the value of the >6,300 commercial jets alone; WAB's 75%/90% locomotive shares are a 2021-vintage estimate restated in 2023 litigation, not a current disclosure.
 
 ## The panel
 
-| Lens | Top pick | Runner-up | Conviction |
-|---|---|---|---|
-| A — Supply-chain | GE | ANET | 8/10 |
-| B — Growth/momentum | LLY | GE | 7/10 |
-| C — Quality/moat | GE | LLY | 8/10 |
-| D — Contrarian/risk skeptic | GE | CBOE | 7/10 |
+- **A (supply-chain analyst):** GE, conviction 8/10; runner-up PH. "\$212.1bn RPO, sole MAX engine."
+- **B (growth/momentum investor):** GE, conviction 8/10; runner-up PH. Fastest-compounding name that satisfies the whole doctrine.
+- **C (quality/moat & irreplaceability):** GE, conviction 8/10; runner-up CBOE. "Decade backlog, uncopyable engine moat."
+- **D (contrarian/risk skeptic):** PH, conviction 7/10; runner-up GE. PH is the cheaper way to own the same aerospace shortage (23.3x vs 36.2x forward PE) — the one dissent, on price, not on the thesis.
 
-Single-pick tally (top pick 2 pts, runner-up 1): **GE 7, LLY 3, ANET 1, CBOE 1.** Adjudication: three lenses converge on GE because it is the only name pairing a genuine, verified, contracted shortage with a moat no customer can in-source — the shortage is real (A), the moat is uncopyable (C), and the backlog is bigger than the dossier first said (D's skepticism found the error and it cut in GE's favour). B's LLY case is the fastest compounder in the field (36.3% TTM revenue growth, Q3 incretins \$16.1bn), but its acute shortage is resolved (producing ahead of demand since March 2026) and the story is now volume-vs-price, with realized prices −15% and Novo cutting list prices from January — explosive upside needs the pipeline legs to outrun pricing pressure. The trap filter does not veto GE (disintermediation risk low, all four lenses agree). GE also leads the Borda ranking (38 pts), so the single pick and the ranked #1 agree — no adjudication conflict.
+Adjudication: GE wins 3 of 4 top picks and the weighted tally (top pick 2, runner-up 1): GE 7, PH 4, CBOE 1. The trap cannot touch GE — no customer can in-source a jet engine — so no veto applies. D's valuation objection is real and is carried in the bear case and the narrow +16.1% EV clearance, but it does not overturn three lenses agreeing on the strongest shortage in the field. Today's single pick is also the consensus #1 (see `final_ranking_2026-12-03.md`): GE leads the 5-run consensus with 40 points and 4 straight daily #1s.
 
-## Screen metrics (GE, from shortlist_2026-11-30.json)
+## Screen metrics
 
-Composite 0.586; revenue growth (TTM) +16.2%; operating margin 19.7%; ROE 50.2%; net debt/EBITDA 0.93; 12m return +11.0%; dist. from 52w high −14.9%; dist. from 200d SMA +0.1%; forward PE 34.8; trailing PE 36.2; analyst upside +16.8%; next earnings 21 Jan 2027 (52 days).
+From `shortlist_2026-12-03.json`: composite 0.582; rev growth TTM +16.1%; operating margin 20.4%; return on equity 50%; ret 12m +13.5%; dist from 52w high −11%; analyst upside +12.3%; forward PE 36.2; net debt/EBITDA per screen; next earnings 2027-01-21.
 
-## Price note
+## Disclaimer
 
-Price \$323.94 is the Fri 27 Nov 2026 close (screen's price field). The market was closed Thu 26 Nov for Thanksgiving and ran a short session Fri 27 Nov.
-
-*Research output, not financial advice. Dated 2026-11-30. Run by Muse Spark — full panel.*
+Research output, not financial advice. Dated 2026-12-03. All scenario numbers are research scenarios, not guarantees.
