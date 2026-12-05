@@ -1,0 +1,90 @@
+[
+  {
+    "stage": "1 profitable",
+    "in": 503,
+    "out": 401,
+    "dropped": 102
+  },
+  {
+    "stage": "2 US company",
+    "in": 401,
+    "out": 401,
+    "dropped": 0,
+    "skipped": "not applicable in earnings mode (domicile does not affect a print)"
+  },
+  {
+    "stage": "3 TTM rev growth>0",
+    "in": 401,
+    "out": 361,
+    "dropped": 40
+  },
+  {
+    "stage": "4 leverage ok",
+    "in": 361,
+    "out": 273,
+    "dropped": 88
+  },
+  {
+    "stage": "5 reports <=45d",
+    "in": 273,
+    "out": 22,
+    "dropped": 251
+  },
+  {
+    "stage": "5b mktcap>=$20B",
+    "in": 22,
+    "out": 19,
+    "dropped": 3
+  },
+  {
+    "stage": "5c has >=4q history",
+    "in": 19,
+    "out": 19,
+    "dropped": 0
+  },
+  {
+    "stage": "5c misses<2 of 4q",
+    "in": 19,
+    "out": 18,
+    "dropped": 1
+  },
+  {
+    "stage": "5d beat->up rate>50%",
+    "in": 18,
+    "out": 10,
+    "dropped": 8
+  },
+  {
+    "stage": "6 op margin>sector med",
+    "in": 10,
+    "out": 7,
+    "dropped": 3
+  },
+  {
+    "stage": "6b earnings quality",
+    "in": 7,
+    "out": 7,
+    "dropped": 0
+  },
+  {
+    "stage": "7 0<fwdPE<60",
+    "in": 7,
+    "out": 7,
+    "dropped": 0
+  },
+  {
+    "stage": "8 niche leaders",
+    "in": 7,
+    "out": 7,
+    "dropped": 0,
+    "skipped": "not applicable in earnings mode (stage 5b market-cap floor instead)"
+  },
+  {
+    "stage": "9 trim to target",
+    "in": 7,
+    "out": 7,
+    "dropped": 0,
+    "target": 50,
+    "trimmed": false
+  }
+]
