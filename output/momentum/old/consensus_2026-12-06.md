@@ -1,5 +1,3 @@
-> Run by: Avocado 5.16 (avocado-5.16) — full panel
-
 # momentum consensus — as of 2026-12-06 (5 runs: 2026-12-02 → 2026-12-06)
 
 **Consensus top 3:** GE, MSFT, ANET

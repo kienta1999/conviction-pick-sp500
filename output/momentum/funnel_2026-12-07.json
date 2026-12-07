@@ -1,0 +1,60 @@
+[
+  {
+    "stage": "1 profitable",
+    "in": 503,
+    "out": 397,
+    "dropped": 106
+  },
+  {
+    "stage": "2 US company",
+    "in": 397,
+    "out": 379,
+    "dropped": 18
+  },
+  {
+    "stage": "3 TTM rev growth>0",
+    "in": 379,
+    "out": 341,
+    "dropped": 38
+  },
+  {
+    "stage": "4 leverage ok",
+    "in": 341,
+    "out": 255,
+    "dropped": 86
+  },
+  {
+    "stage": "5 above 200d SMA",
+    "in": 255,
+    "out": 164,
+    "dropped": 91
+  },
+  {
+    "stage": "6 op margin>sector med",
+    "in": 164,
+    "out": 81,
+    "dropped": 83
+  },
+  {
+    "stage": "7 0<fwdPE<60",
+    "in": 81,
+    "out": 80,
+    "dropped": 1
+  },
+  {
+    "stage": "8 niche leaders (N=2,R=0.2,R2=0.5)",
+    "in": 80,
+    "out": 63,
+    "dropped": 17,
+    "leaders_per_subindustry": 2,
+    "coleader_ratio": 0.2,
+    "coleader_2nd_ratio": 0.5
+  },
+  {
+    "stage": "9 trim to target",
+    "in": 63,
+    "out": 50,
+    "dropped": 13,
+    "target": 50
+  }
+]

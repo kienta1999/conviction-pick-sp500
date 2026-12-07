@@ -1,0 +1,99 @@
+> Run by: Muse Spark (muse-spark-1.3) — full panel
+
+# Research batch 4 — DECK, HOOD — RUN_DATE 2026-12-07, MODE dip
+
+Prices as given in brief (Dec 4, 2026 close): DECK $80.31; HOOD $69.06. Research date Dec 7, 2026. Sources are web search results / filings as cited; where a figure could not be verified it is marked "not found".
+
+---
+
+## DECK — Deckers Brands (HOKA, UGG, Teva)
+
+Snapshot (brief): $80.31, −33.6% vs 52-wk high, −16.6% vs 200-day SMA, 12m −15.4%, fwd PE 9.8x, trailing PE 10.7x, mean target $96.98 (+20.8%), rev growth +4.9%, op margin 23.6%, ROE 44.3%, net debt/EBITDA −0.48x (net cash). Next earnings ~2027-01-28 (fiscal Q3 FY2027).
+
+### 1. Why it's down — temporary vs permanent
+The fall is a growth de-rating, not a collapse. Deckers hit a split-adjusted all-time closing high of $223.11 on Jan 30, 2025, then fell 48.95% in calendar 2025 and touched a three-year low of $77.20 intraday on Sep 30, 2026 (Simplifying Finance, Dec 2, 2026). It lost ~30% between late July and mid-September 2026 alone (TradingView/MarketBeat, Oct 27, 2026).
+- Jan 2025: outlook disappointed after HOKA had grown 24% in FY2025 — the market had priced hyper-growth.
+- Oct 22, 2026 (fiscal Q2 FY2027, quarter ended Sep 30): revenue $1.481bn, +3.5% YoY, a record quarter but a miss vs ~$1.51bn consensus and vs management's own ~5% guide; shares fell ~5% on Oct 23 to $81.01. Management cut FY2027 revenue guidance to $5.700–5.725bn from $5.86–5.91bn (reaffirmed only one quarter earlier), cut HOKA growth to high-single-digits from low-double-digits and UGG to low-single-digits from mid-single-digits. EPS guidance was raised to $7.80–7.95 from $7.35–7.50 — but ~$0.52 of that is a one-off IEEPA tariff refund; ex-refund it is ~$7.28–7.43, slightly below the prior outlook.
+- Demand signals: DTC sales −1.8%, DTC comparable sales −6.4%; HOKA DTC only +~4% (vs +17% in Q1), UGG DTC −~8%; domestic sales flat/−0.4%; ~$22m of revenue pushed out by a European logistics-provider disruption. Management acknowledged several calendar-2026 HOKA franchise updates (Transport, Kawana, Solimar) "failed to resonate" and that HOKA is losing share below the $120 price point.
+- Offset: gross margin 60.5% (+430bp YoY, ~310bp of it the tariff refund, ~120bp underlying on full-price selling/mix); operating income $389.5m; the business is still growing and highly profitable — it is a deceleration, not a loss.
+- **Verdict: mostly TEMPORARY / cyclical-maturation** — a high-multiple growth stock re-rated as HOKA normalises from 24% to high-single-digit growth plus a soft US consumer and promotional footwear market. Not permanent impairment yet, but the "failed to resonate" product misses and sub-$120 share loss are the early-warning signs that would make it structural if repeated in 2027.
+
+### 2. Moat / AI-irreplaceability — score 7/10
+Moat is brand + product performance, not technology: HOKA's maximal-cushion running identity and UGG's sheepskin-fashion franchise, both with premium pricing power (60%+ gross margin, disciplined full-price selling). No factory ownership — outsourced manufacturing — so the moat is design, brand equity and wholesale/DTC distribution, which is real but fashion-cycle-vulnerable. AI cannot replace a shoe you wear, design or fit-test; AI can help rivals design/copy faster and can optimise marketing and demand forecasting, but it does not commoditise the physical product or the run-club/community identity. Threat is ordinary competition (see §6), not AI substitution. Score 7: durable brands, no AI kill-shot, but footwear fashion is inherently perishable.
+
+### 3. Rebound catalyst
+- Product pipeline, back-end loaded: Bondi 10 in January 2027, Mach 8, $115 FlyPace, $325 Bondi Ultra X; "strong Mach Pro bookings"; HOKA widening price range in both directions (up and down) to attack the sub-$120 gap; external review of marketing deployment commissioned.
+- Q3 FY2027 earnings ~Jan 28, 2027 is the next test — it is the peak UGG/holiday quarter (Q3 FY2026 revenue was $1.96bn, the year's biggest). A DTC-comp stabilisation or a Q4 acceleration (management's FY guide depends on a Q4 HOKA acceleration) would re-rate the stock; guidance for Q3 is only low-single-digit growth, so the bar is low.
+- Capital return as a floor: $299.3m buybacks in Q2 at $93.65 avg, $637.5m in H1 FY2027 (~6.5m shares), ~$4.4bn remaining authorisation at Sep 30, 2026; FY2027 buyback assumption raised to ~$1.0bn. Share count already ~8% lower YoY.
+- Timing: Jan 2027 product launches + Jan 28 earnings are the near-term catalysts; a durable rebound needs HOKA re-acceleration evidence by Q4 FY2027 (quarter ending Mar 2027).
+
+### 4. Balance-sheet survival
+Fortress. 10-Q filed Oct 29, 2026 (quarter ended Sep 30, 2026): cash $1.210bn (vs $1.907bn at Mar 31, 2026, after $637.5m of H1 buybacks), **no outstanding borrowings**, inventories $861m, stockholders' equity $2.321bn. FY2026 free cash flow >$1bn (per company commentary cited in research); TTM FCF ~$1.05bn per RockFlow. No distress or dilution risk whatsoever — the risk is overpaying for buybacks at $93–99 while the stock falls, not solvency.
+
+### 5. Margin of safety / valuation
+Genuinely cheap vs its own history. Fwd PE 9.8x (brief) / 10.2x (GNG Research, Dec 4, 2026) vs trailing ~10.6–11.2x; 5-year median PE 16.6x and 10-year median 14.5x (GNG, month-end medians through Nov 2026) — current trailing PE ~23% below the 10-year median; year-end PEs were 33.0x (2024), 24.0x (2023), 14.6x (2025). Peer median PE ~13.4x (GNG). P/S ~2.0x vs 5-year median 3.2x. Mean target $96.98 (+20.8%); target range is wide ($65–$137 per RockFlow), and the analyst consensus is Hold (26 analysts: 11 Hold, 4 Sell per MarketBeat via TradingView, Oct 27, 2026) — the Street is not enthusiastic. Cheap is real, but the multiple compression is the market pricing HOKA as ex-growth; if growth stays high-single-digit, ~10x is a bargain; if it falls to low-single-digit, ~10x is roughly fair. Verdict: cheap on history, with the cheapness earned until growth stabilises.
+
+### 6. Category position
+Still a share-gainer globally, but losing at the margin in the US. HOKA FY2026 sales $2.59bn (+15.9%) and UGG $2.74bn, both records; FY2026 revenue $5.47bn (+9.8%). Circana: HOKA gained ~2pts of US road-running share in the 12 months to late Sep 2025. But Brooks holds US #1 adult performance-running share for 11 straight quarters (Circana), On grew 17.2% in Q3 2026 (DTC +25%) and ASICS +35.9% in Q2 2026, while HOKA slowed to +6.8% in the Sep 2026 quarter. Management itself concedes share loss below $120. UGG remains the dominant premium sheepskin boot with pricing power, but DTC −8% shows its fashion cycle is also cooling. Not #1 in running (Brooks is, Nike still largest overall); #1 in maximal-cushion identity, #1 in UGG's niche. The dip is partly share loss at the low end, not a collapse at the top.
+
+### 7. Value-trap risk (bear case)
+HOKA was a one-decade compounding story (24% growth) that is now a mid-single-digit brand in a promotional market; if the 2027 launches (Bondi 10, Mach 8, FlyPace) also fail to resonate, the de-rating continues toward a low-teens ex-growth multiple on flat earnings — $65 low target. UGG is fashion-exposed and DTC comps −6.4% show the consumer is trading down; tariff-refund EPS flattery ($0.52 FY) masks a ~3% underlying operating-profit decline. Buybacks at $94–99 while the stock is $80 destroy value if the multiple never recovers. A falling knife that never recovers looks like: two more quarters of DTC-comp declines + another guidance cut + HOKA growth sliding to mid-single digits.
+
+### 8. Rebound score and verdict
+**Rebound score: 6/10.** **Verdict:** A genuinely cheap, net-cash, high-margin brand house whose dip is a growth de-rating, not distress — worth a dip bet only if you believe the Jan–Mar 2027 HOKA relaunch re-accelerates growth; otherwise it grinds sideways as a value trap at ~10x.
+
+### Screen flag — RECEIVABLES_OUTRUN (DECK)
+10-Q (Sep 30, 2026): trade receivables $675.2m vs $319.0m at Mar 31, 2026 (+112%); inventories $487.0m → $860.8m; payables $384.5m → $647.9m over the same period. Allowance for doubtful accounts also rose, $38.2m → $61.9m. YoY Sep-2025 receivables figure: not found in sources consulted. Explanation: this is overwhelmingly **seasonal wholesale sell-in ahead of the peak Q3 (holiday/UGG) quarter** — Deckers builds inventory and ships to wholesale partners in Q2, and wholesale grew 5.5% (HOKA wholesale +9%) while DTC fell. Payables rose in parallel, funding much of the build, which is the normal seasonal pattern for this company (same build Mar→Jun: inventory $487m → $808m, payables $385m → $726m). The amber tint: wholesale is outrunning DTC end-demand (DTC comps −6.4%), so some of the receivables growth is sell-in ahead of sell-through — if holiday sell-through disappoints, returns/markdowns follow. **One-line verdict: mostly benign seasonal wholesale build, not channel-stuffing — but watch it, because wholesale outrunning a −6.4% DTC comp is exactly how a value trap starts.**
+
+---
+
+## HOOD — Robinhood Markets
+
+Snapshot (brief): $69.06, −49.6% vs 52-wk high, −23.8% vs 200-day SMA, 12m −48.3%, fwd PE 20.2x, trailing PE 34.7x, target $123.55 (+78.9%), rev growth +16.4%, op margin 45.7%, ROE 21.5%. Next earnings 2027-02-10 (Q4 FY2026; Finnhub estimate Feb 8, 2027).
+
+### 1. Why it's down — temporary vs permanent
+A crypto-cycle + multiple de-rating, amplified by idiosyncratic November headlines. 52-week high $139.75 on Dec 9, 2025; 52-week low $61.26 on Nov 25, 2026; closed at a 52-week closing low of $62.17 on Nov 20, 2026 (Finnhub; Tickeron).
+- Q1 2026 (Apr 28, 2026): crypto revenue −47% to $134m; shares −8% post-market; revenue $1.07bn missed ~$1.14bn consensus.
+- Q3 2026 (Oct 27, 2026): record revenue $1.42bn (+12% YoY) but diluted EPS $0.51, −16% YoY, missed ~$0.55–0.56 consensus; crypto revenue −55% to $120m (Bitcoin −28% over the prior 3 months); shares −7–8% after-hours/premarket. Net income −14% to $476m, hit by a $67m mark-to-market loss on Robinhood Ventures Fund I (−$0.07 EPS) and credit-loss provisions nearly tripling to $71m; securities lending swung from +$87m to −$19m.
+- November cascade: Bitcoin broke below $70,000 on Nov 13 (first time since August, ~$68,000) and toward $64,000 by Nov 16; HOOD fell 5.1% Nov 13 and 7.4% Nov 16. Oct operating data (Nov 12) showed crypto notional volume $17.0bn, −48% YoY and −21% sequentially. Goldman cut target $128 → $115 (Buy kept); Evercore $130 → $100 (Outperform kept). Add: Louisiana AG lawsuit vs prediction markets, Kalshi announcing stock/ETF trading, a late-Nov court ruling denying Robinhood's arbitration bid in a sports-betting suit, a Nov 15 Form 144 insider-sale notice, and the 10-year Treasury at 5.10% on Nov 12.
+- Crucially, the operating business did NOT collapse: Q3 options revenue +31% to $399m, equities +41% to $121m, event contracts >6x to $173m (now bigger than crypto), Gold subscribers 5.2m (+34%), funded customers 28.7m (+7%), platform assets $396bn (+19%), net deposits $15.7bn in Q3 (17% annualised) and >$13bn already in October.
+- **Verdict: mostly TEMPORARY / cyclical** — the stock is still priced as a crypto proxy (beta 2.64 per Finnhub) while the revenue mix has already diversified away from crypto (8.4% of Q3 revenue vs 21.0% a year earlier). The permanent-risk tail is regulatory (prediction markets) and competitive (Kalshi), not a broken brokerage.
+
+### 2. Moat / AI-irreplaceability — score 6/10
+Moat: 28.7m funded customers, $396bn platform assets, brand as the default retail-trading app for a generation, Gold subscription flywheel (5.2m subs), and now owned infrastructure — Rothera prediction-market exchange, Robinhood Chain (tokenisation), Bitstamp. Switching costs are low (zero-commission everywhere; Schwab/Fidelity offer the same trades free) and PFOF economics are replicable; the moat is distribution, UX and network effects in prediction markets, not a proprietary technology. AI is a double-edged sword: AI/agentic trading (Robinhood opened its Agentic Trading platform to all customers) could deepen engagement, but AI-powered competitors and zero-marginal-cost advice/comparison tools commoditise the brokerage wrapper, and AI-driven market-making could compress PFOF spreads (management already flagged tighter spreads at the start of Q4). AI cannot replace custody, clearing, or the regulated exchange — but it can erode the UX edge. Score 6: strong distribution moat, weak switching costs, AI is a mild net threat to the wrapper, not to the rails.
+
+### 3. Rebound catalyst
+- Crypto stabilisation is the largest single lever (outside management's control): any Bitcoin recovery re-rates HOOD mechanically given its 2.64 beta and crypto-proxy pricing.
+- Q4 FY2026 earnings ~Feb 8–10, 2027: consensus EPS ~$0.60, revenue ~$1.54bn (Finnhub); October deposits >$13bn already point to a strong quarter; a beat plus crypto stabilisation is the cleanest re-rating path.
+- Product: planned January 2027 launch of 24/7 weekend stock and ETF trading; prediction markets scaling (Rothera >$100m annualised revenue in its first full quarter; 14 business lines now >$100m annualised revenue); tokenisation/Robinhood Chain ($12bn+ DEX volume, 150m+ transactions since launch; tokenised US stocks in 120+ countries); international (Dubai authorisation, preliminary approval in Singapore); Anthropic IPO retail-access push (CFO, Nov 2026).
+- Capital/conviction: ~$15m director stock purchase in late November 2026; buybacks $759m TTM (though only $25m in Q3); Bernstein $160 target (Outperform, maintained July–Oct 2026) explicitly on tokenisation + Rothera.
+- Timing: Jan 2027 weekend-trading launch and Feb 2027 Q4 print are the near-term catalysts; the bigger re-rating needs a crypto-volume turn, likely H1 2027.
+
+### 4. Balance-sheet survival
+Very strong at the corporate level, but the balance sheet is dominated by customer balances — read it carefully. Sep 30, 2026 (10-Q): corporate cash & equivalents $5.83bn (up from $4.26bn at Dec 2025), total assets $58.27bn, equity $10.08bn. Long-term debt $2.66bn — mostly the June 2026 0.00% convertible senior notes due 2029 ($2.2bn issued; $290m of proceeds used to repurchase shares, $123m capped calls). TTM free cash flow ~$2.97–3.01bn (FCF $1.204bn in Q3 alone; operating cash flow $3.05bn TTM, capex only ~$33m). Debt/equity 0.27x on a corporate view (one aggregator's $16.61bn "net cash" nets corporate cash against debt but mixes in segregated customer cash — treat with caution; StockAnalysis shows $24.83bn cash vs $22.55bn debt on a gross basis because most "debt" is customer payables/securities loaned, not corporate borrowing). No distress or dilution risk; the company can fund buybacks and M&A from FCF. The real balance-sheet risk is not corporate leverage but the margin book (see flag below).
+
+### 5. Margin of safety / valuation
+Cheaper than it was, still not cheap in absolute terms. Fwd PE 20.2x (brief) vs trailing ~31–35x (Finnhub trailing 31.3x at Dec 4; ~41.9x at $90.66 on Oct 28). That is a steep de-rating from the 2024–25 growth premium (stock at $139.75 in Dec 2025 on ~$2.05 FY2025 EPS). On EV terms the compression is sharper: ~18.4x TTM EV/EBITDA and ~15.4x EV/TTM FCF at ~$69 (Trading Hawk, Dec 2026), ~6.5% FCF yield on EV, with TTM revenue $5.08bn and TTM operating margin 45.7%. Mean target $123.55 (+78.9%) is a wide, stale-looking consensus: street range $80–$170 (Trading Hawk), Bernstein $160, Goldman $115, Evercore $100 — even the lowest bull target implies ~+45% from $69. Peers: Schwab/COIN trade at lower multiples but with slower growth; HOOD's 20x forward is defensible only if mid-teens revenue growth + 40%+ margins persist. Verdict: **no longer expensive on EV/FCF, but not a value stock** — the margin of safety is the FCF yield and the cash pile, not the P/E; at 20x forward the market still pays for growth that depends on trading volumes returning.
+
+### 6. Category position
+Still the #1 retail-first brokerage by mindshare and the fastest-growing diversified fintech in the US, but not #1 by assets (Schwab/Fidelity are an order of magnitude larger). Funded customers +7% YoY, platform assets +19%, net deposits $15.7bn in a single quarter — it is taking share of retail flows, not losing it. Prediction markets: Rothera is already the third-largest US prediction-market exchange (Bernstein) and event contracts ($173m) now exceed crypto ($120m) — a genuine category win. Threat: Kalshi moving into stocks/ETFs attacks the core from the prediction side, and every incumbent now copies zero-commission + fractional + 24/5 trading. The dip is a crypto/multiple story, not a share-loss story — so far.
+
+### 7. Value-trap risk (bear case)
+HOOD is a leveraged bet on retail trading activity: if crypto stays in a bear market, rates stay high (10y >5% hurts both securities lending and growth multiples), and prediction-market regulation bites (Louisiana suit is the template for state-by-state attacks), revenue growth can stall at single digits while the 20x forward multiple compresses toward a 12–15x broker multiple — that is $40–50, not $69. Margin lending is the hidden procyclicality: a sharp market drop triggers margin calls, forced selling and credit losses (provisions already tripled). Prediction markets could be reclassified as gambling in key states. A falling knife that never recovers looks like: crypto winter through 2027 + prediction-market bans + a margin-credit event in a drawdown.
+
+### 8. Rebound score and verdict
+**Rebound score: 6/10.** **Verdict:** The business has already diversified past the crypto cycle that is crushing the stock — record revenue, 45%+ margins, ~$3bn FCF and a fortress corporate balance sheet — so the dip is more sentiment than fundamentals; but at 20x forward with a 2.64 beta, the rebound needs crypto volumes or a Q4 beat to turn, and the stock can stay a crypto proxy longer than a dip-buyer can stay patient.
+
+### Screen flag — RECEIVABLES_OUTRUN (HOOD)
+10-Q (Sep 30, 2026): receivables from users $23.598bn vs $17.994bn at Dec 31, 2025 (+31% in nine months) and vs $3.495bn at end-2023; margin book $22.145bn, +59% YoY, while Q3 revenue grew only +12% YoY and TTM revenue +~21%. Explanation: this is **deliberate, collateralised margin lending, not uncollected sales**. In Feb 2026 Robinhood redesigned High-Yield Cash so customer free-credit balances could fund margin lending; >$6bn moved from bank Cash Sweep into on-balance-sheet cash/deposits. Margin interest was $244m in Q3 (+59% YoY), 58.8% of net interest revenue and 56.1% of nine-month net interest income — the receivables ARE the product. The risk is procyclicality, not accounting: margin yield fell 64bp to 4.54% in Q3, credit-loss provisions tripled to $71m as the credit-card book grew ($1.84bn total card loans), and securities-lending income collapsed (+$87m → −$19m). **One-line verdict: benign by design — margin loans are the business model, not earnings running ahead of cash — but amber/red in a drawdown, because a $22bn margin book is leverage that cuts both ways if markets fall and customers get called.**
+
+---
+
+## Batch summary
+
+| Ticker | Rebound | Irreplaceability | Temp vs perm | Flag verdict |
+|---|---|---|---|---|
+| DECK | 6/10 | 7/10 | Mostly temporary (growth de-rating) | Benign seasonal wholesale build; watch DTC comps |
+| HOOD | 6/10 | 6/10 | Mostly temporary (crypto cycle) | Benign by design (margin lending); procyclical risk |
+
+Neither is a distressed balance sheet; both dips are multiple/growth de-ratings with real but not yet structural damage. DECK offers the cleaner value case (10x fwd, net cash, 60% gross margin) with a product-execution catalyst in Jan 2027; HOOD offers the bigger upside (+79% to mean target) but needs an exogenous crypto turn and carries margin-book leverage.
