@@ -1,4 +1,4 @@
-> Run by: Muse Spark (muse-spark-1.3) — full panel
+> Run by: Muse Spark (Muse Spark 1.3) — full panel
 
 # momentum consensus — as of 2026-12-07 (5 runs: 2026-12-03 → 2026-12-07)
 

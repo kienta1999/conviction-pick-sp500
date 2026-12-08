@@ -1,103 +1,118 @@
 > Run by: Muse Spark (Muse Spark 1.3) — full panel
 
-# Momentum single pick — 2026-12-04
+# Momentum Final Pick — 2026-12-08 — APH (Amphenol)
+
+**Verdict: BUY — Amphenol (APH).** The panel's winner clears the EV guardrail: probability-weighted expected value **$95.70, +25.7% over the current $76.15**, above the +15% threshold (POLICY.md §4). Entry **$76.15** (screen price, Dec 7, 2026 close). Size **5%** of investable capital (policy formula, capped). Stop **$60** (the bear target). Next earnings **2027-01-27** (50 days away — no POLICY.md earnings halving applies).
 
 ## THE PICK
 
-**GE — GE Aerospace**, Aerospace & Defense. Current price **\$339.54** (screen price field, Dec 3, 2026 close). Market cap **\$350.9bn**. Next earnings **2027-01-21** (48 days away — no POLICY.md earnings halving applies).
+**APH — Amphenol Corporation**, Information Technology / Electronic Components. Current price **$76.15** (screen price, Dec 7, 2026 close). Market cap **$188.0bn**. Next earnings **2027-01-27**.
+
+Amphenol is the purest shortage in this dossier: the AI buildout has hit the physics of interconnect at 224 Gbps per lane, where signals must leave the printed circuit board for precisely engineered cable assemblies that only a short list of qualified suppliers can make — and Amphenol is #1 in high-speed connectors in North America (17.0% share). Orders have exceeded shipments for four straight quarters (book-to-bill 1.31 → 1.24 → 1.23 → 1.19), with record Q3 2026 orders of $12.2bn (+99% YoY) exceeding the midpoint of Q4 sales guidance by 17% — more than a full quarter of shipments already booked, and the backlog is stretching further out in duration. IT datacom grew 77% organically in Q3 (+30% sequentially) and is ~48% of sales, ~75% AI-linked. Unlike the hyperscalers, Amphenol does not pay to serve the shortage; it sells the scarce node itself, at a record 29.7% adjusted operating margin. At 20.8x forward earnings — the cheapest multiple among the high growers in the panel — against a $105.79 analyst mean target (+38.9%), the market is not yet pricing a ~60% sales / ~70% EPS grower. The panel voted for it twice as top pick (A and B), it is Borda #1 (32 pts), and it is the only name where the shortage, the growth rate, and the multiple all point the same way.
 
 ## One-paragraph thesis
 
-GE Aerospace is the purest structural-shortage bet in the field: a decade of booked aircraft demand sits behind a sole-source engine franchise that airlines and airframers cannot in-source, build around, or wait out. CFM is the sole engine on the 737 MAX and ~70% of the narrowbody engine market, with a \$212.1bn total remaining performance obligation — \$178.7bn of it services, a 15-plus-year aftermarket annuity — while Q3 removals exceeded the full-year shop-visit guide by more than 40% and spare-parts delinquency is up ~70% since 2024. The bottleneck (castings) is being bought outright via the \$11.75bn CPP acquisition, so the constraint is capacity to deliver, not demand to find. Two of the four panelists picked GE outright; a third had it as runner-up; the fourth picked WST and had GE as runner-up.
+The AI datacenter buildout has moved the bottleneck from compute to the copper that connects it: at 224 Gbps per lane, signals cannot stay on the board, and every NVIDIA GB200 NVL72 rack needs Amphenol's high-speed cable assemblies, qualified into the rack architecture where a failed link can take down a training run. Q3 2026 proved the conversion: sales $10.23bn (+65% YoY, +37% organic), adjusted EPS +74%, orders $12.2bn (+99%), IT datacom +77% organically, with full-year 2026 guidance raised to sales $36.9–37.1bn and adjusted EPS $2.82–2.84 (~60% sales, ~70% EPS growth). The backlog is not only building but lengthening — management says IT datacom backlog is "stretching further out than usual" — which is the signature of a structural, multi-year constraint, not a one-quarter spike. The explosive case is that the constraint persists into 2027–2028 (FY2028 EPS ~$4.34 per the Street) while the multiple re-rates from 20.8x toward the mid-20s.
 
 ## The shortage + backlog evidence
 
-- Total RPO **\$212.1bn at Sep 30, 2026** (+20.3% YoY vs \$176.3bn at Sep 30, 2025), services **\$178.7bn**, equipment \$33.4bn (Q3 2026 10-Q — verified Dec 4; the +20.3% is against Sep 2025, not the +11% vs Dec 31, 2025 also shown in the 10-Q).
-- Q3 total orders **\$19.0bn, +49% YoY**; CES orders +58%; defense backlog >\$30bn, up >\$5bn since Jan 1, 2026, 1.5x YTD book-to-bill (Q3 earnings release, Oct 20, 2026 — verified Dec 4).
-- Global commercial aircraft order backlog surpassed 17,000 units for the first time by mid-2026; Boeing 737 MAX backlog 4,381 aircraft ≈ 7.8 years at 47/month; Airbus ~7,500 A320 backlog ≈ 9 years at 70/month. 94% of 150+ aerospace leaders expect the shortage to persist at least another year (McKinsey/Aviation Week 2026 survey, carried from Dec 3).
-- Q3 removals exceeded the full-year shop-visit guide by **more than 40%** (Q2 call); LEAP shop-visit volume grew ~40% in Q3; the company entered Q4 with **>95% of expected spare-parts revenue in backlog** and >100% of planned Q4 internal shop visits already in facilities (Q3 call — corrected Dec 4: the 95% is spare-parts revenue only, not total Q4 revenue; see "What was verified").
-- Spare-parts delinquency **up ~70% since 2024** (Q1 call — verified Dec 4).
-- CFM ended 2025 with >12,900 LEAP engines on order (~6 years of production); 3,450 LEAP orders booked in 2025 vs 1,802 deliveries (1.9x book-to-bill).
+- Record Q3 2026 orders of **$12.2bn, +99% YoY**, book-to-bill **1.19x** — the fourth consecutive quarter orders exceeded shipments (1.31 in Q4 2025, 1.24 in Q1 2026, 1.23 in Q2 2026). **Verified CONFIRMED** (Phase 3.5: Amphenol 8-K Exhibit 99.1 and earnings-call transcript, Oct 28, 2026).
+- IT datacom **+77% organically** in Q3 (+117% in dollars, +30% sequentially), **~48% of sales, ~75% AI-linked**. **Verified CONFIRMED** (Q3 2026 call, Oct 28, 2026).
+- Orders exceed the midpoint of Q4 sales guidance by **17%** — more than a full quarter of shipments already booked; backlog duration stretching further out than usual (management, Q3 call).
+- FY2026 guidance raised to sales **$36.9–37.1bn** and adjusted EPS **$2.82–2.84** (Oct 28, 2026). **Verified CONFIRMED.**
+- Q3 sales **$10.23bn (+65% YoY)**, adjusted EPS **+74%**, adjusted operating margin **29.7%** (record); Q4 guide sales $10.3–10.5bn, adj. EPS $0.81–0.83.
 
 ## Why it's the category leader
 
-CFM International (GE/Safran 50/50 JV through 2050) is the sole engine on the Boeing 737 MAX (100%) and holds ~60% of A320neo orders vs Pratt & Whitney's GTF at ~40%. CFM has ~70% share of the narrowbody engine market and GE alone holds ~40% of the global engine MRO market. Installed base ~50,000 commercial + ~30,000 military engines. Q3 2026: revenue +18% adjusted (\$13.3bn), adj EPS \$2.25 (+36%, beat \$2.02 consensus), operating profit +30%, margin 22.5% (+220bps); FY2026 FCF guidance raised to \$9.1–9.4bn.
+Amphenol is #1 in high-speed connectors in North America (17.0% share vs TE 14.0%) and #1 in North America connector sales overall (Bishop & Associates, Nov 23, 2026), with ~2x the market cap of the #2 sub-industry player. Its interconnect sits inside every NVIDIA GB200 NVL72 rack, and it is the largest connector supplier into the AI datacenter buildout. The global high-speed connector market is ~$9.80bn (2025) growing to ~$24.29bn by 2035 (9.5% CAGR), with links above 112 Gbps growing 16.7%/yr — Amphenol is the leader in the fastest-growing slice.
 
 ## Why it's irreplaceable
 
-No realistic in-sourcing threat: airlines and airframers do not build engines; Boeing/Airbus "will not risk a new airframe on an unproven supplier." The moat is certification + metallurgy + installed-base economics: LEAP took 8 years from launch (2008) to entry into service (2016) with 60 test engines; Safran only began recognizing profit on LEAP-1A service contracts 17 years later (2025). Only three firms build large commercial jet engines in volume — GE (via CFM), Pratt & Whitney, Rolls-Royce (corrected Dec 4: certification is a regulator's act, and the PD-14/CJ-1000A show the absolute "only three on earth" is overstated; the three-firm oligopoly substance stands). The aftermarket annuity runs 25+ years per engine, mostly under long-term flight-hour agreements (\$178.7bn services RPO). Substitute risk is limited to the next airframe generation (CFM RISE open-fan program) — a decade away — and to Pratt & Whitney's GTF, which is currently losing share due to its own durability/grounding crisis (~650 A320neo-family aircraft grounded at peak mid-2026). Disintermediation risk: **low**.
+High-speed interconnect is designed and qualified into the rack architecture at the shelf/rack level; a failed link can take down an entire training run, so "nobody chases the cheapest cable." The moat is decades of signal-integrity process knowledge, co-design with NVIDIA and the hyperscalers, and qualification lock-in — a short list of qualified suppliers (Amphenol, TE, Molex lead the market) can do 224G. Irreplaceability 7/10 (docked because hyperscalers multi-source aggressively and can shift share between qualified suppliers, Luxshare is a fast-rising low-cost challenger, and the constraint migrates from copper to optics/co-packaged optics over time, where Amphenol's moat is thinner). No hyperscaler will build its own connector factories — but they can and do dual-source. The disintermediation trap does **not** veto this pick: the risk is share-shift within a qualified oligopoly, not a customer in-sourcing the product or the node disappearing.
 
 ## Scenarios & expected value
 
-Adjudicated from the four ballots (supply-chain base +25–30% / bull +45–50%; growth base +15–25% / bull +35–50%; quality base +20–30% / bull +50%+; contrarian base for GE +15–20% / bull +35–40%). All numbers are research scenarios, not guarantees.
+Built bottoms-up on the shortage math — book-to-bill persistence, IT datacom growth, and the multiple the market pays for a ~60% grower. All targets by ~2027-Q2 (12–18 months from Dec 2026). Every number is a research scenario, not a guarantee.
 
-| Scenario | Price | Return vs \$339.54 | By when | What drives it |
+| Scenario | Price | % vs $76.15 | By when | What drives it |
 |---|---|---|---|---|
-| Bear | \$290 | −14.6% | 2027-Q2 | Castings constraint persists, LEAP deliveries stall near the Q3 +5% pace, and an air-travel demand shock hits the aftermarket; FY27 EPS ~\$9.60 at ~30x as the premium multiple compresses; Q3 FCF fell 14% YoY and the receivables flag turns out not to be benign |
-| Base | \$405 | +19.3% | 2027-Q4 | The \$178.7bn services RPO converts through the fully booked shop network; LEAP shop-visit revenue keeps compounding near the Q3 +40% pace; FY2026 FCF lands at \$9.1–9.4bn; FY27 EPS ~\$10.90 at ~37x |
-| Bull | \$465 | +36.9% | 2028-Q2 | CPP castings capacity (closing H2 2027) unblocks LEAP deliveries materially above the Q3 pace, the defence backlog keeps its 1.5x book-to-bill, and the market pays up for the annuity; FY28 EPS ~\$12.50 at ~37x |
+| Bear | $60 | −21.2% | 2027-Q2 | Hyperscaler capex pause or neocloud funding problem in H1 2027; book-to-bill falls below 1.0x; IT datacom growth stalls to single digits; FY27 EPS ~$3.00 at 20x. The bear target doubles as the stop. |
+| Base | $99 | +30.0% | 2027-Q2 | Book-to-bill stays above ~1.10; IT datacom moderates from +77% organic toward +25–30%; FY27 EPS ~$3.55 at ~28x as the market re-rates modestly toward FY2028 EPS of ~$4.34. |
+| Bull | $117 | +53.7% | 2027-Q2 | Hyperscaler capex holds through the financing worries; longer-dated orders keep accumulating; FY27 EPS ~$3.80 at ~30x as the market prices FY2028 earnings power instead of a 2027 capex pause. |
 
-**Probabilities: bear 25% / base 50% / bull 25%.** Base gets the weight because the demand is already contracted (\$212.1bn RPO, shops oversubscribed) — the question is delivery pace, not whether the demand exists. Bear gets 25%, not the default, because the doctrine's names are late-cycle cyclicals and the delivery constraint is real (LEAP deliveries grew only 5% in Q3); bull gets 25% because the 2027 delivery acceleration depends on a CPP close that is still two quarters away.
+**Probabilities — bear 20% / base 55% / bull 25%.** Base is the modal outcome and gets more than half the weight because the demand is already booked: orders exceed a full quarter of shipments, the backlog is lengthening, and FY2026 guidance was just raised — conversion, not new demand, is what the base case needs. Bear gets 20%, not more, because a capex pause is the single most likely failure mode (and Q4 sequential IT datacom guidance already shows deceleration) but the booked backlog cushions a near-term collapse; it would take demand stopping, not just slowing, to hit the bear case. Bull gets 25% because it needs two independent things to go right — capex durability through 2027 *and* a multiple re-rating toward 28–30x — and the panelists' enthusiasm (bull cases of +50–80%) is discounted for that joint probability.
 
-**Expected value:** EV = 0.25 × \$290 + 0.50 × \$405 + 0.25 × \$465 = \$72.50 + \$202.50 + \$116.25 = **\$391.25, +15.2% over the current \$339.54**. That clears the +15% EV guardrail — narrowly, as it did yesterday (+16.1% at \$337.01; the price rose 0.75% while the targets held).
+**Expected value: EV = 0.20 × $60 + 0.55 × $99 + 0.25 × $117 = $95.70, +25.7% over the current $76.15 — above the +15% EV guardrail. BUY.**
 
-**Market-implied scenario:** the current price sits closest to base — the \$339.54 close is below the base target and below the analyst mean target (analyst upside +11.5%, implied mean ~\$378.40), so the market is paying for the shortage but not for a delivery acceleration.
+**Market-implied scenario:** the current price sits between bear and base, closest to base — the market is paying for steady conversion but not for the bull case. The stock trades ~28% below the analyst mean target of $105.79 (+38.9%), which sits between the base and bull cases: even the Street's central view implies the base case is conservative.
 
 ## Key swing factors
 
-1. LEAP delivery pace — Q3 grew only 5% (+26% YTD); the castings constraint is the gating factor.
-2. Shop-visit and spare-parts conversion — LEAP shop-visit revenue +40% in Q3 is the annuity compounding; a slowdown is the first sign of demand softening.
-3. CPP acquisition close (H2 2027) and its \$11.75bn price (~26x 2027 EBITDA pre-synergies, funded with \$7bn cash + new debt).
-4. Cash conversion — Q3 FCF fell 14% YoY to \$2.0bn; YTD FCF conversion is 105%, but Q4 must confirm the receivables story (see below).
-5. Air-travel demand — any demand shock hits the aftermarket annuity first.
+1. **Hyperscaler capex durability** — IT datacom is 48% of sales and ~75% AI-linked; a capex pause, order pushout, or neocloud funding problem is the bear trigger. Q4 guidance already implies only mid-single-digit sequential IT datacom growth after Q3's +30% jump.
+2. **Book-to-bill persistence** — four quarters above 1.19x; a print below 1.0x is the earliest warning the shortage is easing.
+3. **The multiple** — at 20.8x forward, APH is the cheapest high grower in the panel; a re-rating toward 24–26x on FY2028 EPS is the bull engine, and multiple compression is the bear amplifier.
+4. **Share-shift, not in-sourcing** — Luxshare and TE/Molex are the competitive threat; a lost qualification at a major hyperscaler would hit the growth rate directly.
+5. **Copper-to-optics migration** — over 12–18 months the constraint migrates toward optics/co-packaged optics; Amphenol is investing (CommScope fiber) but its moat is thinner there.
 
 ## EPIC driver table
 
 | Driver | Effect | Predictability | Independence | Consensus-gap |
 |---|---|---|---|---|
-| \$178.7bn services RPO converting through oversubscribed shops | ✓ | ✓ | ✓ | The market prices GE as a 36x industrial; the services annuity is a 15-plus-year toll, not a cycle — the gap is duration, not demand |
-| LEAP delivery acceleration once CPP castings capacity lands | ✓ | — | ✓ | Consensus models the Q3 +5% delivery pace forward; the CPP close is the binary that changes it |
-| Defence backlog compounding (>\$30bn, 1.5x book-to-bill) | ✓ | ✓ | — | Defence is a smaller, well-flagged part of the story — less of a gap |
+| Four-quarter book-to-bill >1.19x with lengthening backlog duration | ✓ — demand is pre-funded and stretching out; the shortage is structural, not a spike | ✓ — orders are reported quarterly and the sequence is 1.31 → 1.24 → 1.23 → 1.19 | ✓ — the market prices the growth rate, not the backlog duration signal | ✓ — falsifiable: a book-to-bill print below 1.0x kills the thesis |
+| 224G physics: signals must leave the PCB for cable assemblies | ✓ — the constraint is physical, not cyclical; only a short list of qualified suppliers can solve it | ✓ — the 224G standard and the GB200 rack architecture are fixed for this generation | ✓ — consensus treats APH as a generic connector name, not the scarce node | ✓ — falsifiable: a faster-than-expected shift to co-packaged optics weakens the moat |
+| ~60% sales / ~70% EPS growth at 20.8x forward earnings | ✓ — the widest re-rating runway in the panel | — — FY2027 growth depends on capex holding, which is the least predictable input | ✓ — the market is pricing a capex pause the backlog does not yet show | ✓ — falsifiable: FY2027 guidance (Jan 27, 2027 earnings) below ~$3.40 EPS breaks the base case |
 
-Why these drivers beat the deprioritised ones: the narrowbody share gains and the Turkish Airlines order are already in the backlog; the FCF guide raise is the outcome, not the driver. A thesis with no consensus gap would be buying beta — here the gap is that the market treats a contracted 15-plus-year annuity as a cyclical industrial multiple.
+Why these drivers beat the deprioritized ones: the CommScope fiber acquisition and the broader industrial/military/auto segments are real but secondary; the thesis is the AI interconnect shortage, and these three drivers decide it. The consensus gap is that the market prices a 2027 capex pause while the backlog shows no pause yet — the gap is falsifiable on the next two book-to-bill prints.
 
 ## Sizing note (from POLICY.md)
 
-The repo's pre-committed policy, applied with this pick's numbers: raw = (EV/price − 1) / (1 − bear/price) = (391.25/339.54 − 1) / (1 − 290/339.54) = 0.152 / 0.146 = 1.04. Size = min(5%, 2.5 × raw) = min(5%, 2.61%) = **2.61% of investable capital**. No earnings halving: next earnings are 2027-01-21, 48 days away. 15% system cap, cash-only. This is the owner's written policy being applied, never personalised advice.
+`raw = (EV/price − 1) / (1 − bear/price) = 0.257 / (1 − 60/76.15) = 0.257 / 0.212 = 1.21`; `size = min(5%, 2.5 × raw) = 5%` of investable capital. Next earnings are 50 days away, so no POLICY.md earnings halving applies. The 15% system cap is not binding. Cash-only; this is the owner's written policy being applied, never personalized advice.
 
 ## Holding period & exit plan
 
-Recommended hold horizon 12–18 months, tied to the thesis timeline: base target \$405 by ~2027-Q4; bull target \$465 by ~2028-Q2 if CPP castings capacity unblocks LEAP deliveries. Exit if it hits the downside trigger price \$290 or any thesis-break trigger fires. Thesis-break exit triggers: backlog shrinking (total RPO falling YoY or Q3's +49% order growth reversing), pricing rolling over (LEAP shop-visit revenue growth turning negative), margins peaking QoQ (operating margin falling from the Q3 22.5% print), a customer announcing in-sourcing (not applicable here — the equivalent is Pratt & Whitney's GTF recovering share on the A320neo), or Q4 FCF falling again while receivables keep climbing (the receivables flag turning non-benign).
-
-Leverage-safety note: GE is a high-beta cyclical industrial at 36.5x forward earnings; a demand shock or delivery stall can draw the stock down 30%+ fast, which is brutal with margin. This is risk education, not a leverage recommendation — never a specific leverage ratio or position size.
+Hold 12–18 months (targets by ~2027-Q2). Exit on thesis break, not on price noise. Thesis-break triggers that would kill the position: book-to-bill below 1.0x for two consecutive quarters; IT datacom organic growth turning negative; a major hyperscaler announcing a capex cut or a lost APH qualification (Luxshare/TE share win); FY2027 guidance implying EPS below ~$3.40; or the copper-to-optics migration accelerating faster than Amphenol's fiber ramp. Stop at **$60** (the bear target, −21.2%): a break below the bear case means the shortage has ended and the growth story with it. **Leverage-safety note:** APH carries net debt/EBITDA of ~1.15x — low leverage — but it is a high-beta AI name, −14.1% off its 52-week high already; a drawdown of 30%+ is possible in a capex scare, which is brutal with margin — risk education, not a leverage recommendation.
 
 ## Key risks
 
-- **Valuation:** 36.5x forward PE — the shortage is well known and largely priced in; any air-travel demand shock hits the aftermarket annuity.
-- **Execution:** LEAP deliveries grew only 5% in Q3 (vs +26% YTD); CPP does not close until H2 2027 and is priced at ~26x 2027 EBITDA pre-synergies, funded with \$7bn cash + new debt.
-- **Cash conversion:** Q3 FCF fell 14% YoY to \$2.0bn; cash from operations also −14%.
-- **Earnings-quality flag — RECEIVABLES_OUTRUN: judged benign (re-checked Dec 4).** Receivables \$14,019m at Sep 30, 2026, +31.4% YoY vs revenue +16–18% — volume-driven on a +49% order book; YTD FCF \$6.7bn, +13% YoY, 105% FCF conversion. Watch item, not a reversal: confirm in Q4 (results Jan 21, 2027).
-- **Customer concentration in airframers** (Boeing/Airbus production rates cap engine deliveries) and defence budget risk; GTF recovery could restore A320neo share balance over time.
+- **Hyperscaler concentration** — IT datacom is 48% of sales and ~75% AI-linked; a capex pause, order pushout, or neocloud funding problem hits the growth engine directly. This is the risk that defines the bear case.
+- **Share-shift to Luxshare/TE/Molex** — hyperscalers multi-source aggressively; Amphenol's moat is qualification lock-in, not exclusivity.
+- **Technology migration** — copper reach limits mean the constraint migrates to optics/co-packaged optics, where Amphenol's moat is thinner.
+- **Q4 deceleration** — guidance already implies only mid-single-digit sequential IT datacom growth after Q3's +30% jump; a second decelerating quarter would test the base case.
+- **Earnings-quality screen** — no flags on APH (accrual ratio −0.03, CFO/NI 1.18, receivables divergence +0.01); 4 of 4 EPS beats in the last 4 quarters, average surprise +9.4%.
 
 ## What was verified
 
-Phase 3.5 verification (`parts/2026-12-04/verification.md`): 10 claims checked on GE, MSFT and WST — **7 CONFIRMED / 3 CONTRADICTED / 0 UNVERIFIED**. For GE: total RPO \$212.1bn (services \$178.7bn, +20.3% YoY vs Sep 2025) confirmed against the Q3 10-Q; Q3 orders \$19.0bn +49%, FY2026 FCF guide \$9.1–9.4bn, and the CPP \$11.75bn acquisition confirmed; CFM sole engine on 737 MAX and ~70% narrowbody / ~60% A320neo confirmed. **Corrected by verification:** the "~95% of Q4 revenue in backlog" claim is wrong in scope — it is >95% of expected *spare-parts* revenue only; the "~40% oversubscribed" describes Q3 removals vs the full-year shop-visit guide (Q1's version was "about a third"), not full-year capacity; the ~70% spare-parts delinquency rise since 2024 survives intact. The "only three firms can certify" phrasing was corrected to "only three firms build large commercial jet engines in volume." The dossier carries the full corrections (`research_dossier_2026-12-04.md`, "Verification corrections" section). The corrections do not change the pick: the sold-out queue is confirmed in full.
+Phase 3.5 verification (independent subagent, primary sources): **9 of 10 claims CONFIRMED, 1 contradicted, 0 unverified** across the top 3 (APH, GE, AME), plus one softened sub-claim. APH: record $12.2bn Q3 orders (+99% YoY) and 1.19x book-to-bill as the fourth straight quarter above 1.0x (8-K Exhibit 99.1, Oct 28, 2026); IT datacom +77% organically at ~48% of sales and ~75% AI-linked; FY2026 guidance sales $36.9–37.1bn, adj. EPS $2.82–2.84; #1 in North America high-speed connectors (17.0% share, Strategic Revenue Insights; Bishop & Associates, Nov 23, 2026); analyst mean target ~$105.79 confirmed, and the stock does **not** trade above it (Dec 7 close $76.15, ~28% below target). The single contradiction was AME's leverage labelling — 2.3x is **gross** debt/EBITDA, net is **2.1x** (CFO Dalip Puri, Q3 2026 call) — and the dossier was corrected before adjudication. The APH 224G moat claim was softened from exclusivity ("only a handful can make 224G") to market leadership/concentration, which is what the sources establish. No contradiction changed the pick. Full findings: `parts/2026-12-08/verification.md`.
 
 ## The panel
 
-- **A (supply-chain analyst):** GE, conviction 8/10; runner-up MSFT. "\$212.1bn RPO, shops ~40% oversubscribed."
-- **B (growth/momentum investor):** ANET, conviction 8/10; runner-up LLY. Fastest acceleration in the dossier (+58.5% Q3 revenue, 2027 guide \$2.1bn above consensus) — but ANET's own ballot rates its disintermediation risk high.
-- **C (quality/moat & irreplaceability):** GE, conviction 8/10; runner-up WST. "Decade backlog, uncopyable engine moat."
-- **D (contrarian/risk skeptic):** WST, conviction 7/10; runner-up GE. The GLP-1 tollbooth at 16.5% off its high — the underappreciated setup — but the verification downgraded its headline capacity claim (see "What was verified").
+- **A — Supply-chain analyst:** APH (conviction 8/10), runner-up GE. "The purest shortage in this dossier: the AI buildout has hit the physics of interconnect at 224 Gbps per lane."
+- **B — Growth/momentum investor:** APH (conviction 8/10), runner-up AMZN. "The fastest compounder in this batch on every growth/momentum metric that matters" — Q3 sales +65%, EPS +74%, FY2026 guided ~60% sales / ~70% EPS growth.
+- **C — Quality/moat & irreplaceability:** GE (conviction 8/10), runner-up WST. "The closest thing in this batch to a moat nobody can copy wrapped around a genuine, multi-year shortage" — $212bn RPO, sole-source aftermarket.
+- **D — Contrarian/risk skeptic:** AME (conviction 7/10), runner-up APH. "The least-appreciated AI/grid beneficiary in this batch" — record $4.54bn backlog, sole-source fab instruments at 24.4x forward, far less fully priced than GE or WST at ~36x.
 
-Adjudication: GE wins 2 of 4 top picks and the weighted tally (top pick 2, runner-up 1): GE 5, WST 3, ANET 2, MSFT 1, LLY 1. The trap cannot touch GE — no customer can in-source a jet engine — so no veto applies. B's ANET pick loses on the trap: the growth lens itself rates ANET's disintermediation risk high (no silicon, NVIDIA now #1 in datacenter Ethernet, top-2 customers run their own switch OS), and the quality lens rejected ANET outright on that filter. D's WST is the honest alternative on valuation and the corrected capacity framing, but GE's shortage is confirmed in full while WST's "binding constraint" claim was contradicted as stated. D's valuation objection is real and is carried in the bear case and the narrow +15.2% EV clearance, but it does not overturn the panel's core agreement on the strongest shortage in the field. Today's single pick is also the consensus #1 (see `final_ranking_2026-12-04.md`): GE leads the 5-run consensus with 50 points and 5 straight daily #1s.
+**Adjudication:** Single-pick tally (top pick 2, runner-up 1): APH 5, GE 3, AME 2, AMZN 1, WST 1. APH wins the vote and is Borda #1 (32 pts) — the single-pick winner and the Borda winner agree, so there is no divergence to resolve. The trap filter does not veto APH (share-shift risk, not in-sourcing). GE is the trap-proof alternative but fails on price: 35.8x forward against a +13.8% analyst target, and its own EV (+15.3% on today's scenarios) barely clears the guardrail. AME is the skeptic's pick but its 2.1x net leverage (post-Indicor) and decelerating organic order growth (25% → 22% → 17%) cap its case below APH's.
 
-## Screen metrics
+## Screen metrics (APH, from shortlist_2026-12-08.json)
 
-From `shortlist_2026-12-04.json`: composite 0.571; rev growth TTM +16.0%; operating margin 19.7%; return on equity 50.2%; ret 12m +18.0%; dist from 52w high −10.8%; analyst upside +11.5%; forward PE 36.5; net debt/EBITDA 0.93; next earnings 2027-01-21.
+| Metric | Value |
+|---|---|
+| Price | $76.15 |
+| Market cap | $188.0bn |
+| Forward PE | 20.8x |
+| Trailing PE | 33.1x |
+| Analyst mean target | $105.79 (+38.9%) |
+| Analyst recommendation | strong_buy |
+| Revenue growth (TTM) | +46.3% |
+| Earnings growth (YoY) | +61.2% |
+| Operating margin | 28.7% |
+| Return on equity | 40.1% |
+| Return on assets | 16.0% |
+| Net debt / EBITDA | 1.15x |
+| Ret 12m | +10.0% |
+| Dist from 52w high | −14.1% |
+| Composite score | 0.687 (rank 9 of 50) |
+| EPS beats, last 4q | 4 of 4 (avg surprise +9.4%) |
+| Next earnings | 2027-01-27 |
 
-Screen note: PH and WAB — yesterday's #2/#3 — are absent from today's shortlist because stage 1 dropped them on `netIncomeToCommon=NaN` (a Yahoo data-cache artifact), not on fundamentals. The screen is not overridden; neither is ranked today.
-
-## Disclaimer
-
-Research output, not financial advice. Dated 2026-12-04. All scenario numbers are research scenarios, not guarantees.
+*Disclaimer: This is research output, not financial advice. Dated 2026-12-08. All scenario numbers are research estimates, not guarantees.*

@@ -1,98 +1,94 @@
 > Run by: Muse Spark (Muse Spark 1.3) — full panel
 
-# Momentum ranked top 10 — 2026-12-04
+# Momentum Final Ranking — 2026-12-08
 
-**Consensus top 3 (the official pick — 5-run Borda, `output/momentum/consensus_2026-12-04.md`): GE, CBOE, LLY.** They differ from today's Borda #1: GE is both today's #1 and the consensus #1 (50 points, 5 straight daily #1s), but CBOE and LLY are consensus members on persistence — CBOE ranks only #4 today (Borda 20) and LLY #7 today (Borda 16) — while MSFT, today's #2 (Borda 32), ties LLY on 27 points but loses the tie on appearances (4/5 top 10s vs LLY's 5/5), and WST, today's #3 (Borda 30), appears in only 1 of the last 5 top 10s. Today's #1 moves on near-ties; the consensus only moves when several panels agree.
+**Official pick: APH (Amphenol) — $76.15.** The panel's Borda winner and single-pick winner agree; the five-run consensus top 3 (see below) is GE / MSFT / WST. Expected value $95.70, +25.7% — above the +15% guardrail. Full pick memo: `final_pick_2026-12-08.md`.
 
-Borda: rank 1 = 10 pts … rank 10 = 1. Prices are the Dec 3, 2026 closes from `shortlist_2026-12-04.json` (the screen `price` field; the `currentPrice` field is the stale info cache and is not used). Analyst upside is the screen's analyst upside (mean target not in the screen JSON; implied mean = price × (1 + upside)).
+## Consensus top 3 (official)
 
-## The ranking table
+Consensus across the last five momentum runs (2026-12-04 → 2026-12-08), via `scripts/consensus.py --mode momentum --write`: **GE, MSFT, WST** — see `consensus_2026-12-08.md`. The consensus top 3 **differs from today's Borda #1**: today's panel breaks a four-day run of GE #1s (daily #1s over the window: GE → GE → GE → GE → **APH**) and puts APH first, while the five-run consensus still ranks GE (49 pts, top 10 in 5/5, #1 in 4/5), MSFT (39 pts) and WST (34 pts) ahead on their longer record. APH has only one appearance in the window (10 pts, does not qualify) — the consensus is a stability check, not a veto: it says APH is a new name at the top, so today's pick rests on this panel's evidence (four-quarter book-to-bill run, +99% orders, 20.8x forward) rather than on a multi-day track record. Screen-only top 3 (composite rank, shortlist 2026-12-08, no AI): EOG, NEM, ABNB.
 
-| Rank | Ticker | Company | Sector / sub-industry | Price | Analyst upside | Fwd PE | Shortage | Irreplaceability | Borda | Appear. | #1 | Avg place | One-line case |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | GE | GE Aerospace | Aerospace & Defense | \$339.54 | +11.5% | 36.5 | 9 | 9 | 37 | 4/4 | 2 | 1.75 | \$212bn backlog, sold-out shops, uncertifiable moat |
-| 2 | MSFT | Microsoft | Systems Software | \$467.11 | +36.2% | 19.3 | 9 | 8 | 32 | 4/4 | 0 | 3.00 | \$677bn RPO, Azure +48%, demand exceeds supply |
-| 3 | WST | West Pharmaceutical Services | Health Care Supplies | \$365.77 | +28.8% | 35.2 | 8 | 9 | 30 | 4/4 | 1 | 3.50 | GLP-1 tollbooth, HVP +20%, qualification lock-in |
-| 4 | CBOE | Cboe Global Markets | Financial Exchanges & Data | \$369.73 | −2.6% | 23.8 | 6 | 9 | 20 | 4/4 | 0 | 6.00 | SPX monopoly to 2051, record volumes, fully priced |
-| 5 | UNP | Union Pacific | Rail Transportation | \$301.96 | +9.3% | 21.0 | 7 | 9 | 19 | 3/4 | 0 | 5.67 | Rail duopoly, truck squeeze, merger binary Aug 2027 |
-| 6 | CSCO | Cisco | Communications Equipment | \$109.06 | +18.3% | 18.0 | 6 | 7 | 19 | 4/4 | 0 | 6.25 | AI orders +21%, owns Silicon One, inventory flag |
-| 7 | LLY | Eli Lilly | Pharmaceuticals | \$1,390.95 | +6.6% | 27.2 | 5 | 7 | 16 | 3/4 | 0 | 5.67 | GLP-1 #1, volume +53%, shortage resolved |
-| 8 | ANET | Arista Networks | Communications Equipment | \$201.15 | +23.6% | 33.3 | 8 | 5 | 15 | 3/4 | 1 | 6.00 | Steepest AI ramp, trap flag: no silicon, NVIDIA #1 |
-| 9 | EW | Edwards Lifesciences | Health Care Equipment | \$104.96 | +8.8% | 30.8 | 5 | 8 | 9 | 3/4 | 0 | 8.00 | TAVR #1, PROGRESS doubles TAM, investor day today |
-| 10 | REGN | Regeneron Pharmaceuticals | Biotechnology | \$1,001.37 | −0.4% | 13.9 | 4 | 6 | 9 | 2/4 | 0 | 6.50 | Profit inflection, Dupixent +35%, Eylea erosion |
+## Borda ranking (today's panel)
 
-Tie-break note: UNP and CSCO tie at 19 Borda points — UNP takes #5 on the doctrine (shortage 7 / irreplaceability 9 vs CSCO's 6 / 7) and on average placement (5.67 vs 6.25). EW, REGN and META tie at 9 points — EW takes #9 on the freshest doctrine evidence (PROGRESS doubles the treatable population; investor day is today, Dec 4), REGN takes #10 on better average placement (6.50 vs META's 8.00). The strict-doctrine order at the top would be the same as the Borda order, except the growth lens would put ANET #1 on acceleration alone (see "If forced to ONE" and "What the panel revealed").
+Borda points: rank 1 = 10 … rank 10 = 1, across the four lens ballots (A supply-chain, B growth/momentum, C quality/moat, D contrarian/risk skeptic). Shortage and irreplaceability scores are 0–10 from the research dossier.
 
-## Per-name thesis
+| Rank | Ticker | Borda | Appearances | #1 votes | Avg place | Shortage | Irreplaceability |
+|---|---|---|---|---|---|---|---|
+| 1 | APH | 32 | 4/4 | 2 | 3.00 | 9 | 7 |
+| 2 | GE | 31 | 4/4 | 1 | 3.25 | 8 | 9 |
+| 3 | AME | 30 | 4/4 | 1 | 3.50 | 7 | 8 |
+| 4 | AMZN | 30 | 4/4 | 0 | 3.50 | 8 | 8 |
+| 5 | MSFT | 27 | 4/4 | 0 | 4.25 | 7 | 8 |
+| 6 | WST | 23 | 4/4 | 0 | 5.25 | 7 | 8 |
+| 7 | CSCO | 17 | 4/4 | 0 | 6.75 | 7 | 6 |
+| 8 | UNP | 13 | 3/4 | 0 | 6.67 | 4 | 9 |
+| 9 | NEM | 6 | 3/4 | 0 | 9.00 | 4 | 3 |
+| 10 | REGN | 4 | 2/4 | 0 | 9.00 | 3 | 5 |
 
-**1. GE — the pick.** See `final_pick_2026-12-04.md` for the full writeup. In short: total RPO **\$212.1bn** (services \$178.7bn, verified Dec 4 against the Q3 10-Q), Q3 orders \$19.0bn (+49% YoY), LEAP the sole engine on the 737 MAX with ~70% of the narrowbody market, Q3 removals exceeding the full-year shop-visit guide by >40%, and FY2026 FCF guidance raised to \$9.1–9.4bn. EV +15.2% clears the guardrail — narrowly, as yesterday. The live risks are LEAP delivery execution against the castings constraint (deliveries +5% in Q3) and the Q3 receivables flag (receivables +31.4% YoY vs revenue +16–18%; judged benign — volume-driven, 105% YTD FCF conversion) — Q4 cash conversion is the test. Verification corrected two dossier figures (the 95% is spare-parts revenue only; the 40% is Q3 removals vs the FY guide), but the sold-out queue is confirmed in full.
+Tie-breaks, on the doctrine (not mechanically): AME and AMZN both scored 30 with the same average placement (3.50). AME ranks above AMZN because it holds a #1 vote (D's single pick) and because its shortage is one it profits from as the scarce-node supplier, while AMZN's shortage is capex it pays for — the doctrine rewards selling the scarce node over funding it. REGN and EW both scored 4; REGN ranks #10 on appearances (2/4 vs 1/4). Single-pick tally (top pick 2, runner-up 1): APH 5, GE 3, AME 2, AMZN 1, WST 1.
 
-**2. MSFT — owns the demand book, pays to serve it.** Commercial RPO ~\$677bn (+73% YoY), anchored by OpenAI and Anthropic commitments; Azure +48% in Q1 FY27 while datacenters run at near-full capacity — CFO Amy Hood: "we still have demand that exceeds supply" (verified verbatim Dec 4). The stock is −3.9% over 12 months with +36.2% analyst upside — the largest upside in the dossier — which is why the contrarian lens ranked it #3. But the RPO is flat sequentially (~\$678bn at Jun 30), the OpenAI share of the current \$677bn RPO is undisclosed (the ~45% figure was the Dec-2025 \$625bn balance, corrected Dec 4; third-party estimate ~32% at Jun 2026), the capex bill is ~\$170bn for calendar 2027, FCF fell for a second straight year, and Google Cloud is growing 2x Azure's rate.
+**Top-10 overlap vs 2026-12-07: 7 of 10.** Yesterday's top 10: GE, WST, MSFT, ANET, CF, CSCO, LLY, REGN, AME, NEM. Today's top 10 shares GE, WST, MSFT, CSCO, REGN, AME, NEM. The three names that fell out — ANET, CF, LLY — were not dropped on thesis: they were excluded at funnel stage 1 ("profitable") because Yahoo returned `netIncomeToCommon=NaN; profitMargins=NaN` for them, a data failure, not a fundamentals change. AVGO also fell out at stage 5 (below the 200-day SMA, −15.3%). New entrants: APH (#1), AMZN (#4), UNP (#8). The overlap understates true continuity for this reason.
 
-**3. WST — the GLP-1 tollbooth.** Qualified elastomer components seal essentially every injectable biologic; HVP components (53% of revenue) grew +20.3% organically in Q3 with gross margin expanding 310bps to 39.7% — pricing power in a scarce input — and Q3 was a beat (revenue \$874.5m, adj EPS \$2.66, +35.7%) with FY2026 adj EPS guidance raised to \$9.38–\$9.48. The stock is 16.5% off its October high (\$438.27) on GLP-1 fade fears, which is the contrarian lens's case for it. Verification corrected the capacity framing: the Annex 1 pipeline is 800+ projects (not the stale 375), and management says molding capacity is sufficient through 2030 while **finishing** capacity is the bottleneck — the "elastomer is the binding constraint" claim is an unverified inference, not a company disclosure. The moat (re-validation to switch suppliers) is real either way.
+## Per-name theses
 
-**4. CBOE — the cheapest genuine moat, already above target.** Exclusive 25-year S&P Dow Jones Indices licence through 2051 (verified Dec 3); November 2026 set records — index-options ADV 8.0m (+36.4% YoY, reported Dec 3), SPX ADV 5.5m, SPX 0DTE ADV a record 3.58m/day — and Q3 net revenue \$712.2m (+18% YoY), adj EPS \$3.63 (+36%). Pricing power is still unexercised (index-options revenue/contract only +3% YoY; SPX fees unchanged for years) — the explicit 2027 lever. The bear case is that the stock sits above every analyst target (analyst upside −2.6%), and 65% of SPX activity is now speculative 0DTE.
+**1. APH — Amphenol ($76.15).** The cleanest shortage in the batch: orders outrunning shipments for four straight quarters at 224G physics that only a short list of qualified suppliers can solve, with IT datacom +77% organically and a backlog that is lengthening. Q3 sales +65%, EPS +74%, FY2026 guided ~60% sales / ~70% EPS growth — at 20.8x forward, the cheapest high grower in the panel, with a $105.79 analyst mean target (+38.9%). The risk is concentration: 48% of sales is IT datacom, ~75% AI-linked, and hyperscalers multi-source. See the pick memo for full scenarios.
 
-**5. UNP — the truck squeeze, the binary merger.** Truckload spot rates \$3.72/mile on Dec 1, 2026 (+50% YoY), tender rejections 13.15% (roughly double a year ago), intermodal tender volumes +49% YoY — feeding record intermodal into a duopoly network that cannot be replicated. The explosive leg is the unapproved Norfolk Southern merger (STB decision deadline Aug 28, 2027; opposition hardened at the Nov 18 deadline — BNSF, 21 state AGs, 8 senators, major shipper groups). Standalone, it is a mid-single-digit grower (TTM revenue +7.6%).
+**2. GE — GE Aerospace ($332.61).** The deepest moat in the batch (irreplaceability 9/10): $212.1bn RPO, sole-source on the 737 MAX, ~70% of new narrowbody engine orders via CFM, with spare-parts delinquency up ~70% — demand exceeding GE's own shop capacity. Q3 orders $19.0bn (+49%), adj. EPS +36%, FCF guidance raised to $9.1–9.4bn. The problem is price: 35.8x forward against a +13.8% analyst target, and its own EV (+15.3%) barely clears the guardrail. The trap-proof alternative to APH, blocked by arithmetic.
 
-**6. CSCO —** Record Q1 FY27 revenue \$18.5bn (+24%), AI revenue target raised to \$9bn, RPO \$46.2bn (+8%), owns its Silicon One; the cheapest multiple in the field at 18.0x forward. But RPO grows at a third of revenue's pace, and the INVENTORY_BUILD flag (inventory +80% YoY, commitments \$21.9bn) is the bullwhip risk — explained by the AI order book, but real if hyperscaler orders slow.
+**3. AME — Ametek ($235.81).** The skeptic's pick: a sole-source instrument supplier into fabs, grid, and data centers, with a record $4.54bn backlog (+27% YTD), semiconductor orders +>30% vs mid-teens sales, and a third straight beat-and-raise — at 24.4x forward, far less fully priced than GE or WST at ~36x. The cap on the case is the $5.0bn debt-funded Indicor deal: net leverage 2.1x (gross 2.3x) vs ~0.6x before, and organic order growth decelerating 25% → 22% → 17% across Q1–Q3. (Leverage corrected per Phase 3.5 verification: the dossier originally labelled 2.3x as net.)
 
-**7. LLY —** Q3 2026 revenue \$24.4bn, +39% YoY, on +53% volume; Mounjaro \$10.72bn (+64.6%), Zepbound \$5.35bn (+49.2%); ~63% of the US incretin market vs Novo's ~37%; FY2026 guidance raised to \$91–92bn; retatrutide posted −28.7% weight loss at 68 weeks with a BLA planned Q1 2027. The shortage is resolved (FDA, Oct 2024) — the case is now volume compounding plus pipeline. Realised prices fell 15% in Q3, and the oral race is the weak spot (Novo's Wegovy pill leads oral starts 71.7% vs 28.3%).
+**4. AMZN — Amazon ($255.26).** AWS backlog $578bn at end-Q3 2026, up from $200bn a year earlier — nearly tripling in twelve months — with AWS +39.3% YoY and management guiding >40% AWS growth in 2027–2028. The stock fell >7% after hours on FCF fears (TTM FCF −$42.4bn on ~$220bn of 2026 capex) despite a 38.7% AWS operating margin. AMZN sells the scarce input itself (Trainium2 fully subscribed), but it also pays the capex bill for the shortage — which is why the doctrine ranks it below AME despite the bigger backlog.
 
-**8. ANET —** Q3 2026 revenue +58.5% YoY (fastest since IPO) on \$3.66bn, 2026 guidance raised for the 4th time to \$13.3bn, and 2027 revenue guided ~\$18.5bn (+38–40%) with AI fabrics ~\$7bn, double 2026. Deferred revenue \$6.8bn plus \$11.4bn non-cancellable purchase commitments. **Trap flag:** Arista designs no switch silicon (every box runs Broadcom merchant silicon), NVIDIA is now the largest data-center Ethernet vendor (20.4% vs Arista 18.7% in Q2 2026, IDC) selling networking bundled into its AI factory, and Microsoft and Meta each exceed 10% of revenue. The quality lens excluded ANET from its top 10 entirely on the trap filter; the growth lens ranked it #1 on acceleration.
+**5. MSFT — Microsoft ($458.57).** Azure +48% in FY27 Q1 with demand still exceeding supply — capacity-gated, not demand-gated — backed by a $677bn commercial RPO (+73% YoY). The discount: ~37% of that RPO is OpenAI (~$250bn contract), and capex is ~$170bn in calendar 2026. The stock is −17.3% off its 52-week high, the cheapest multiple among the hyperscalers here (18.9x forward) against a +38.7% analyst target — but the panel treats it as a capacity story with an OpenAI concentration problem, not a pure shortage.
 
-**9. EW —** TAVR #1 (66% share), PROGRESS widens the TAM (moderate AS roughly doubles the treatable population), Dec 4 investor day is the immediate catalyst (2027 guide is the swing factor) — but no shortage, and the payoff is a multi-year clinical-adoption grind.
+**6. WST — West Pharmaceutical ($373.77).** ~70% share of global elastomeric injectable components, ~800 active EU GMP Annex 1 upgrade projects, HVP +20% organic (53% of revenue), GLP-1 HVP growth "well into the 30s" — a regulation-mandated conversion of ~6 billion European components of which only ~1 billion have converted. The moat is filing lock-in: every component is specified in the drug's FDA filing. The cap is price (36.0x forward) and cash conversion: receivables are outrunning revenue and must inflect in Q4/Q1.
 
-**10. REGN —** Q3 beat (revenue \$5.12bn +36%, adj EPS \$20.07 +70%, Oct 29), full Sanofi profit-share inflection, Livsayis approved Nov 18; at 13.9x forward it is the cheapest biotech in the field. But Eylea biosimilar erosion is the drag and there is no shortage dynamic — a profit-inflection story, not a structural-shortage one.
+**7. CSCO — Cisco ($110.64).** Total RPO $46.7bn, FY26 AI orders $9.3bn, FY27 AI revenue guide $9bn, and the strongest quarter in 15 years (+24% revenue). The panel's discount: the INVENTORY_BUILD screen flag — $21.9bn of supplier commitments against a backlog that is large but not sole-source, and AI fabric is a challenger position, not a category lead (irreplaceability 6/10).
 
-## Just-missed names
+**8. UNP — Union Pacific ($299.25).** Irreplaceable western rail right-of-way (duopoly pricing, irreplaceability 9/10) with Q3 operating ratio 58.8% adj. — but no backlog and no shortage; the explosive case is the UP–NS merger, an STB decision expected in H2 2027, a binary, not a compounding shortage.
 
-- **META (Borda 9, 3/4):** Cheap ad monopoly (17.6x forward, +34.5% analyst upside) whose AI spend is being punished — but it is the *buyer* of scarce compute, not the seller; no backlog, no shortage on its own revenue line.
-- **VRTX (Borda 3, 1/4):** CF monopoly annuity plus CASGEVY queue, but shortage score 3/10 and the povetacicept decision slipped to Feb 28, 2027 while a \$10bn acquisition digests.
-- **AME (Borda 2, 2/4):** Record \$4.54bn backlog and orders +35%, but broad industrial demand strength plus acquired backlog, not a scarce irreplaceable product — and now levered 2.4x after the Indicor deal.
+**9. NEM — Newmont ($112.52).** Peak-gold supply story: realised gold $4,317/oz in Q3, reserves 118.2 Moz, replacement only 0.28x — but gold is ~35% off its January 2026 peak (~$5,589), and NEM is a price-taker on a fungible commodity (irreplaceability 3/10). A price-only capture, not a shortage to own.
 
-## What the panel revealed
+**10. REGN — Regeneron ($1,035.23).** Dupixent $6.5bn in Q3 (+35%), trevogrumab lean-mass preservation ~50.7% at 26 weeks — but no shortage and no backlog; a pipeline/clinical call, and EYLEA is being actively disintermediated by aflibercept biosimilars while the obesity bet depends on competitors' GLP-1 molecules.
 
-- **Agreement:** GE is the consensus core — all four ballots rank it in the top 3, and it holds 2 of the 4 #1 votes. The aerospace shortage is the one thesis every lens buys.
-- **Disagreement:** ANET splits the panel — #1 for the growth lens, #7 for supply-chain, #10 for the contrarian lens, and excluded entirely by the quality lens. It is the dossier's live disintermediation test: the steepest ramp in the field, owned by no one at the silicon layer.
-- **The new #2/#3:** MSFT and WST both climbed on persistence and price — MSFT on the \$677bn RPO and a 19.3x multiple the contrarian lens calls discounted, WST on the GLP-1 tollbooth at 16.5% off its high. Neither was in yesterday's top 3.
-- **Valuation is the fault line:** the contrarian lens put WST #1 and GE #2 on the 36.5x forward PE gap, while the other three lenses put GE #1 or #3 on shortage purity. The single-pick adjudication sided with the three (see `final_pick_2026-12-04.md`), but the EV clearance is narrow (+15.2%) precisely because of that objection.
-- **Yesterday's #2/#3 are gone on a data artifact:** PH and WAB dropped out of the screen at stage 1 on `netIncomeToCommon=NaN` — a Yahoo cache artifact, not a thesis change. Neither is ranked today; the screen is not overridden.
+## Just-missed
+
+- **EW — Edwards Lifesciences ($107.88, Borda 4, 1/4).** TAVR ~60% global share and TMTT $207m (+44%), but no shortage, no backlog, TAVR growth decelerating to 6.5–8.5% guided for 2027, at 31.7x forward.
+- **PM — Philip Morris ($188.94, Borda 2, 2/4).** The 2024 ZYN shortage is resolved; VELO holds ~29.8% US volume share and is winning ~90% of category value growth, forcing an effective ~25% per-pouch ZYN price cut. A price/share war, not a shortage.
+- **EOG — EOG Resources ($149.61, Borda 1, 1/4).** Record volumes and FCF, but the IEA forecasts a ~3.8 mb/d oil surplus for 2027 — a price-taker into a glut, with no backlog (irreplaceability 2/10).
 
 ## If forced to ONE
 
-The strict trap-veto would land on **GE** — the same as the Borda #1. The trap cannot touch GE (no customer can in-source a jet engine), its shortage is the purest in the field, and it carries two of the four #1 votes plus the contrarian lens's runner-up. WST is the honest alternative on valuation alone, and the contrarian lens would pick it — but its headline capacity claim was contradicted in verification (finishing, not elastomer, is the bottleneck), and GE's sold-out queue is confirmed in full. ANET, the growth lens's pick, is vetoed outright by the trap (high disintermediation risk by its own ballot).
+**APH.** It is the only name that is Borda #1, single-pick winner (2 of 4 lenses), and EV-clearing (+25.7%) at the same time. GE has the better moat but fails on price; AME has the better skeptic's case but carries 2.1x net leverage and decelerating orders; AMZN has the bigger backlog but pays for it in capex. APH is where the shortage is purest, the growth fastest, and the multiple cheapest — and the trap filter does not veto it.
 
-## Return scenarios — top 3
+## Return scenarios — top 3 (by ~2027-Q2)
 
-All numbers are research scenarios, not guarantees. Probabilities are adjudicated per name (never a default 25/50/25); the market-implied check is against the screen price.
+| Name | Bear | Base | Bull | Probabilities (bear/base/bull) | EV | EV % |
+|---|---|---|---|---|---|---|
+| APH | $60 (−21.2%) | $99 (+30.0%) | $117 (+53.7%) | 20% / 55% / 25% | $95.70 | +25.7% |
+| GE | $290 (−12.8%) | $385 (+15.8%) | $455 (+36.8%) | 20% / 55% / 25% | $383.50 | +15.3% |
+| AME | $195 (−17.3%) | $288 (+22.1%) | $335 (+42.1%) | 20% / 55% / 25% | $281.15 | +19.2% |
 
-| Ticker | Bear | Base | Bull | Probabilities (bear/base/bull) | EV vs price |
-|---|---|---|---|---|---|
-| GE | \$290 (−14.6%) by 2027-Q2 | \$405 (+19.3%) by 2027-Q4 | \$465 (+36.9%) by 2028-Q2 | 25/50/25 | \$391.25, **+15.2%** — clears the +15% guardrail, narrowly |
-| MSFT | \$400 (−14.4%) by 2027-Q2 | \$550 (+17.7%) by 2027-Q4 | \$625 (+33.8%) by 2028-Q2 | 25/50/25 | \$531.25, **+13.7% — below the +15% guardrail** (stays in the ranking; the guardrail only blocks actionable single picks) |
-| WST | \$300 (−18.0%) by 2027-Q2 | \$450 (+23.0%) by 2027-Q4 | \$520 (+42.2%) by 2028-Q2 | 25/50/25 | \$430.00, **+17.6%** — clears the +15% guardrail |
+Scenario logic per name: APH bear is a hyperscaler capex pause (FY27 EPS ~$3.00 at 20x); base is book-to-bill above ~1.10 with IT datacom moderating to +25–30% (FY27 EPS ~$3.55 at ~28x); bull is capex holding plus a re-rating toward FY2028 EPS of ~$4.34 (FY27 EPS ~$3.80 at ~30x). GE bear is supplier-material gating and multiple compression (2027 EPS ~$8.90 at ~32x); base is the $212.1bn RPO converting at guided services growth (2027 EPS ~$9.40 at ~41x); bull is LEAP output unblocking with shop-visit pricing (2027 EPS ~$9.90 at ~46x). AME bear is a fab/grid capex pause with the leverage biting (FY27 EPS ~$8.00 at ~24x); base is the $4.54bn backlog converting at ~15% EPS growth; bull is semi/power order strength holding plus Indicor synergies (10–12% of sales targeted). Probabilities are not a default 25/50/25: base takes 55% in each case because the demand is already booked (APH's four-quarter book-to-bill run, GE's contracted RPO, AME's record backlog) — conversion, not new demand, is what the base case needs — while bull takes 25% because it needs a re-rating or a delivery unblock on top of conversion, and bear takes 20% because a demand pause is the single most likely failure mode but the booked backlog cushions a near-term collapse. All three EVs clear the +15% guardrail; APH clears it by the widest margin.
 
-Bear cases: GE — castings stall + demand shock; MSFT — capex overhang deepens, Azure decelerates, OpenAI concentration repriced; WST — oral GLP-1 substitution scales faster than expected, GLP-1 price disappointment at Lilly/Novo. Base cases: backlog conversion at today's pricing (GE services RPO, MSFT \$677bn RPO as capacity comes online, WST HVP compounding at +20%). Bull cases: the shortage extends and price/mix keeps expanding (GE LEAP acceleration post-CPP, MSFT capex normalising with Copilot monetisation, WST re-rating back toward its October high as the GLP-1 fade narrative fails). Market-implied: GE sits closest to base; MSFT sits between bear and base (the market is pricing the capex bill; the stock trades well below its analyst mean target, +36.2% upside); WST sits closest to base (base \$450 ≈ the analyst mean target, +28.8% upside). No top-3 name trades above its analyst mean target (MSFT +36.2%, WST +28.8%, GE +11.5% upside).
+## Trap triggers (disintermediation)
+
+The disintermediation trap — a hyperscaler or customer in-sourcing the scarce node — was applied to every ranked name. None is vetoed in the ranked list; APH is flagged, not vetoed:
+
+- **APH — flagged.** Hyperscalers multi-source aggressively and can shift share between Amphenol/TE/Molex/Luxshare; copper migrates to optics/co-packaged optics over time, where Amphenol's moat is thinner. No hyperscaler builds its own connector factories, so the trap is share-shift, not collapse. Trigger: a lost qualification at a major hyperscaler, or book-to-bill below 1.0x for two quarters.
+- **GE — no trap.** Airlines and airframers cannot build jet engines; FAA/EASA certification locks the aftermarket to GE. Trigger: none from disintermediation; the risk is PMA parts after warranty.
+- **AME — no trap.** Fabs cannot in-source precision metrology optics or mass-spectrometry defect tools; re-qualification takes months of fab downtime. Trigger: none from disintermediation; the risk is capex cyclicality.
+- **AMZN / MSFT — the trap in reverse.** They are the hyperscalers: they *are* the customers doing the in-sourcing (Trainium, Maia) and the capex. Their risk is not being disintermediated but overpaying for the buildout.
+- **WST — no trap.** Pharma cannot in-source elastomeric components without re-filing the drug. Trigger: none.
+- **CSCO — flagged.** Hyperscalers design their own AI fabric (and their own interconnect specs, e.g. UALink) and can commoditize the physical layer. Trigger: a major hyperscaler moving AI fabric in-house.
+- **UNP / NEM / REGN — no trap.** Rail right-of-way, gold, and a biologic pipeline are not in-sourcable by their customers; REGN's risk is biosimilar disintermediation of EYLEA, which is a different mechanism and already priced into its #10 rank.
 
 ## What was verified
 
-Phase 3.5 verification (`parts/2026-12-04/verification.md`): 10 claims checked on the top 3's headline evidence — **7 CONFIRMED / 3 CONTRADICTED / 0 UNVERIFIED**. GE's \$212.1bn total RPO (services \$178.7bn) confirmed against the Q3 10-Q; Q3 orders \$19.0bn +49%, FY2026 FCF guide \$9.1–9.4bn, and the CPP \$11.75bn acquisition confirmed; CFM sole engine on 737 MAX and ~70% narrowbody / ~60% A320neo confirmed. **Corrections applied:** the "~95% of Q4 revenue in backlog" is spare-parts revenue only; the "~40% oversubscribed" is Q3 removals vs the FY shop-visit guide; the ~70% spare-parts delinquency rise since 2024 survives. MSFT's \$677bn RPO (+73%), Azure +48%, and Hood's "demand still exceeds supply" confirmed verbatim; the ~45% OpenAI share is the Dec-2025 \$625bn balance, not the current \$677bn (share undisclosed, ~32% third-party estimate). WST's HVP +20.3% organic, margin 39.7% (+310bps), Q3 beat and guide raise to \$9.38–\$9.48 confirmed; the 375 Annex 1 figure is Q3-2025 (current pipeline 800+), and management says finishing capacity — not molding/elastomer — is the bottleneck. The dossier carries the full corrections.
+Phase 3.5 verification (independent subagent, primary sources): **9 of 10 claims CONFIRMED, 1 contradicted, 0 unverified** across APH, GE, AME. The contradiction was AME's leverage labelling (2.3x is gross debt/EBITDA; net is 2.1x) and the dossier was corrected before adjudication; the APH 224G moat claim was softened from exclusivity to market leadership/concentration. Full findings: `parts/2026-12-08/verification.md`. Dossier: `research_dossier_2026-12-08.md`. Ballots: `parts/2026-12-08/ballot_A.md`, `ballot_B.md`, `ballot_C.md`, `ballot_D.md`. Triage: `parts/2026-12-08/triage.md`.
 
-## Risk lens & leverage-safety note
+## Screen context
 
-Sector concentration: the top 3 span aerospace, hyperscale cloud, and a pharma-components tollbooth — less concentrated than yesterday's aerospace-heavy top 3, but the ranking is still a bet on AI-datacenter and aerospace order books clearing. Highest-risk names: ANET (disintermediation trap, customer concentration), META (capex punishment, buyer-side shortage), EW (binary investor-day guide). Steadiest compounders: LLY (volume compounding, but single-molecule concentration), CBOE (licensed monopoly, but speculative-flow dependent), UNP (duopoly network, but merger-binary). Drawdown reality: GE, MSFT and WST are cyclicals that can fall 30–50% in a demand shock; high-beta names (ANET) can halve fast. This is risk education, not advice — never a specific leverage multiple or position size.
+Screen run 2026-12-08 09:29:16 (prices = Dec 7, 2026 close), 50 candidates from a 502-name universe. Data caveat: ANET, LLY, CF, NVDA and MU were excluded at funnel stage 1 ("profitable") because Yahoo returned `netIncomeToCommon=NaN; profitMargins=NaN` — a data failure, not a thesis change — and AVGO fell out at stage 5 (below the 200-day SMA, −15.3%). The panel ranks only from the screened set; today's top-10 overlap vs 2026-12-07 understates true continuity for this reason.
 
-## Thesis-break / trap triggers to watch
-
-- GE: backlog shrinking, LEAP shop-visit revenue rolling over, margins peaking QoQ, Q4 FCF falling again while receivables climb.
-- MSFT: RPO falling sequentially again, Azure decelerating below 40%, OpenAI payment stress, capex rising without matching bookings.
-- WST: HVP organic growth decelerating below high-teens, oral GLP-1 substitution scaling, Annex 1 conversion stalling.
-- ANET: NVIDIA share widening past 20.4% vs 18.7%, a hyperscaler announcing in-house Ethernet at scale, order cancellations against the \$11.4bn non-cancellable commitments.
-- CBOE: 0DTE volumes rolling over, the 2027 royalty step-up biting, SPX volumes normalising.
-- UNP: merger blocked or heavy STB conditions, truck spot rates collapsing, intermodal volumes reversing.
-- LLY: net price falling faster than volume grows, retatrutide BLA delay, oral share loss widening.
-
-## Disclaimer
-
-Research output, not financial advice. Dated 2026-12-04. All scenario numbers are research scenarios, not guarantees.
+*Disclaimer: This is research output, not financial advice. Dated 2026-12-08. All scenario numbers are research estimates, not guarantees.*

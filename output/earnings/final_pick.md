@@ -1,223 +1,401 @@
-> Run by: Muse Spark (Muse Spark) — full panel
+> Run by: Muse Spark (Muse Spark 1.3) — full panel
 
-# VEEV — Veeva Systems — \$271.60 — Plan B
+# Final pick — earnings — 2026-12-08
 
-**⚠️ NO SAFE FALLBACK.** Gate B (12–18 month expected value) is +5.1% vs the +15% guardrail. If the print disappoints and the drift never comes, there is no comfortable hold-and-wait case at this price — the fallback is a \$210 bear case, not a safety net. See "The fallback" below.
+## ⚠️ NO SAFE FALLBACK
 
-| | |
-|---|---|
-| **Pick** | VEEV (NYSE: Veeva Systems) |
-| **Price at pick** | \$271.60 (close Fri 2026-11-27, screen price) |
-| **Print** | Thu 2026-12-03 AMC — Q3 FY27, CONFIRMED (company PR, PR Newswire 2026-11-12; re-verified in Phase 3.5) |
-| **First full reaction session** | Fri 2026-12-04 |
-| **Plan** | **Plan B** — enter only after a confirmed beat-and-raise plus a positive first session |
-| **Entry** | Mon 2026-12-07 (session after the reaction session), only if the trigger fires |
-| **Drift horizon** | 20–40 sessions (~2027-01-05 to 2027-02-03) |
-| **Size** | ~0.14% of investable capital (see sizing note) |
+Gate B (the 12–18 month fallback EV) does **not** clear the +15% guardrail: EV
+\$857.25 vs price \$801.50 is **+7.0%**. This is a trade with no acceptable place
+to land if the print goes wrong — a bad gap becomes a permanent loss rather
+than an inconvenience, unless the exit rule below is followed. Do not hold
+through the print on the strength of the fallback; the fallback is not the plan.
 
-Screen: `output/earnings/shortlist_2026-11-30.json`, generated 2026-11-30 09:22:02. Field of 5 — all researched, all ranked. MS is new to the field (watchlist, reports Jan 14). VEEV is the pick for the ninth straight daily run (2026-11-22 through today), identical to the 2026-11-19 through 2026-11-29 VEEV singles — same print, same trigger, same entry date. It is the same trade, not a second position — one position at most. Screen note: `fetch.py` was killed mid-run (Yahoo throttled to ~1 ticker/2 min with repeated 401 crumb errors at 119/503); the screen was rebuilt with `screen.py` alone on the 2026-11-28 cache. No completed session has passed since the Fri Nov 27 close, so cached prices are the latest session's closes.
+**Plan B for the whole list.** No name in this field earns a hold-through-the-
+print (Plan A) recommendation. GS is the pick, and it is a Plan B pick: enter
+only after the number, on a confirmed beat-and-raise with a positive first
+session.
 
-## Thesis
+## THE PICK: GS — Goldman Sachs Group — \$801.50
 
-Veeva is the cleanest beat-and-raise profile in the field: eight straight EPS beats, revenue growth accelerating into the print (16% → 16% → 16.3% → 17.6%), and the guide raised at both FY27 prints so far. The tape has de-risked rather than chased it: down ~14.5% in 21 days and ~16.7% below its 52-week high, at a forward P/E of 26.5x, so the beat is not being paid for in advance. The panel split on the single pick (VEEV 6 vs MS 5 on the weighted tally, top picks tied 2–2) and MS wins the ranked Borda 38–37 — but MS reports Jan 14, 45 days out, and its own lenses say to accumulate on the de-rating and exit *before* the print, which is neither Plan A nor Plan B as the skill defines them; there is no executable earnings entry for MS inside this mode's horizon. VEEV is the only name with a live, executable Plan B trigger (Dec 7). All four lenses recommend Plan B for VEEV. The risk is the guide bar, not the quarter: only a fifth consecutive raise clears it with margin, and a fifth raise is exactly what this management team has delivered at every FY27 print so far. New today: Phase 3.5 corrected the Vault CRM committed count to 14 of the top 20 (was 12 — stale by one update, Nov 5 Investor Day) and confirmed the Nov 5 "meet or exceed" statement that ticks Gate A1 box 3. The panel's beat-and-raise expectation narrowed slightly to +11.0% from +11.6% yesterday. That is why this stays Plan B.
+Financials / Capital Markets. Market cap \$231.2B. Reports **Tue Jan 19, 2027,
+BMO — COMPANY-CONFIRMED** (Goldman Sachs press release, Dec 18, 2025; results
+~7:30 a.m. ET, call 9:30 a.m. ET).
 
-## The event plan
+**One-paragraph thesis:** Goldman owns the strongest beat-and-raise setup in the
+field on pure earnings momentum — eight straight EPS beats averaging a +25.4%
+surprise, the largest in the field by a wide margin, with revenue growing +23%
+in the latest quarter, so the beat is top-line driven, not manufactured — and
+the stock has given back the entire Q2 pop, down 22.7% in three months to
+~11x forward earnings, so none of that momentum is priced in. The bar is also
+stationary: Zacks consensus has been unchanged for 30 days, and the FY2027 bar
+is flat (+3.4% EPS). The catch, and the reason this is Plan B rather than Plan
+A, is that the market only pays for a *historic* beat — Q3's +30–32% beat closed
+-0.2% — so the trade is to let the print prove it is historic, then buy the
+drift, rather than to gamble on the reaction.
 
-### Gate A1 — the six-condition Plan A checklist
+## THE EVENT PLAN
 
-| # | Condition | Verdict |
-|---|---|---|
-| 1 | No run into the print (ret_21d not strongly positive) | **CLEAR** — ret_21d −14.54%; 1-month −12.5%; no run-up into the print |
-| 2 | Neither of the last two prints was a beat the stock fell on | **TICKED (marginal)** — Q2 FY27 +15.2% up; Q1 FY27 beat closed **−0.07%** Day-0 (verified in Phase 3.5) — essentially flat, but a down close on a beat. By the letter a beat the stock fell on is a tick, however small. The outcome is unchanged either way — boxes 3 and 5 are also ticked |
-| 3 | No guide raise between quarters (pre-announcement, analyst day, conference remark) | **TICKED** — Investor Day 2026-11-05: management said Q3 results are expected to "meet or exceed" the Aug 26 guidance and raised TAM to \$30B (from \$20B); confirmed in the 8-K filed Nov 6 and re-confirmed in Phase 3.5 today. Research batch 1 omitted this (its "no between-quarter raise" is true only of the numerical ranges, restated unchanged) — the omission is corrected here, not the tick |
-| 4 | Print date confirmed against the company | **CLEAR** — Thu 2026-12-03 AMC, company PR Nov 12, re-confirmed in Phase 3.5 |
-| 5 | Probability-weighted expected move beats what's priced in | **TICKED** — probability-weighted expected move **−0.6%** is inside the 7.3% verified average absolute move (screen 9.13%) and the ±12.0% options-implied move |
-| 6 | The guide bar is a continuation, not an acceleration | **CLEAR** — Q4 consensus \$2.29 EPS / \$940.75M revenue (Zacks, verified in Phase 3.5) implies +12.5% YoY, a deceleration from the 16–18% run-rate, not an acceleration. Note the reverse risk: an in-line guide reads as a slowdown, which is why the guide is the trade |
+### THE DISQUALIFIER CHECKLIST — run first, before any prose
 
-**Boxes 2, 3 and 5 are ticked, so there is no Plan A.** The pre-announcement caps the upside surprise, the last-but-one beat closed down, and the expected move does not clear the priced-in swing. Plan B is the only plan.
+Any single box ticked means **no Plan A trade**. Two boxes are ticked, so there
+is no Plan A. GS drops to Plan B.
+
+- [ ] 1. Stock up **more than 15%** over the 21 sessions into the print — **CLEAR.** `ret_21d` is null in this run's screen, so the check is done from research: 1-month -7.4%, 3-month -22.7%. The stock is down into the print, not up.
+- [x] 2. **Either of the last two prints** was a beat that the stock fell on — **TICKED.** Q3 2026 (Oct 13): EPS \$17.01 vs \$12.86 consensus (+32.3%), revenue beat +11.0% — and the stock closed **-0.2%** (verified close-to-close; the screen's +5% for this print is the premarket print, contradicted by verification). Q2 2026 rose +9.0%, but the most recent print is the one that fell.
+- [ ] 3. Guidance was **raised between quarters** — **CLEAR.** GS does not guide numerically, and no pre-announcement, analyst-day raise, or conference remark raising the guide was found. (Analyst estimate raises in Nov 2026 are catch-up, not company guidance.)
+- [ ] 4. The report **date is not confirmed** on the company's own IR page — **CLEAR.** COMPANY-CONFIRMED: Tue Jan 19, 2027, BMO (GS press release, Dec 18, 2025). Verified in Phase 3.5.
+- [x] 5. The expected move is **inside the name's own `reaction_avg_abs_move`** (or inside the options-implied move where found) — **TICKED.** Probability-weighted expected print move is **+1.3%** (see event scenarios below) vs the name's own `reaction_avg_abs_move` of **3.5%** and an options-implied move of ±3.9%. The thesis is the market's base case, not an edge — for the print itself.
+- [ ] 6. Next-quarter consensus implies an **acceleration the last 2-3 quarters have not shown** — **CLEAR.** Q1 2027 consensus EPS \$19.04 sits above Q1 2026 (\$17.55) and Q3 2026 (\$17.01) but **below** the Q2 2026 record (\$20.98) — it is within the range the business has already shown, not an acceleration beyond it. FY2027 EPS \$73.91 (+3.4%) is a flat bar, not an acceleration. (The \$19.04 bar is still high — see the guide section — but the checklist asks about acceleration beyond what has been shown, and Q2 showed more.)
 
 ### Which plan, and why
 
-**Plan B** — enter after the number, on beat + raised guide + a positive first session. The beat is the likely event (8/10 beat-likelihood, eight straight beats, flat estimates for 60 days) but the up move is not: only 2 of the last 4 beats were rewarded Day-0, and the two up-moves (+15.2%, +4.0%) bracket two flat-to-bad ones. Holding through the print would pay for a beat the market has already seen four times and a guide raise it has already been told to expect. The setup lens's scepticism makes the same point from the other side — there is no name here where holding through the print pays for a mis-priced reaction — and Plan B is the answer to it, not a disagreement with it: no position exists before the print, so there is no gap to underwrite.
+**Plan B — buy the drift (the DEFAULT).** Two disqualifier boxes are ticked, so
+holding through the print is off the table: the most recent beat fell, and the
+expected print move is inside the name's own average absolute move. Three of
+the four lenses argued Plan A (qualified) on the de-rating, and lens D argued
+Plan B for GS outright — the checklist settles it in D's favour. The entry is
+right; the hold-through is not earned. There is no "why not just wait for the
+number" paragraph here because Plan A is not being recommended: the answer to
+that question is the checklist above.
 
 ### The pre-registered prediction
 
-- **Direction: up**
-- **Expected move: +11.0%** (beat-and-raise midpoint; all four lenses give +8–14% for VEEV — A +8–14%, B +8–14%, C +8–14%, D +8–14% — average midpoint +11.0%. The probability-weighted expected move across all scenarios is −0.6% — see event scenarios below. Yesterday's row recorded +11.6%; today's panel is a touch narrower.)
-- **Implied move: 12.0%** (options-implied, ±12.0–12.1% per earnings-watcher/arbtrage, Nov 27–28 — research found one, so it is used here per the addendum; the screen's realised proxy `reaction_avg_abs_move` is 9.13%, and the verified Day-0 average absolute move is 7.3%.)
-- Recorded in the ledger's `event_pred_dir`, `event_pred_move` and `event_implied_move` columns at pick time.
+- **Direction:** up
+- **Expected move:** **+1.3%** (probability-weighted across the event scenarios below, using the four ballots' scenario midpoints)
+- **Implied move for comparison:** **3.5%** (the name's own `reaction_avg_abs_move`; options-implied ±3.9%)
 
-### Entry trigger (all three must hold)
+Recorded in the ledger at pick time (`event_pred_dir=up`, `event_pred_move=1.3`,
+`event_implied_move=3.5`). The close row will make this falsifiable: the
+prediction is the print reaction, and the Plan B trigger then decides the entry.
 
-1. **EPS and revenue beat** — Q3 FY27 non-GAAP EPS above \$2.33–2.34 and revenue above ~\$934–935M.
-2. **Q4/FY guide raised or reaffirmed above consensus** — Q4 EPS above \$2.29 / revenue above ~\$941M, i.e. a fifth consecutive raise. A guide that merely honours the current FY outlook is NOT a trigger.
-3. **First full session Fri 2026-12-04 closes up.**
+### Entry
 
-**Enter Mon 2026-12-07**, the session after the reaction session. If any leg fails, there is no trade.
+**Plan B trigger — all three must confirm:**
 
-### Event scenarios (single session, Fri 2026-12-04)
+(a) The company beats on **EPS and revenue** vs consensus \$15.85 / \$17.72B;
+(b) the guide-equivalent is **firm or better** — GS gives no numeric guide, so
+this means IB backlog tone firm (not "slowing" or "elongated"), FICC not soft
+a third time in four prints, and capital return intact (buyback pace not
+constrained by the 12.4% CET1 ratio); and
+(c) the market rewards it — the **first full session after the print (Tue Jan
+19) closes up**.
 
-| Scenario | Prob. | Move |
+**Enter Wed Jan 20, 2027** — the session after the reaction session — at the
+open, if and only if all three conditions fired. If any one fails, there is no
+trade: a beat that fades (the Q3 template) is a pass, not an entry.
+
+### Event scenarios with rough probabilities
+
+Scenario sketches over a single session (Jan 19), anchored to GS's own recent
+reaction history (last four closes: +4.6%, -1.9%, +9.0%, -0.2%) and the ±3.9%
+implied move. Probabilities are the panel's judgment, not a default split:
+the beat streak (8/8) makes a beat the modal outcome, but the Q3 fade makes a
+*historic* beat — the only kind the market pays for — a minority outcome.
+
+| Scenario | Probability | Expected move |
 |---|---|---|
-| Beat-and-raise | 40% | +8–+14% (mid +11.0%) |
-| In-line (meet guide, no raise) | 40% | −2–−10% (mid −6.5%) |
-| Miss / weak guide | 20% | −10–−15% (mid −11.9%) |
+| Beat-and-raise (historic-size beat, firm FICC + backlog tone) | 35% | +5% to +9% (panel mid +7.25%) |
+| In-line / merely large beat (the Q3 fade template) | 40% | -1% to +2% (panel mid +0.1%) |
+| Miss or soft FICC / weak backlog tone | 25% | -4% to -7% (panel mid -5.25%) |
 
-Probability-weighted expected move: 0.40×(+11.0%) + 0.40×(−6.5%) + 0.20×(−11.9%) = **−0.6%**. Negative and inside the 7.3% verified average absolute move — Gate A1 box 5 stays ticked, and Gate A2 for Plan A fails on the same arithmetic. (Probabilities 40/40/20 are carried from the 2026-11-29 build — no lens re-registered probabilities today; the scenario mids are today's panel numbers: beat-and-raise +11.0% from all four lenses; in-line mids −6.0%, −6.5%, −6.0%, −7.5% (avg −6.5%); miss mids −12.5%, −10.0%, −12.5%, −12.5% (avg −11.9%). Yesterday: −0.7% on 40/40/20.)
+Probability-weighted expected move: 0.35 × 7.25 + 0.40 × 0.1 + 0.25 × (-5.25) =
+**+1.3%**. That is inside the name's 3.5% average absolute move — Gate A1
+box 5, and the reason there is no Plan A. For Plan B, Gate A2 is computed on
+the *drift*, not the print: conditional on the trigger firing (a historic beat
+the market rewarded), the panel's judgment is +2% to +4% of further drift over
+the following 20–40 sessions (the PEAD pattern), because the trigger filters
+out exactly the fade cases where the drift is negative. That drift estimate is
+a judgment, not a measurement — the dossier carries no drift figure — and it is
+the reason the trade exists at all.
 
-### Gate A2 — Plan B drift
+### Exit rule, written before the event
 
-Conditional on the trigger firing, drift scenarios over the 20–40 session hold: +5% (p 0.45), flat (p 0.35), fade −4% (p 0.20) → **+1.45%** expected drift; direction p(up-or-flat) 0.80 vs p(down) 0.20. This is an orchestrator scenario sketch carried from the 2026-11-29 build — the dossier does not measure Veeva's 20-session post-print drift, and the Q1 FY27 precedent (beat-and-raise, flat session, then drifted lower) is the counterweight. The drift is the trade; the event is only the gate.
-
-### Exit rule
-
-- **Exit if it closes back below the Dec 4 reaction-day close** at any point in the hold. That is the stop.
-- **Also exit on thesis-break triggers:** the print date moving, a negative pre-announcement, a peer print revealing a sector problem, a downward estimate-revision wave, or a CFO departure.
-- The bear target (\$210) is the fallback bear case, **NOT the stop** — the event exit rule governs.
+- **Drift horizon:** 20–40 sessions from the Jan 20 entry (≈ Feb 17 to Mar 17,
+  2027). Exit by the end of session 40 at the latest, drift or no drift.
+- **Early exit:** the drift thesis is dead the moment the stock **closes back
+  below its Jan 19 reaction-day close** — that is an exit, not a dip to add to.
+- **Gap down:** if the print gaps down, the trigger never fired and there is
+  no position to exit. Do not buy the gap.
+- **Close row due:** a `kind=close` ledger row with `exit_reason=event_exit`
+  must be written within a few days of the print under Plan A, or at the end
+  of the drift horizon under Plan B — **by ~2027-03-17** at the latest, or at
+  the early exit if one fires. If the trigger never fires (miss, soft guide,
+  or a down first session), the close row still gets written:
+  `exit_reason=event_exit`, `exit_price` equal to `price_at_pick`, thesis line
+  saying the trigger never fired. A trade not taken is an outcome.
 
 ### What converts the trade into a hold
 
-Only a print that breaks the fallback thesis in the good direction: a fifth consecutive raise **plus** Vault CRM migration accelerating past the guided pace (e.g. a top-20 commitment wave) **plus** the stock holding its reaction-day gains through the first week. That combination would make the 12–18 month base case the live thesis rather than the fallback. Decide it on the tape, not in the moment — and note that Gate B says the fallback itself is worth only +5.1%, so the bar for converting is high.
+Narrow, pre-stated, decided now: only if the print is a historic beat (+30%
+or more) **and** IB backlog tone is firm **and** FICC is not soft **and** the
+stock holds above the reaction-day close for five straight sessions — then the
+position may convert to the 12–18 month fallback hold, with the bear target
+\$682 as the stop. If any of those four fails, the drift exit rule governs and
+the position comes off by session 40. "It gapped down 12% but the long-term
+thesis is intact" is not a conversion — it is how an event trade turns into an
+accidental position.
 
 ## The print
 
-| | Consensus | Guide |
-|---|---|---|
-| Q3 FY27 non-GAAP EPS | \$2.33–2.34 | \$2.33–2.34 (company guide, issued 2026-08-26) |
-| Q3 FY27 revenue | ~\$934–935M | \$932–935M |
-
-The bar sits exactly at the top of the company's own guide — consensus revenue \$935.26M is a hair above the guide top. Estimates flat over 30 days (Zacks FY27 EPS stable at \$9.22). Whisper \$2.39 (Earnings Whispers, Nov 26) — a few cents above consensus; the whisper bar is higher than the published bar. Finnhub's outlier \$2.39 / \$953.68M is the whisper mislabelled as consensus; prefer \$2.34 / \$935.26M.
+- **Date:** Tue Jan 19, 2027, BMO — **COMPANY-CONFIRMED** (GS press release,
+  Dec 18, 2025; results ~7:30 a.m. ET, call 9:30 a.m. ET). Verified in Phase
+  3.5. Jan 19 is the Tuesday after MLK Day (Jan 18, market closed).
+- **Quarter:** Q4 FY2026 (quarter ended Dec 31, 2026).
+- **Consensus:** EPS **\$15.85** / revenue **\$17.72B** (Finviz/Yahoo, Dec 8,
+  2026; Zacks lower at \$15.53 / \$17.23B — normal vendor spread). +13% EPS
+  YoY vs \$14.01 in Q4 2025; +32% revenue vs \$13.45B — flattered by the Q4
+  2025 Apple Card markdown comp. Zacks consensus **unchanged over 30 days**.
 
 ## The record
 
-| Print | EPS vs consensus | Reaction (verified Day-0, first-session close-to-close) |
-|---|---|---|
-| Q3 FY26 | \$2.04 vs \$1.95 (+4.6%); revenue +2.4% beat; raised FY26 | **−9.8%** |
-| Q4 FY26 | \$2.06 vs \$1.92–1.94; initiated FY27 above Street | **+4.0%** |
-| Q1 FY27 | \$2.24 vs \$2.14; raised FY27 | **−0.07% (flat, verified)** |
-| Q2 FY27 | \$2.35 vs \$2.22–2.23; raised FY27 | **+15.2% (verified)** |
+| Quarter | Consensus EPS | Reported EPS | Surprise | Revenue vs cons. | Next-session reaction (close) |
+|---|---|---|---|---|---|
+| Q4 2025, Jan 15, 2026 | ~\$11.70 | \$14.01 | +19.7% | Miss (-3% YoY; Apple Card markdown) | +4.6% |
+| Q1 2026, Apr 13, 2026 | \$16.47 | \$17.55 | +6.6% | Beat +1.7% | -1.9% |
+| Q2 2026, Jul 14, 2026 | \$14.46–14.54 | \$20.98 | +44–45% | Beat +24–26% | +9.0% |
+| Q3 2026, Oct 13, 2026 | \$12.86–13.09 | \$17.01 | +30–32% | Beat +11% | -0.2% |
 
-Pattern: **4/4 clean beats on both lines, but the market pays for the guide, not the beat.** Phase 3.5 today re-verified the two most recent reactions from Finnhub closes (Q2 +15.2%, Q1 −0.07%) and confirmed the dossier's corrections to Q4 FY26 and Q3 FY26. The screen's last-4 (+15%, −2%, +4%, −10%) does not match the verified series — the dossier's risen.so table measured a day-before/after window (+14.3% / −2.4%), not the print-day reaction; Phase 3.5 corrected it. Verified last-4 average +2.3%, average absolute 7.3% (screen +4.30% / 9.13%).
+8 straight EPS beats. The table is the doctrine's core evidence: the market
+pays only when the beat is historic (Q2) and fades a merely large beat (Q3).
+Verification note: the screen's reaction series for GS (-1%, +9%, +2%, +5%)
+does not match the verified closes — its most-recent figure (+5%) is the
+premarket print, and its Q1 entry (~-3.6% in the dossier) was the open; the
+close was -1.9%. The closes above are the verified figures.
 
 ## Why the beats are real
 
-Revenue is accelerating — +16% → +16% → +16.3% → +17.6% — with subscription revenue +16% YoY in Q2 FY27 and non-GAAP operating margin steady at 44–45%. Net cash \$7.09B (gross cash \$7.24B, debt \$151.7M — operating-lease liabilities only, no funded debt). The guide has been raised at both FY27 prints so far. Nothing in the earnings-quality flags: none (accrual ratio −0.076, CFO/NI 1.64).
+Revenue is doing the work: TTM revenue growth +22.5%, latest quarter +23.0%
+YoY, with Q2 revenue +39% YoY and Q3 +23%. The beats are top-line driven, not
+cost cuts or reserve releases. Earnings quality: the screen's LOW_CASH_CONVERSION
+flag (CFO/NI -1.71) is **benign** — for a dealer bank, operating cash flow is
+dominated by balance-sheet flows (Q1 2026 OCF -\$31.9B on +\$104B trading
+assets; FY2025 OCF -\$45.2B against \$17.2B net income). Judge earnings quality
+on CET1 (12.4%) and ROE (18.7–23.5% in 2026) — both healthy. The caveat is
+composition: Q3 equities +72% YoY is a spike, not a run-rate, and FICC was
+flat in Q3 and missed badly in Q1.
 
-## What's priced in
+## What's priced in (THE TRAP)
 
-The stock has been de-risked, not crowded: 1-month −12.5%, 21 sessions −14.54%, ~16.7% below the 52-week high (\$325.99). Forward P/E 26.5x non-GAAP (MarketBeat GAAP-basis 36.45x — different basis). The offset: options imply ±12.0% against a verified ~7.3% realised average, so the market still prices a big swing even after the slide, and IV rank is ~90%. And the slide itself is the open question — it may reflect the market already suspecting Q4 guide softness or a billings wobble, which is why entry waits for the print. New today: the \$2.39 whisper sits above consensus, so even a \$2.34–2.35 print could read soft to the marginal buyer.
+- **Run into the print:** 1-month -7.4%, 3-month -22.7%, 6-month -23.3%.
+  The stock has given back the entire Q2 pop and sits just 3.7% above its
+  52-week low (\$772.74, Nov 25, 2026), -30.6% below the 52-week high
+  (\$1,153.99, Jul 15, 2026). `ret_21d` was null in this run's screen; the
+  1- and 3-month moves above are the research substitute.
+- **Options-implied move:** ±3.9% vs the realised 3.5% average — implied is
+  only slightly larger than what the stock has actually done. No event premium.
+- **Valuation:** forward P/E ~10.8–11.1x vs trailing ~11.5x — low in absolute
+  terms for a 19–23% ROE franchise. A 3–5 year forward-P/E range was not found;
+  do not claim it is at a historical low.
+- **Verdict:** the good news is *not* in the stock — the stock has been sold,
+  not chased. The trap is subtler: a routine 20% beat is already the base case,
+  so the print has to be historic, not just a beat. That is why the trade is
+  Plan B.
 
-### Reaction record — screen vs researched
+## The reaction record
 
-| | Screen last-4 | Researched last-4 (Day-0, verified) |
-|---|---|---|
-| VEEV | +15%, −2%, +4%, −10% | +15.2%, −0.1%, +4.0%, −9.8% |
-
-The two series disagree on three of four entries. Do not quote the screen's +4.30% average reaction as stated — use the verified +2.3% average / 7.3% average absolute.
+- **Beat-up rate:** 75% (6 of 8 measured beats rose). **Reaction average:**
+  +2.6%. **Average absolute move:** 3.5%. **Worst:** -2.0%.
+- **Last four (verified closes):** +4.6%, -1.9%, +9.0%, -0.2%. What this stock
+  has historically done with its own good news: it pays for historic beats and
+  fades merely large ones. The Q3 fade is the most recent data point and the
+  most relevant — a +32% beat closed down.
 
 ## The guide
 
-The whole trade. FY27 consensus revenue \$3.69B, EPS \$9.22 — essentially identical to company guidance (\$3.682–3.687B / ~\$9.21). **Q4 FY27 consensus EPS \$2.29, revenue \$940.75M (Zacks, verified in Phase 3.5 — re-confirmed live today).** Q4 consensus implies +12.5% YoY vs Q4 FY26's \$836.0M and only +1.4% sequentially vs Q3's guided \$933.5M midpoint — a deceleration from the 16–18% run-rate. The published consensus sits inside the guide-implied range (\$937–944M / \$2.28–2.29) and corroborates it. The forward number is supportable as a continuation at a slower pace, but a Q4 guide merely in line with \$940M reads as "growth is decelerating to ~12%" after two quarters of 16–18%. Guide history: **four consecutive raises** (Q3 FY26, Q4 FY26 initiation, Q1 FY27, Q2 FY27). A serial raiser that merely reaffirms is a de facto cut. No formal raise between quarters, but the Nov 5 Investor Day said Q3 would "meet or exceed" guidance and raised TAM to \$30B — a positive news drip that pulled some good news forward (verified in Phase 3.5 from the Nov 6 8-K).
+GS does not guide numerically — the "guide" is IB backlog tone, trading
+commentary, and capital return. That is the whole loss case: "beat but guided
+soft" here means a cool backlog tone, soft FICC, or buybacks constrained by the
+12.4% CET1 ratio. The forward number the market is carrying is Q1 2027
+consensus EPS **\$19.04** (Finviz/Arincen; Zacks \$19.55) — above every quarter
+except the record Q2 (\$20.98). The run-rate supports it only if equities
+trading stays hot: Q1 2027 revenue \$18.84B vs Q1 2026 \$17.23B (+9%) is a
+continuation, but Q1 EPS \$19.04 needs trading near Q3 levels in the
+seasonally softest quarter. FY2027 EPS ~\$73.91 (+3.4%) is a flat bar.
+Dividend raised twice in 2026 (\$4.50 → \$5.00); buybacks \$5.0B in Q1, \$4.0B
+in Q2. No pre-announcement found; analyst catch-up (Jefferies raised H2 2026
+estimates +9% post-Q2; UBS upgraded to Buy Nov 30) is not company guidance.
+Peer read (Q3): JPM missed on FICC, MS beat on equities +41% / FICC -7% — GS
+is the most FICC-exposed of the three.
 
 ## The fallback
 
-### Gate B — 12–18 month expected value
+If the print gaps down and the exit is ugly, this is what you are left holding:
+the top-tier equities trading / prime brokerage franchise and top-tier M&A
+advisory (M&A #1 confirmed from GS's own Q1 2026 presentation; the literal
+"#1 equities trading" ranking is unverified — softened to "top-tier / among the
+leaders" per verification), a balance sheet and client franchise customers
+cannot in-source, at ~11x forward earnings with a 2.5% dividend yield and a
+buyback machine. Irreplaceability 8/10. AI helps pricing, risk and research
+but does not replace advisory relationships or market-making capital. A gap-down
+to ~\$682 is ~9.5x forward on a 19–23% ROE franchise — the dossier's gap-down
+test calls it an opportunity, not a disaster. **But Gate B fails (EV +7.0%
+vs the +15% guardrail), so the fallback is not a safe landing — see the NO SAFE
+FALLBACK warning at the top.**
 
-| Scenario | Price | Move vs \$271.60 | By | Prob. |
-|---|---|---|---|---|
-| Bear | \$210 | −22.7% | ~2027-Q2 | 30% |
-| Base | \$300 | +10.5% | ~2027-Q2 | 45% |
-| Bull | \$350 | +28.9% | ~2027-Q3 | 25% |
+## Scenarios & expected value (12–18 month fallback)
 
-EV = 0.30×210 + 0.45×300 + 0.25×350 = **\$285.50, +5.1% vs \$271.60 — below the +15% guardrail → NO SAFE FALLBACK.**
+Labelled research scenarios, not guarantees. Built bottoms-up on the business's
+drivers, anchored to the trailing-four-quarter baseline.
 
-Scenario levels are carried from the 2026-11-24 build: no load-bearing figure changed in today's dossier, and the panel's ballots contain no new 12–18 month price targets, so there is no new information to re-price the fallback. (Price at pick unchanged at \$271.60, so the EV upside is unchanged at +5.1%.)
+| Scenario | Target | By | What drives it |
+|---|---|---|---|
+| Bear | \$682 (-14.9%) | 2027-Q2 | FICC soft a third time in four prints, equities mean-reverts from the +72% Q3 spike, IB closings slip: FY27 EPS ~\$65 at 10.5x |
+| Base | \$887 (+10.7%) | 2027-Q2 | Trading normalises near Q3 levels, buybacks continue, CET1 rebuilds: FY27 EPS \$73.91 at 12x |
+| Bull | \$1,014 (+26.5%) | 2027-Q3 | Trading holds at Q2/Q3 levels, IB backlog converts: FY27 EPS ~\$78 at 13x |
 
-### 12–18 month scenarios
+**Probabilities — 30% bear / 45% base / 25% bull.** Not a default 25/50/25:
+bear is weighted 30% because FICC was soft in 2 of the last 3 prints, the most
+recent beat faded, and Q4 is the seasonally softest trading quarter; bull is
+weighted 25% because it needs the Q2/Q3 trading spike to hold *and* the IB
+backlog to convert at the same time, which compounds the risk.
 
-- **Bear — \$210 (−22.7%, ~2027-Q2):** the Q4 guide disappoints and the market reads it as the end of the raise cadence; billings wobble after the Q3 FY26 scare; Vault CRM migration stalls (FY28 EPS ~\$9.50 × ~22x).
-- **Base — \$300 (+10.5%, ~2027-Q2):** the raise cadence continues at a slower pace; revenue compounds at 15–17% with 44–45% non-GAAP margins; FY28 EPS ~\$10.22 × ~29x on the \$7.09B net-cash balance sheet.
-- **Bull — \$350 (+28.9%, ~2027-Q3):** a fifth and sixth consecutive raise, Vault CRM migration accelerates (200+ customers live, 14 of the top 20 committed per the Nov 5 Investor Day — corrected from 12 in Phase 3.5), Falcon monetizes, and the stock re-rates toward the analyst target range (FY28 EPS ~\$10.50 × ~33x).
+**Expected value:** EV = 0.30 × 682 + 0.45 × 887 + 0.25 × 1,014 = **\$857.25**,
+**+7.0%** over the current \$801.50. **Gate B: below the +15% guardrail — NO
+SAFE FALLBACK.** The bear target doubles as the fallback bear case, **not** the
+stop: in this mode the event exit rule, not the bear target, governs the
+position (the bear target becomes the stop only if the trade converts to a
+hold under the narrow conditions above).
 
-The fallback is a hold-if-it-disappoints case, not a safety net: a 12–18 month hold after a bad print is justified only if the gap is a soft guide or a billings wobble, not a Vault CRM migration failure.
+**Market-implied scenario:** between bear and base, closer to base — the price
+sits below the \$1,022.67 analyst mean target (+27.6%), which looks stale-high
+after the -22.7% three-month slide.
 
 ## Key swing factors
 
-1. **The Q4 guide** — the only number that matters; a fifth consecutive raise is the trigger, a remainder-only guide is the loss case.
-2. **Q3 billings** — watch after the Q3 FY26 scare; Q1 FY27 was healthy at +15% YoY (normalized billings \$815M).
-3. **The pre-announcement cap** — the Investor Day "meet or exceed" comment means a beat is expected; only a raise surprises. The \$2.39 whisper raises the bar further.
-4. **Vault CRM migration** — 200+ customers live, 14 of the top 20 committed (corrected from 12 in Phase 3.5); a migration failure breaks the hold thesis itself.
-5. **The software tape** — ADSK's beat-and-raise sold last week; Salesforce reports Dec 2, the day before VEEV, and its CRM print is the last read-through either way.
+1. **FICC revenue** — soft in 2 of the last 3 prints; a third soft print is the bear case.
+2. **Equities trading vs the +72% Q3 spike** — mean-reversion or a new run-rate?
+3. **IB backlog conversion** — advisory fees were the Q4 2025 story (+41%); the comp for that is now tough.
+4. **CET1 / buyback pace** — 12.4% constrains the buyback machine after two heavy quarters.
+5. **Q1 2027 EPS bar (\$19.04)** — above every quarter except record Q2; the number the guide-equivalent will be judged against.
 
-## Execution checklist
+## EPIC driver table
 
-| Step | Rule |
-|---|---|
-| Trigger | EPS + revenue beat AND Q4 guide above \$2.29 / ~\$941M AND Fri 2026-12-04 closes up |
-| Entry | Mon 2026-12-07, session after the reaction session |
-| Size | ~0.14% of investable capital |
-| Exit | Close below the Dec 4 reaction-day close, or thesis-break trigger, or 40 sessions after entry at the latest |
-| If trigger never fires | No trade; record the no-trade close row on Mon 2026-12-07 |
+| Driver | Effect | Predictability | Independence | Consensus-gap |
+|---|---|---|---|---|
+| Trading revenue durability (equities + FICC) | ✓ — moves value materially | ✓ — quarterly prints give a clean read | ✓ — the market prices GS on the last print, not the run-rate | The market treats the Q3 equities spike as a one-off; if it is a run-rate, the FY27 bar is too low |
+| IB backlog conversion | ✓ — advisory fees are the swing line | — — closings slip a quarter without warning | ✓ — backlog is the only forward indicator GS gives, and it is under-discussed | Consensus assumes a normal conversion pace; a backlog build is not in the number |
+| Capital return (buybacks / dividend) at 12.4% CET1 | ✓ — \$4–5B/quarter moves the share count | ✓ — CET1 and payout are disclosed quarterly | — — the market already prices the buyback | No gap: everyone sees the buyback; the question is whether CET1 allows it to continue |
 
-## Sizing note
+Why these three beat the deprioritised ones: the quarter is decided by trading
+lines and backlog tone, not by the dividend (already raised twice) or by
+deposit growth (not a GS story). A thesis with no consensus gap is just buying
+beta — the gap here is narrow (the market may be under-pricing trading
+durability), which is why the conviction is 7, not 9, and why the trade is
+Plan B.
 
-Per POLICY.md §1.5: raw = (285.50/271.60 − 1) / (1 − 210/271.60) = 0.0512/0.2268 = 0.226. Size = min(2% earnings cap, 2.5×0.226 = 0.56%) = 0.56% → earnings halving → 0.28% → pilot halving → **~0.14% of investable capital**. System cap 15%.
+## Sizing note (from POLICY.md)
 
-**One earnings position at a time:** the 2026-11-21 ADSK Plan B pick's trigger NEVER fired — it printed Nov 24 AMC, beat-and-raised (EPS \$3.20 vs \$3.07, FY27 guide raised to \$12.70–12.76) and fell 3.5–5% after hours, so no ADSK position should be open when VEEV triggers on 2026-12-07. ADSK's close row (exit_price = price at pick) is still owed — see "Close-row discipline" below. The 2026-11-14/15/16/17 Agilent (A) Plan B entry decision fell Nov 25 — whether that leg fired was not verified in this run.
+Pre-committed policy applied, not personalised advice. EV \$857.25 vs price
+\$801.50 (+7.0%); bear \$682 (-14.9%).
+`raw = (857.25 / 801.50 − 1) / (1 − 682 / 801.50) = 0.070 / 0.149 = 0.47`;
+`size = min(2%, 2.5 × 0.47) = 1.17%` — the 2% earnings per-pick cap
+(POLICY.md §1.5) is not binding. Halved for earnings (applies to every pick in
+this mode by construction) → **0.58%**, then halved again under the pilot regime
+(§5, until a full quarter of scorecard checks plus the backtest report) →
+**0.29%** of investable capital. The 15% system cap applies across all open
+picks. At that hit rate and that variance, the edge is thin, and POLICY.md
+§1.5's 2% cap → halved → halved again **is** the risk control. Cash-only; no
+leverage.
 
-**Duplicate pick:** this VEEV pick is identical to the 2026-11-19/20/22/23/24/25/26/27/28/29 VEEV singles (same print, same trigger, same entry date; price \$271.60 unchanged from yesterday). It is the same trade, not a second position — one position at most.
+**Conflict note:** POLICY.md §1.5 allows **one earnings position at a time**.
+The standing BNY Plan B pick (Dec 5/6/7 runs) would enter Tue Jan 19, 2027 if
+its trigger fires — the day before this GS pick would enter (Wed Jan 20). If
+BNY is open, GS waits or is skipped; the two are not two positions. This run
+does **not** re-underwrite BNY — BNY is a different trade (Jan 15 print) from
+a different run, and it stays open on its own terms.
 
-## Holding period and exit plan
+## Holding period & exit plan
 
-Drift horizon 20–40 sessions after entry (~2027-01-05 to 2027-02-03). Exit on a close below the Dec 4 reaction-day close, on a thesis-break trigger, or at 40 sessions after entry at the latest. The bear target (\$210) is the fallback bear case, not the stop.
+- **Holding period:** the trade is the drift — 20–40 sessions from the Jan 20
+  entry (≈ Feb 17 to Mar 17, 2027). The fallback horizon (12–18 months) applies
+  only if the exit is ugly and the fallback thesis takes over under the narrow
+  pre-stated conditions above, which must be decided now, not in the moment.
+- **Base target \$887 by ~2027-Q2; bull target \$1,014 by ~2027-Q3 if trading
+  holds and the backlog converts; exit if it closes back below the Jan 19
+  reaction-day close, or by session 40 at the latest.**
+- **Thesis-break exit triggers (any of these before the event is a reason to
+  cancel the trade, not to size down):** the report date moving (a delayed
+  filing is a red flag in itself); a negative pre-announcement; a peer's print
+  revealing a sector-wide problem (JPM/MS report Jan 13–14, before GS);
+  an estimate-revision wave downward in the final two weeks; a CFO departure
+  before the print.
+- **Leverage-safety note:** a single-session gap of 10–20% is a normal outcome
+  here, not a tail — this is the mode where leverage is most obviously
+  destructive. Cash-only; every position is sized so a gap is an annoyance, not
+  an event. This is risk education, not a leverage recommendation.
 
 ## Key risks
 
-- **Beat but guided soft** — the explicit loss case; Q3 FY26 and Q1 FY27 both proved a raise can coincide with a down/flat tape.
-- **The whisper bar** — \$2.39 vs consensus \$2.33–2.34 means even a small beat can read soft.
-- **Billings wobble** — Q3 billings after the Q3 FY26 scare; a weak billings print undermines the forward story even on a beat.
-- **The slide is information** — the ~14.5% 21-day slide may reflect the market already suspecting Q4 guide softness.
-- **Vault CRM migration failure** — the one break that invalidates the 12–18 month hold thesis itself.
-- **Implied move > realised move** — ±12.0% options-implied vs ~7.3% verified realised; the market prices a bigger swing than history supports.
-- **The tape** — ADSK sold a beat-and-raise last week; Salesforce reports Dec 2 and its print cuts either way.
+- **The trap (priced-in print):** a +30% beat that closes flat (Q3 proved it).
+  The print has to be historic, not just a beat — and the trigger is designed
+  to refuse the trade if it is not.
+- **FICC softness** for a third time in four prints, with equities
+  mean-reverting at the same time in the seasonally softest quarter.
+- **The Q1 2027 bar (\$19.04)** — above every quarter except record Q2; a soft
+  Q4 trading print threatens the forward number even if Q4 beats.
+- **CET1 12.4%** constraining the buyback pace after two heavy quarters.
+- **Sector concentration:** the top of the field is Financials; JPM/MS report
+  Jan 13–14 and a sector-wide print moves GS the next morning.
 
 ## What was verified
 
-Phase 3.5 verification (`output/earnings/parts/2026-11-30/verification.md`) checked the top 3's headline claims against primary sources: **35 confirmed, 3 contradicted, 1 unverified.**
+Phase 3.5 verification (`parts/2026-12-08/verification.md`):
 
-- VEEV Dec 3 AMC **confirmed** via the Nov 12 company PR (call 5:00 p.m. ET); Q3 bar \$2.33–2.34 / \$933.79–935.26M **confirmed** (Zacks, updated Nov 27); Q4 FY27 consensus \$2.29 / \$940.75M **confirmed** (Zacks); Q2 FY27 reaction +15.2% **confirmed** from Finnhub closes (Aug 26 \$244.91 → Aug 27 \$282.13); Q1 reaction −0.07% **confirmed** (Jun 3 \$178.72 → Jun 4 \$178.60); moat **confirmed** — 200+ Vault CRM customers live, **14** of the top 20 committed (Nov 5 Investor Day — the dossier's 12 was stale by one update).
-- **Investor Day — CONFIRMED (the most consequential check):** Veeva's 8-K filed Nov 6, 2026 states Q3 FY27 results are expected to "meet or exceed" the Aug 26 guidance, and CEO Gassner raised TAM to \$30B from \$20B at the Nov 5 Investor Day. Yesterday's Gate A1 box-3 tick stands; research batch 1's "no between-quarter raise found" omitted the statement (true only of the numerical guidance ranges, restated unchanged).
-- MS Jan 14 BMO **confirmed as ESTIMATED** (no IR release found; Zacks still carries a stale Jan 21 placeholder); Q4 bar \$2.93 / \$20.26B **confirmed**; Q3 reaction −2.7% **confirmed**; wealth client assets \$10.5T (Wealth + Investment Management combined; Wealth alone \$8.4T) and Q3 NNA \$232B record **confirmed** (Q3 release, Oct 14).
-- CTAS Dec 17 BMO **confirmed as ESTIMATED** (no IR confirmation; Dec 16 dissent did not reproduce); Q2 bar \$1.37 / \$3.03B **confirmed**; Q1 print + reaction −3.4% **confirmed**; Q4 print + reaction +4.4% **confirmed**; Q3 FY27 \$1.35 / \$3.03B and FY27 \$5.54 / \$12.23B **confirmed**; 1M+ customers **confirmed**; UniFirst terms (\$155 + 0.7720 shares, \$310, \$375M synergies), Dec 11 earliest close, \$350M reverse fee, Jan 10, 2027 termination (extendable) **confirmed**; FTC "inclined to challenge" **confirmed**, no suit filed as of Nov 30.
-- AZO Dec 8 BMO **confirmed** (company PR Nov 11); Q1 consensus \$35.40–36.06 / \$4.94–4.95B **confirmed**; CFO Jackson resigned eff. Nov 25 to become FedEx CFO **confirmed** (8-K Oct 26); O'Reilly Q3 comps +7.2% with raised guidance **confirmed**.
-- PAYX Dec 18 BMO **confirmed as ESTIMATED** (majority date); Q1 reaction corrected: closes \$115.01 → \$104.49 imply **−9.1%**, not −8.8% (contradicted — arithmetic). PAYX Finnhub Dec 17 dissent **unverified** in this run (not re-pulled live today; carried from the 11-29 verification).
-- No contradiction changed the pick or the ranking. Plan B verdicts stand for all five names.
+- **Dates CONFIRMED against company sources:** GS Tue Jan 19, 2027 BMO (GS
+  press release, Dec 18, 2025); BNY Fri Jan 15, 2027 BMO (BNY press release,
+  Aug 4, 2026); BAC Fri Jan 15, 2027 BMO (BAC IR homepage). The dossier's
+  "ESTIMATED" label was wrong for all three. BLK's date stays DISPUTED
+  (Jan 14 vs Jan 21; both are Thursdays, so no weekday tie-breaker — the Q4
+  pattern favours Jan 14, the aggregator head-count favours Jan 21).
+- **Consensus CONFIRMED** within vendor spread for all four names checked
+  (GS \$15.85 / \$17.72B; BLK \$15.50 / \$7.95B; BNY \$2.35 / \$5.72B; BAC
+  \$1.13 / \$30.36B).
+- **Last-quarter reactions CONFIRMED** (two most recent per name, recomputed
+  from Finnhub daily candles): GS Q3 -0.2% / Q2 +9.0%; BLK Q3 +0.7% / Q2
+  +6.6%; BNY Q3 +3.2% / Q2 +5.1%; BAC Q3 -4.8% / Q2 +1.9%. **In every name
+  the researched close is right and the screen's most-recent figure is the
+  premarket print.** GS Q1 2026 corrected to -1.9% (close), not ~-3.6%
+  (that was the open).
+- **Next-quarter consensus CONFIRMED** except BLK FY2027 EPS, corrected to
+  ~\$65.2–\$65.7 (current Zacks \$65.68) from the dossier's stale \$64.82.
+- **Moat claims CONFIRMED** except two softened superlatives: GS M&A #1
+  confirmed, but the literal "#1 equities trading" ranking is unverified
+  (softened to "top-tier / among the leaders"); BNY AUC/A corrected to
+  **\$63.4T** (Q3 2026; \$62.6T was Q2); BAC deposits \$2.04T confirmed, but
+  "lowest-cost deposit base" is unverified (softened).
 
 ## The panel
 
-| Lens | Top pick | Runner-up | Conviction |
-|---|---|---|---|
-| A — earnings momentum | VEEV | CTAS | 7/10 |
-| B — setup/positioning skeptic | MS | VEEV | 6/10 |
-| C — quality/moat & irreplaceability | VEEV | MS | 7/10 |
-| D — contrarian/risk skeptic | MS | VEEV | 6/10 |
+- **A (earnings-momentum):** GS, conviction 7, runner-up BLK. Plan A (qualified).
+- **B (setup/positioning skeptic):** GS, conviction 7, runner-up BAC. Plan A (qualified).
+- **C (quality/moat):** GS, conviction 7, runner-up BNY. Plan A (qualified).
+- **D (contrarian/risk skeptic):** BAC, conviction 5, runner-up GS. Plan B for both.
 
-**Single-pick tally (top pick 2, runner-up 1): VEEV 6, MS 5, CTAS 1.** Top-pick count tied 2–2 (VEEV: A, C; MS: B, D). Adjudication: MS wins the ranked Borda (38–37, see `final_ranking_2026-11-30.md`) but reports Jan 14, 45 days out — its own lenses say to accumulate on the de-rating and exit *before* the print, which is neither Plan A nor Plan B as the skill defines them, and the skill's Phase 1 parks such names in the watchlist queue until within ~10 days. VEEV is the only name with a live, executable Plan B trigger (enter Dec 7), and it leads the weighted tally. No lens nominated NO TRADE. All four lenses recommend Plan B for VEEV.
+**Single-pick vote: GS 3 of 4 (weighted 6–2 over BAC). Borda: GS 36** (4/4
+ballots, 3 #1 votes, avg place 2.50). The panel is unanimous on the name and
+split on the entry: A, B and C all argued Plan A (qualified) on the de-rating,
+D argued Plan B for GS and picked BAC instead. The disqualifier checklist
+settles the split — boxes 2 and 5 are ticked, so Plan A is not available
+regardless of the vote. GS wins the name; Plan B wins the entry. D's BAC is
+the honest counterweight: the cheapest setup in the field, with the bar cut —
+and the guide-down loss case (FY2027 EPS \$5.18 embedding 8%+ NII growth on
+three assumed hikes) is exactly the risk this mode exists to avoid holding
+through.
 
-## Screen metrics
+## Screen metrics (GS, from shortlist_2026-12-08.json)
 
-| Ticker | Price | Market cap | Composite | Analyst target | Beat-up rate | Avg abs reaction | ret_21d |
-|---|---|---|---|---|---|---|---|
-| VEEV | \$271.60 | \$44.0bn | 0.7885 | \$325.51 (+19.8%) | 0.625 (8 measured) | 9.13% (screen) / 7.3% (verified Day-0) | −14.54% |
+Price \$801.50 (Dec 7 close). Market cap \$231.2B. Composite 0.860 (field #1).
+EPS beats 4/4, avg surprise +25.4%, surprise trend +23.5. Revenue growth TTM
++22.5%, latest quarter +23.0%, rev_accel +0.005. EPS YoY +38.9%. Beat-up rate
+75%, reaction avg move +2.6%, avg abs move 3.5%, worst -2.0%. Forward P/E
+10.8x, trailing 11.5x, analyst upside +27.6%. Operating margin 39.5%, ROE
+17.7%. Dist to 52w high -29.7%, dist to 200d SMA -14.6%. Earnings-quality
+flag LOW_CASH_CONVERSION — benign (bank balance-sheet flows).
 
-Screen generated 2026-11-30 09:22:02, 5 names (MS new to the field). VEEV reports in 3 days. Note the screen's `reaction_last4` for VEEV (+15%, −2%, +4%, −10%) disagrees with the verified series — see "The record" above.
-
-## Close-row discipline
-
-- **If the trigger never fires:** record the no-trade close row on **Mon 2026-12-07** (exit_price = price at pick \$271.60, exit_reason = event_exit).
-- **If triggered and entered:** record the exit by **Wed 2027-02-03** (40 sessions after entry) at the latest, or earlier on the below-reaction-close exit.
-- **Backlog:** only **1 close row exists in the entire ledger** (2026-09-22 PAYX). The most recent singles needing close rows: **ADSK** (2026-11-21 single, print 2026-11-24 — trigger never fired, close row owed with exit_price = price at pick \$255.33), **A** (2026-11-14/15/16/17, print 2026-11-23), **VEEV 2026-11-12** (its ledger row carries a stale next_earnings of 2026-11-25; the verified print is Dec 3), **OXY** (2026-11-06/08, print 2026-11-09), **PH** (2026-11-05, print 2026-11-05). In total 20 distinct earnings trades with prints already past still have no close row (PEP, GS, BLK, BAC, BNY, CME, APH, FSLR, CAT, BMY, REGN, IDXX, AME, Q, CPAY, PH, OXY, A, ADSK, VEEV-2026-11-12). The owner writes the close rows — this run writes none.
-
-## Disclaimer
-
-This is a research memo from a daily consistency experiment, not investment advice. The pick is the panel's output under a fixed protocol; the numbers are as researched and verified on 2026-11-30. No order has been placed and none is recommended without the user's own review.
+*This is research output, not financial advice. Dated 2026-12-08. Screen:
+output/earnings/shortlist_2026-12-08.json (generated 2026-12-08 09:29:16).
+Dossier: output/earnings/research_dossier_2026-12-08.md. Triage:
+output/earnings/parts/2026-12-08/triage.md. Ballots:
+output/earnings/parts/2026-12-08/ballot_{A,B,C,D}.md. Verification:
+output/earnings/parts/2026-12-08/verification.md. Ranking:
+output/earnings/final_ranking_2026-12-08.md.*

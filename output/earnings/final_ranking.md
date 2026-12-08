@@ -1,137 +1,324 @@
-> Run by: Muse Spark (Muse Spark) — full panel
+> Run by: Muse Spark (Muse Spark 1.3) — full panel
 
-# Earnings ranking — 2026-11-30 — top 5 of 5
+# Final ranking — earnings — 2026-12-08
 
-Screen: `output/earnings/shortlist_2026-11-30.json`, generated 2026-11-30 09:22:02 (5 candidates, 45-day window). Field of 5 — all researched, all ranked; there is no just-missed list because the field *is* the ranking. Actionable now (reports within ~10 days): VEEV (Dec 3), AZO (Dec 8). Watchlist: CTAS (Dec 17), PAYX (Dec 18), MS (Jan 14). MS is new to the field today. Screen note: `fetch.py` was killed mid-run (Yahoo throttled to ~1 ticker/2 min with repeated 401 crumb errors at 119/503); the screen was rebuilt with `screen.py` alone on the 2026-11-28 cache. No completed session has passed since the Fri Nov 27 close, so cached prices are the latest session's closes.
-
-**The headline split:** the Borda #1 is MS (38 pts, 3 of 4 #1 votes) — a watchlist name 45 days out. The single pick is VEEV (Plan B, enter Dec 7) — see "If forced to ONE" below for why the two differ. All four lenses recommend Plan B for every name in the field; no lens argued Plan A for any name, and no lens nominated NO TRADE.
+**Plan B for the whole list.** No name in this field earns a hold-through-the-
+print (Plan A) recommendation. Three lenses argued Plan A (qualified) for GS,
+but Gate A1 boxes 2 and 5 are ticked for GS (last print was a beat the stock
+fell on; expected move +1.8% inside the 3.5% avg abs move), so the pick is
+Plan B. The ranking below is the panel's order for *post-print* drift entries,
+on a confirmed beat-and-raise with a positive first session.
 
 ## The ranking
 
-| Rank | Ticker | Company | Sector | Price | Analyst target | Fwd PE | Beat | Guide-risk | Priced-in | Beat-up rate | Avg abs move | Run flag | Plan | Report date | Days |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | MS | Morgan Stanley | Financials | \$170.88 | ~\$211–217 (+23.8%) | 12.5x | 7 | 3 | 3 | 62.5% (8) | 3.6% | No | B | 2027-01-14 BMO (EST) | 45 |
-| 2 | VEEV | Veeva Systems | Healthcare | \$271.60 | \$325.51 (+19.8%) | 26.5x | 8 | 6 | 7 | 62.5% (8) | 9.1% | No | B | 2026-12-03 AMC | 3 |
-| 3 | CTAS | Cintas | Industrials | \$228.58 | ~\$218–224 (−4.4%) | 37.1x | 8 | 5 | 8 | 62.5% (8) | 4.7% | No | B | 2026-12-17 BMO (EST) | 17 |
-| 4 | AZO | AutoZone | Consumer Cyc. | \$3,399.21 | n/a (+7.5%) | 17.7x | 5 | 8 | 5 | 33.3% (3, not judgeable) | 4.2% | No | B | 2026-12-08 BMO | 8 |
-| 5 | PAYX | Paychex | Technology | \$118.13 | \$117.24 (−1.7%) | 18.5x | 6 | 7 | 6 | 57.1% (7) | 4.1% | No | B | 2026-12-18 BMO (EST) | 18 |
+| Rank | Ticker | Company | Sector / sub-industry | Price | Analyst mean target | Fwd P/E | Beat | Guide-risk | Priced-in | Beat-up | Avg abs move | Run flag | Plan | Report | Days |
+|---:|---|---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 1 | GS | Goldman Sachs | Financials / Capital Markets | \$801.50 | \$1,022.67 (+27.6%) | 10.8x | 8 | 4 | 3 | 75% | 3.5% | n/a | B | 2027-01-19 | 42 |
+| 2 | BLK | BlackRock | Financials / Asset Management | \$1,134.03 | \$1,366.02 (+20.5%) | 17.5x | 8 | 3 | 5 | 88% | 4.6% | n/a | B | 2027-01-14* | 37* |
+| 3 | BNY | BNY Mellon | Financials / Banks – Diversified | \$143.59 | \$164.23 (+14.4%) | 13.8x | 7 | 6 | 6 | 88% | 3.0% | n/a | B | 2027-01-15 | 38 |
+| 4 | BAC | Bank of America | Financials / Banks – Diversified | \$46.54 | \$61.57 (+32.3%) | 9.0x | 6 | 6 | 3 | 71% | 2.9% | n/a | B | 2027-01-15 | 38 |
+| 5 | PG | Procter & Gamble | Cons. Defensive / Household & Personal | \$176.77 | \$178.01 (+0.7%) | 23.8x | 6 | 5 | 6 | 62% | 2.7% | n/a | B | 2027-01-22 | 45 |
+| 6 | MMM | 3M | Industrials / Conglomerates | \$191.08 | \$193.94 (+1.5%) | 19.3x | 8 | 4 | 6 | 62% | 5.7% | n/a | B | 2027-01-19 | 42 |
+| 7 | CTAS | Cintas | Industrials / Specialty Business Svcs | \$220.14 | \$218.44 (−0.8%) | 35.7x | 7 | 7 | 7 | 62% | 4.7% | n/a | B | 2026-12-17 | 9 |
+| 8 | FAST | Fastenal | Industrials / Industrial Distribution | \$53.04 | \$50.45 (−4.9%) | 37.4x | 7 | 4 | 7 | 67% | 5.5% | n/a | B | 2027-01-19 | 42 |
+| 9 | PAYX | Paychex | Technology / Software – Application | \$115.92 | \$116.85 (+0.8%) | 18.1x | 7 | 6 | 5 | 57% | 4.1% | n/a | B | 2026-12-18 | 10 |
+| 10 | AZO | AutoZone | Cons. Disc. / Automotive Retail | \$3,237.06 | \$3,680.58 (+13.7%) | 16.9x | 6 | 5 | 4 | 33%* | 4.2% | n/a | B | 2026-12-08 | 0 |
 
-Beat / Guide-risk / Priced-in are the dossier scores (0–10; guide-risk and priced-in are HIGH IS BAD). Beat-up rate is the screen's `beat_up_rate` (measured beats in brackets). Avg abs move is the screen's `reaction_avg_abs_move`. Run flag is the screen's `run_into_print_flag` (up >15% in 21 sessions) — none flagged today. Report dates: VEEV and AZO CONFIRMED (company PRs Nov 12 / Nov 11); CTAS, PAYX and MS ESTIMATED (no IR confirmation; PAYX carries a live Dec 17 dissent from Finnhub, not re-pulled live today — verify the morning of Dec 17).
+\* BLK report date DISPUTED (Jan 14 vs Jan 21; 37 days is to Jan 14 — do not trade on either date until BlackRock confirms). AZO beat-up rate on only 3 measured beats — the screen itself says it is NOT judgeable. Run flag is n/a for every name: `ret_21d` was null in this run's screen, so the run-into-print flag is unavailable and priced-in was assessed from research (1- and 3-month moves).
 
-## Borda tally (rank 1 = 10 pts … rank 5 = 6 pts)
+Prices are Dec 7, 2026 closes. Beat / guide-risk / priced-in are the research
+dossier's 0–10 scores (guide-risk and priced-in: high is bad). Borda points
+(rank 1 = 10 … rank 10 = 1, summed across 4 ballots): **GS 36** (4/4 ballots,
+3 #1 votes, avg place 2.50); **BLK 33** (4/4, 0 #1, avg 2.75); **BNY 30**
+(4/4, 0 #1, avg 3.00); **BAC 27** (4/4, 1 #1, avg 3.25); **PG 26** (4/4,
+1 #1, avg 3.50); **MMM 24** (4/4, 0 #1, avg 4.00); **CTAS 15** (4/4, 0 #1,
+avg 6.25); **FAST 13** (4/4, 0 #1, avg 6.75); **PAYX 12** (4/4, 0 #1, avg
+7.00); **AZO 4** (4/4, 0 #1, avg 10.00). The field is 10 names, so the ranking
+is the whole field — there is no just-missed list; the screen, not the panel,
+made the cut (see triage).
 
-| Ticker | Borda | Appearances | #1 votes | Avg placement |
-|---|---|---|---|---|
-| MS | 38 | 4/4 | 3 | 1.50 |
-| VEEV | 37 | 4/4 | 1 | 1.75 |
-| CTAS | 29 | 4/4 | 0 | 3.75 |
-| AZO | 28 | 4/4 | 0 | 4.00 |
-| PAYX | 28 | 4/4 | 0 | 4.00 |
-
-AZO and PAYX tie at 28 pts with identical average placement (4.00) and no #1 votes. Tie-break per the skill (sort ties toward the name reporting sooner when the doctrine evidence is genuinely level): AZO reports Dec 8, PAYX Dec 18 — AZO takes 4th. The ballots split the same way: the two skeptic lenses (B, D) ranked AZO 3rd on cheapness; the momentum and quality lenses (A, C) ranked it 5th on the revenue-miss record.
+**Actionable now (reporting within ~10 days): AZO (Dec 8, today — its print
+lands ~6:55 AM ET, so the pre-print window is already closed), CTAS (Dec 17,
+9 days) and PAYX (Dec 18, 10 days)** — and all three are among the weakest
+setups in the field (ranks 7, 9, 10). Nothing worth trading this week beyond
+those three prints, and none of them earns a Plan A. The watchlist (BLK, BNY,
+BAC, GS, FAST, MMM, PG) is the pre-vetted queue at the end of this file.
+Top-10 overlap vs 2026-12-07's ranking: **6 of 7** (GS, BNY, CTAS, PAYX, AZO,
+FAST carried over; MS dropped out of the screen; BLK, BAC, PG, MMM are new).
 
 ## Per-name thesis
 
-### 1. MS — Morgan Stanley — \$170.88 — Plan B (watchlist)
+### 1. GS — \$801.50 — reports Tue Jan 19, 2027, BMO — CONFIRMED
 
-The best *setup* in the field, and the only name where the bad news is in the price and the good news is not. MS is de-rated 26.4% off its \$232.25 high after a −13.1% week in the November bank selloff (KBW −9.5% w/e Nov 20, on AI-financing fears, a vendor cyberattack and Fed hike repricing), at 12.5x forward with analyst upside of +23.8% and the street target sitting well above a falling stock. The record is real — 4/4 beats, the largest average surprise in the field (+11.18%), beat_up_rate 62.5% — but the reaction record is muted (last four −3%, −4%, +5%, +6%; the Q2 monster beat was flat, the Q3 beat fell −2.7%) because the market pays for mix, not the headline. The guide risk is the lowest in the field (3/10): there is no formal guide to miss and the FY27 EPS bar is only +4.0%. The priced-in risk is also the lowest (3/10): implied move ±3.6% exactly equals the realised 3.6% average. The loss case is not a guide cut but a trading-revenue miss — Q3 equities trading +40.9% is the comp, and if it normalises to ~\$4.5–5.0B, Q4 revenue lands ~\$19.5B vs \$20.26B consensus. The fallback is the strongest in the field: \$10.5T client assets (Wealth + Investment Management), \$232B record quarterly NNA, ROTCE 22.6% for a fifth straight quarter above 20%, and \$1.54B/quarter in buybacks. Rough moves: beat-and-steady-wealth +3% to +6%; in-line −2% to +2%; trading miss −3% to −6%. **Plan B — closest to A in the field, but 45 days out: accumulate on the de-rating, exit before the Jan 14 print.** The date is ESTIMATED (pattern-based, very high confidence; re-verify in early January).
+**The record:** 8 straight EPS beats, +25.4% average surprise — the largest in
+the field by a wide margin — with revenue +23.0% in the latest quarter, so the
+beat is top-line driven. **Reaction record:** the market pays only for historic
+beats — Q2 +44–45% → +9.0%, Q3 +30–32% → -0.2% close. Beat-up 75%, avg abs
+move 3.5%. **Revenue direction:** accelerating off the weak Q4 2025 base, but
+trading-driven and lumpy (Q3 equities +72% is a spike; FICC flat). **Guide risk
+(4/10):** GS does not guide numerically; the "guide" is IB backlog tone and
+capital return, and Q1 2027 consensus EPS \$19.04 sits above every quarter
+except record Q2. **Priced-in (3/10):** the lowest in the field — 1M -7.4%, 3M
+-22.7%, -30.6% below the high at ~11x forward, implied ±3.9% vs 3.5% realised.
+**Fallback:** top-tier equities/prime brokerage and M&A advisory,
+irreplaceability 8/10 — the name to be stuck holding. **Plan B** (Gate A1
+boxes 2 and 5 ticked — see the pick file). Pre-registered: up / +1.8% vs
+implied 3.5%.
 
-### 2. VEEV — Veeva Systems — \$271.60 — Plan B (actionable)
+### 2. BLK — \$1,134.03 — reports Jan 14 OR Jan 21, 2027, BMO — DISPUTED
 
-The best *record* in the field and the only name with a live, executable trade. 8/8 EPS beats and 8/8 revenue beats at +5.42% average surprise, revenue accelerating to +17.6% YoY (the fastest in its window), subscription revenue +15–17% for five straight quarters, and FY27 guidance raised at both prints so far. The reaction record is a coin flip (verified Day-0 last four: +15.2%, −0.07%, +4.0%, −9.8%; average absolute 7.3%) because the market trades the guide, not the beat — the June 2026 raise still fell −2.4% that session (−10.5% over five sessions). The guide is the whole trade: Q4 consensus (\$2.29 / \$940.75M) is exactly the implied run-rate from the FY27 guide, so it is supportable — but the market prices a third consecutive raise, and a mere reaffirm reads as a cut. Priced-in risk is high (7/10): implied ±12.0% exceeds the 9.1% realised average (7.3% verified), at ~29x forward, partly offset by the −14.5% 21-day pullback. The fallback is strong (8/10 moat: GxP system of record, net cash, ~45% non-GAAP margins) but Gate B says the 12–18 month EV is only +5.1% — **NO SAFE FALLBACK**. Rough moves: beat-and-raise +8% to +14%; in-line/reaffirm −2% to −10%; miss −10% to −15%. **Plan B — enter Mon Dec 7 only on EPS+revenue beat + Q4 guide above \$2.29 / ~\$941M + Dec 4 session up; drift 20–40 sessions, exit on a close below the Dec 4 reaction-day close.** Full writeup: `final_pick_2026-11-30.md`.
+**The record:** 8 straight EPS beats, +9.6% average surprise, 87.5% beat-up —
+the joint-best reaction record in the field on paper. **Reaction record:**
+deteriorating — closes +5.9%, +3.0%, +6.6%, then only +0.7% on the last beat
+(the screen's +6% for Q3 is the premarket print, not the close). The market
+now wants flows to beat too, not just EPS. **Revenue direction:** accelerating
+— Q3 +19%, AUM record \$15.49T (+15% YoY), 9 straight quarters of organic
+base-fee growth above the 5% target, adj. op. margin 47.8%. **Guide risk
+(3/10):** no numeric guide; forward bar is a run-rate continuation, but
+estimates are being raised into the print (13 up, 1 down in 30 days) and the
+FY2027 bar is now ~\$65.2–\$65.7, not \$64.82. **Priced-in (5/10):** medium —
+only -8.7% off the high at 17.5x forward, no options-implied move found.
+**Fallback:** world's largest asset manager, Aladdin as the industry's
+operating system, irreplaceability 9/10. **Plan B** — unusable for
+hold-through until the date is confirmed. Pre-registered: up / +0.1% vs
+implied 4.6% (panel midpoints: beat +3.8%, in-line +0.2%, miss -5.2%; 35/40/25
+weights — essentially flat, the last beat faded to +0.7%).
 
-### 3. CTAS — Cintas — \$228.58 — Plan B (watchlist)
+### 3. BNY — \$143.59 — reports Fri Jan 15, 2027, BMO — CONFIRMED
 
-The best *business* in the field with the worst *setup*. Record margins (51.5% gross / 23.6% operating, both all-time highs), revenue accelerating to +10.9% on volume not price, 8/8 beats, and four verified consecutive guide raises — but the surprises are thin (+0.99% average; the beat is small even when it lands) and the reaction record confirms the beat is priced in (average reaction ≈ +0.4% close-to-close). Consensus FY27 EPS (\$5.54) already sits at the very top of the company's own \$5.45–\$5.54 guide, so a fifth straight raise is demanded and a reaffirm is a de facto cut. Priced-in risk is the highest in the field (8/10): ~2% below its 52-week high, +33% in six months, 37.1x forward, analysts at −4.4% downside, implied ±6.2% above the 4.7% realised average. And the UniFirst FTC binary lands six days before the print (earliest close Dec 11; Semafor Nov 19: FTC Chair inclined to challenge; no suit filed as of Nov 30, verified in Phase 3.5) and can swamp the quarter either way. Rough moves: beat-and-raise +1% to +5%; in-line/reaffirm −1% to −5%; FTC suit headline −5% to −10% regardless of the quarter. **Plan B.** Date ESTIMATED Dec 17 (Dec 16 dissent did not reproduce).
+**The record:** 8 straight EPS beats, +9.6% average surprise, 87.5% beat-up,
+all four last prints up (+1.9%, +2.2%, +5.1%, +3.2%) — the cleanest reaction
+record in the field — but surprises are shrinking (+14.8% → +10.3% → +4.4%)
+while the stock still rises, because the market pays for the guide raises, not
+the beat size. **Revenue direction:** steady ~12%, 15 straight quarters of
+YoY growth, pre-tax margin ~39%. **Guide risk (6/10):** the only numeric
+guider in the field and a serial raiser (three raises in 2026); Jan 15 sets
+the FY2027 outlook for the first time, and anything below consensus (\$23.67B
+revenue / \$10.44 EPS) reads as a cut even if Q4 beats. **Priced-in (6/10):**
+stock -12.9% in 3M at ~13.8x, but options-implied move ±7.6% vs 3.0%
+realised (~2.5x) — the widest gap in the field. **Fallback:** world's largest
+custodian (\$63.4T AUC/A, corrected from \$62.6T), irreplaceability 9/10.
+**Plan B.** Yesterday's pick, re-underwritten here at rank 3 — not a second
+position. Pre-registered (Dec 7 row, carried): up / +1.0% vs implied 3.0%.
 
-### 4. AZO — AutoZone — \$3,399.21 — Plan B (actionable)
+### 4. BAC — \$46.54 — reports Fri Jan 15, 2027, BMO — CONFIRMED
 
-Cheap is the argument (17.7x forward, −14.0% over one year, flat YTD) — and the record underneath it is the weakest guide case in the field (guide-risk 8/10). Revenue has missed 4/4, the Q3 EPS beat of +5.1% still fell 9–11%, and DIY comps were −0.6% in Q4 with transactions down >5% while peer O'Reilly printed +7.2% comps and raised guidance — share is moving, or AZO's DIY customer is weaker. The Q1 bar (+14–16% EPS on ~+7% revenue) is carried by buybacks, FX (+\$0.60/share) and commercial against a known ~\$40M LIFO charge (~−\$1.85/share), and the FY27 bar (\$169.89, +11.4%) needs flat-to-LSD comps plus SG&A deleverage plus lapping a \$96M tariff refund to all hold. An interim CFO (J. Scott Murphy) 13 days into the job fronts the Dec 8 call and cannot credibly re-underwrite the outlook. Beat_up_rate 33.3% on only 3 measured beats is not judgeable. Rough moves: beat with DIY back to flat +4% to +7%; in-line −2% to −6%; revenue miss / soft DIY −7% to −10%. **Plan B.** Date CONFIRMED Dec 8 BMO.
+The cheapest setup in the field and lens D's single pick (conviction 5):
+3/4 beats, beat-up 71%, but the most recent print was a genuine miss (Q3,
+-4.8%, on the \$1.2B AML charge) and the -14.1% screen EPS YoY is that charge.
+NII ran +8% YoY with loans up sequentially for 10 straight quarters, while the
+stock sits at its 52-week low at 9.0x forward with the bar cut into the print
+(Q4 EPS 1.16 → 1.12). The guide is the event: FY2027 EPS \$5.18 embeds 8%+ NII
+growth on three assumed hikes, and the run-rate does not support a second
+straight year of 8%+ without them — the guide-down loss case in its purest
+form. **Plan B** (its Plan A was conditional on JPM/WFC Jan 14, unmet).
+Pre-registered: down / -0.4% vs implied 2.9% (panel midpoints: beat +4.0%,
+in-line -1.0%, miss -5.75%; 35/40/25 weights — the miss leg outweighs the
+lowered bar).
 
-### 5. PAYX — Paychex — \$118.13 — Plan B (watchlist)
+### 5. PG — \$176.77 — reports Thu Jan 22, 2027, BMO — ESTIMATED
 
-A beat is likely and irrelevant — this print is a referendum on whether core payroll growth is +4% or +6%, and the last referendum went −9.1% (corrected from −8.8% in Phase 3.5). 7/8 beats, but surprises are thin (+0.8–2.4%) and shrinking, and the reaction record is the worst in the field (average −1.7%; last beat −9.1%). The FY27 consensus (\$5.96 / \$6.86B) sits exactly at the midpoint of management's own guide, and the forward number requires a second-half re-acceleration to ~+6% that Management Solutions (+4.3% in Q1, "slightly below expectations") has not shown. Management is a serial reaffirmer, not a raiser, and the market sold the last reaffirm 9.1%. The one softening factor: implied move ±3.3% is *below* the 4.1% realised average — the options market prices a quieter print than history. Rough moves: beat with core ≥5% +3% to +5%; in-line/reaffirm −3% to −9%; guide trim −7% to −10%. **Plan B.** Date ESTIMATED Dec 18 (Finnhub dissents Dec 17; not re-pulled live today — verify the morning of Dec 17).
+The most consistent beater in the field with the cleanest guide setup
+(consensus = guide midpoint, \$6.99 vs \$7.00), but the stock has already
+collected the Q1 beat: at its 52-week high after a ~21% three-month run, with
+the Q1 volume surprise (+2.4%) now the expectation rather than the surprise.
+Four straight beats, reactions +5.5%, -1.9%, +1.6%, +2.7%; the market rewards
+volume-led beats. The risk is the cost headwind (raised \$1.0B → \$1.4B) being
+raised again — a soft guide cut by another name. Moat 9/10, the highest in the
+field. **Plan B** — and even then, a second consecutive volume surprise is a
+bet on a repeat, not a mispricing.
 
-## Just-missed names
+### 6. MMM — \$191.08 — reports Tue Jan 19, 2027, BMO — ESTIMATED
 
-None — the field is 5 names and all 5 are ranked. The screen dropped 498 names; the notable stage-5d reaction-gate drops were AVGO (beats rose only 50% of 8), UNH (50% of 6), ACN (50% of 8), MRVL (43% of 7), ADBE (12% of 8) and CIEN (33% of 6) — names whose own beats the market has repeatedly refused to pay for.
+The best operator of the field, with the most predictable beat — 8 straight
+beats, Q4 bar sitting just below the guide-implied range — and the most
+priced-in setup: +24% in six months, 1% off the high, after the Nov 3 AFFF
+settlement (\$7.35B/9 yrs) plus a \$6B buyback removed the litigation discount.
+The reaction splits cleanly on the guide: raise = +7–8%, reaffirm = -4 to -7%.
+This print *is* the FY2027 guide event (consensus ~\$9.75–\$9.80). Moat 8/10.
+**Plan B** — wait for the number (and the guide).
+
+### 7. CTAS — \$220.14 — reports Thu Dec 17, 2026, BMO — CONFIRMED
+
+Accelerating revenue (+8.9% → +10.9%, volume-driven), gross margin at all-time
+highs (51.0%), guide raised 4 straight quarters — and the stock fell on two of
+those raises. Penny beats (+0.98% avg) at 35.7x forward with the options
+market pricing ±5.1% vs a 4.7% realised average. Consensus FY27 EPS \$5.54
+sits at the top of the raised guide — a reaffirmation reads as a cut. The Dec
+17 call will be dominated by the FTC + 7 states + DC suit to block the \$5.5B
+UniFirst acquisition (\$350M reverse termination fee), not by the print; no
+development since Dec 3 found. Moat 8/10 (route density). **Plan B.**
+
+### 8. FAST — \$53.04 — reports Tue Jan 19, 2027, BMO — ESTIMATED
+
+The best operating trend in the field wrapped in the worst earnings-trade
+structure: revenue accelerating cleanly (+3.4% → +15.5%), op margin 21.5%,
+ROIC 32.5% — but the quarter is ~100% pre-announced via monthly sales
+(October/November daily sales +17.1%/+17.0%), so the print is a margin event
+at 37.4x forward with a consensus target (\$50.45) below the price. Three
+straight penny "meets" (+0.07% surprises) and the stock fell on three of the
+last four prints — the market sells FAST on margin, not sales. Date is
+ESTIMATED — no company confirmation. Moat 7/10. **Plan B** — and even then,
+wait for the December sales report (~Jan 5) first.
+
+### 9. PAYX — \$115.92 — reports Fri Dec 18, 2026, BMO — ESTIMATED
+
+The cheapest, least-crowded name in the field on valuation (18.1x forward vs
+a 10-yr median 28.1x; implied ±5.6% vs the 4.1% realised average) — and the
+market has learned that a Paychex beat is worth nothing without a raise: 4/4
+beats, fell on three of them including −8.8% on a beat-and-raise. The Q2 guide
+(~4% revenue growth) is pre-flagged soft and the FY27 number needs an H2
+re-acceleration that depends on January PEO enrolment. Zacks ESP −2.65%.
+Receivables flag re-confirmed benign (PEO pass-through). **Date risk:**
+TipRanks dissents Dec 17; no company confirmation found. Moat 7/10.
+**Plan B**, with a narrower trigger than the others.
+
+### 10. AZO — \$3,237.06 — reports Tue Dec 8, 2026, BMO — PRINTS TODAY
+
+Reports today (~6:55 AM ET; call 10:00 AM ET) and is the weakest setup in the
+field: revenue missed 4/4, fell on three of its last four beats, domestic comps
+decelerated to 1.6% while O'Reilly printed 7.2% (DIY −0.6% vs ORLY DIY
+mid-single-digit), and the Q1 EPS "beat" is mostly a \$58m LIFO lap — ex-LIFO,
+consensus is roughly flat vs a year ago. Options imply ±6.2% (latest) vs a 4.2%
+realised average. CFO Jamere Jackson resigned Nov 25 (to FedEx); interim CFO
+J. Scott Murphy fronts the call. Moat 6/10 (35.8% ROIC, 8,031 stores, 172 Mega
+Hubs). **Plan B** — revisit after the print only if domestic comps ≥3% with DIY
+positive, commercial ≥9%, and the FY27 framework reaffirmed intact. The
+pre-print window is already closed by the time this file is published.
 
 ## What the panel revealed
 
-| Lens | #1 | #2 | #3 | Single pick | Conviction |
-|---|---|---|---|---|---|
-| A — earnings momentum | VEEV | CTAS | MS | VEEV | 7/10 |
-| B — setup/positioning skeptic | MS | VEEV | AZO | MS | 6/10 |
-| C — quality/moat | MS | VEEV | CTAS | VEEV | 7/10 |
-| D — contrarian/risk skeptic | MS | VEEV | AZO | MS | 6/10 |
-
-The panel split cleanly along lens lines: the momentum and quality lenses picked VEEV for the record and the fallback; the two skeptic lenses picked MS for the setup and the de-rating. **Single-pick tally (top 2, runner-up 1): VEEV 6, MS 5, CTAS 1** — top-pick count tied 2–2. The ranked Borda goes the other way (MS 38, VEEV 37) because three lenses rank MS #1 while only one ranks VEEV #1 — MS is the *consensus* name (ranked by everyone, rarely below #2 after A), VEEV is the *conviction* name (one #1, three #2s). CTAS is the disagreement name (ranked #2 by A, #5 by B and D — the FTC binary and the highs split the panel). PAYX is the unanimous #4 (all four lenses) — the only name with zero variance in placement. No lens argued Plan A for any name, and no lens nominated NO TRADE.
+- **Three lenses, one name.** A, B and C all picked GS (conviction 7 each,
+  runner-up BLK / BAC / BNY respectively); D picked BAC (conviction 5) with GS
+  as runner-up. The panel's disagreement is about the entry, not the name —
+  and the disqualifier checklist settles the entry in D's favour: boxes 2 and
+  5 ticked, so GS is Plan B.
+- **The top 3 is near-identical across all four lenses:** GS, BLK, BNY in some
+  order on every ballot (A: GS/BLK/BNY; B: GS/BAC/BLK; C: PG/BLK/BNY with GS
+  4th; D: BAC/GS/BNY). The ranking below the top 3 is where the lenses
+  diverge: C ranks PG 1st (moat) and BAC 9th (weakest moat); B and D rank BAC
+  2nd and 1st (de-rated, bar cut); A ranks MMM 4th (guide raise = +7–8%).
+  FAST is last or second-last on three of four ballots; AZO is last on all four.
+- **Conviction vs consensus:** GS is both — 3/4 #1 votes and the only name
+  whose beats are both huge and top-line driven. BLK is consensus without
+  conviction (0 #1 votes, ranked 2nd–4th everywhere): everyone likes the
+  record, nobody trusts the date. D's BAC is the honest counterweight: the
+  cheapest setup, with the guide-down loss case stated explicitly.
+- **The strict-doctrine order at the top does not differ from the Borda order.**
+  GS is #1 on three of four lenses and Borda #1; no tie-breaking was needed.
 
 ## If forced to ONE
 
-The strict trap-veto would land on **MS** — the lowest priced-in score in the field (3/10), no formal guide to miss, and the only name where the bad news is already in the price. But MS reports Jan 14, 45 days out, and its own lenses say to accumulate on the de-rating and exit *before* the print — there is no executable Plan A or Plan B entry for MS inside this mode's horizon, and the skill's Phase 1 parks such names in the watchlist queue until within ~10 days. The executable single pick is therefore **VEEV, Plan B** (enter Dec 7 on the trigger) — the Borda #2 that leads the weighted single-pick tally 6–5 and is the only name with a live entry plan. The divergence between the Borda #1 and the single pick is a timing divergence, not a doctrine one: MS is the pick for January; VEEV is the pick for this week.
+**GS, Plan B** — the same as the Borda #1. The trap (priced-in print) does
+not veto it *as a Plan B pick*, because Plan B enters after the print and only
+on a confirmed beat-and-raise with a positive first session; the trap is
+exactly what the trigger is designed to avoid. If forced to hold through a
+print, D's answer stands: NO TRADE — no name in the field has a beat that is
+both likely and likely to be rewarded, and the two actionable names carry
+binary non-earnings risk (AZO's CFO exit and LIFO noise, CTAS's FTC suit).
 
-## Return scenarios — top 3 (12–18 month fallback; research scenarios, not guarantees)
+## Return scenarios — top 3 (12–18 month fallback)
 
-### MS — \$170.88 (orchestrator scenario sketch, anchored to FY27 consensus EPS \$13.35 and the ~\$211–217 analyst target)
+Labelled research scenarios, not guarantees. **Every top-3 name's EV upside is
+below the +15% guardrail** — flagged here; the guardrail only blocks
+actionable single picks, and the single pick (GS, Plan B) carries the
+NO SAFE FALLBACK warning in its own file.
 
-| Scenario | Price | Move | By | Prob. |
-|---|---|---|---|---|
-| Bear | \$140 | −18.1% | ~2027-Q2 | 30% |
-| Base | \$195 | +14.1% | ~2027-Q2 | 45% |
-| Bull | \$230 | +34.6% | ~2027-Q3 | 25% |
+| Ticker | Price | Bear | Base | Bull | P(bear/base/bull) | EV | EV upside |
+|---|---|---|---|---|---|---|---|
+| GS | \$801.50 | \$682 by 2027-Q2 | \$887 by 2027-Q2 | \$1,014 by 2027-Q3 | 30% / 45% / 25% | \$857.25 | **+7.0%** |
+| BLK | \$1,134.03 | \$900 by 2027-Q2 | \$1,149 by 2027-Q2 | \$1,292 by 2027-Q3 | 30% / 45% / 25% | \$1,110.05 | **−2.1%** |
+| BNY | \$143.59 | \$125 by 2027-Q2 | \$157 by 2027-Q2 | \$180 by 2027-Q3 | 30% / 45% / 25% | \$153.15 | **+6.7%** |
 
-EV = 0.30×140 + 0.45×195 + 0.25×230 = **\$187.25, +9.6% vs \$170.88 — below the +15% guardrail → NO SAFE FALLBACK** (flagged; the guardrail blocks actionable single picks, and MS is not the single pick). Bear: trading normalises (equities ~\$4.5–5.0B vs \$5.80B) plus an AI-loan disclosure; FY27 EPS ~\$12.50 × ~11x. Base: wealth compounds on the NNA run-rate, trading holds, FY27 EPS \$13.35 × ~14.6x — below the analyst target, multiple holds near current. Bull: clean Q4, wealth acceleration, re-rate toward the \$232.25 high; FY27 EPS \$13.35 × ~17x. Probabilities: base highest (wealth durability is the franchise); bear 30% (trading is genuinely volatile, AI overhang unresolved); bull 25% (needs both a clean print and a sentiment turn). The market price sits between bear and base, closer to base.
-
-### VEEV — \$271.60 (carried from the 2026-11-24 build)
-
-| Scenario | Price | Move | By | Prob. |
-|---|---|---|---|---|
-| Bear | \$210 | −22.7% | ~2027-Q2 | 30% |
-| Base | \$300 | +10.5% | ~2027-Q2 | 45% |
-| Bull | \$350 | +28.9% | ~2027-Q3 | 25% |
-
-EV = **\$285.50, +5.1% — below the +15% guardrail → NO SAFE FALLBACK.** Bear: Q4 guide disappoints, raise cadence ends, billings wobble. Base: raise cadence continues slower, revenue compounds 15–17% at 44–45% margins. Bull: fifth and sixth consecutive raises, Vault CRM accelerates (14 of top 20 committed), Falcon monetizes. The market price sits closest to base.
-
-### CTAS — \$228.58 (carried build)
-
-| Scenario | Price | Move | By | Prob. |
-|---|---|---|---|---|
-| Bear | \$184 | −19.5% | ~2027-Q2 | 30% |
-| Base | \$205 | −10.3% | ~2027-Q2 | 45% |
-| Bull | \$233 | +1.9% | ~2027-Q3 | 25% |
-
-EV = **\$205.70, −10.0% — below the +15% guardrail → NO SAFE FALLBACK.** Even the bull case barely clears the current price — the market has already priced the quality. A reaffirm-instead-of-raise or an FTC suit would put the bear case in play quickly.
+- **GS (EV +7.0%):** base is FY27 EPS \$73.91 at 12x; bull is trading holding
+  (\$78 EPS, 13x); bear is an FICC/equities double-cool (\$65 EPS, 10.5x).
+  Bear is weighted 30% because FICC was soft in 2 of the last 3 prints and the
+  most recent beat faded. Market-implied scenario: **bear-to-base** — the price
+  sits well below the \$1,022.67 mean target, which itself looks stale-high
+  after a −22.7% three-month slide.
+- **BLK (EV −2.1%):** base is FY27 EPS \$65.68 at 17.5x; bull is flows
+  accelerating (\$68 EPS, 19x); bear is a flows miss with margin compression
+  (\$60 EPS, 15x). Bear is weighted 30% because the last beat faded to +0.7%
+  and estimates are being raised into the print. Market-implied scenario:
+  **base** — the price sits below the \$1,366.02 mean target, between base and
+  bull.
+- **BNY (EV +6.7%):** base is FY27 EPS \$10.44 at 15x; bull is a continued
+  raise cadence (\$10.90 EPS, 16.5x); bear is a 2027 outlook cut with EPS
+  ~\$9.60 at 13x. Market-implied scenario: **base** — the price sits below
+  the \$164.23 mean target, between base and bull.
 
 ## What was verified
 
-Phase 3.5 verification (`output/earnings/parts/2026-11-30/verification.md`): **35 confirmed, 3 contradicted, 1 unverified** (39 claims). All report dates, consensus bars, forward bars, moat figures and FTC status stand as the dossier states, with three small corrections that do not alter any score, gate or plan: (1) VEEV's dossier reaction table (+14.3% / −2.4%) measured the wrong window — correct first-session close-to-close is +15.2% / −0.07%; (2) Vault CRM committed count is 14 of the top 20, not 12 (Nov 5 Investor Day); (3) PAYX's Q1 reaction is −9.1%, not −8.8% (arithmetic — the closes themselves imply −9.1%). The most consequential check — Veeva's Nov 5 Investor Day "meet or exceed" statement and the \$30B TAM raise — was **confirmed** from the Nov 6 8-K, so Gate A1 box 3 stays ticked and research batch 1's omission is corrected here. Unverified: the PAYX Finnhub Dec 17 dissent was not re-pulled live today (carried from the 11-29 verification).
+Phase 3.5 verification (`parts/2026-12-08/verification.md`):
+
+- **Dates CONFIRMED** against company sources: GS Jan 19, BNY Jan 15, BAC
+  Fri Jan 15 (all BMO). The dossier's "ESTIMATED" label was wrong for all
+  three. **BLK's date stays DISPUTED** (Jan 14 vs Jan 21; both Thursdays).
+- **Consensus CONFIRMED** within vendor spread for GS (\$15.85 / \$17.72B),
+  BLK (\$15.50 / \$7.95B), BNY (\$2.35 / \$5.72B) and BAC (\$1.13 /
+  \$30.36B).
+- **Last-quarter reactions CONFIRMED** (two most recent per name, recomputed
+  from Finnhub candles): GS −0.2% / +9.0%; BLK +0.7% / +6.6%; BNY +3.2% /
+  +5.1%; BAC −4.8% / +1.9%. **In every name the researched close is right and
+  the screen's most-recent figure is the premarket print.** GS Q1 2026
+  corrected to −1.9% (close), not ~−3.6% (the open).
+- **Next-quarter consensus CONFIRMED** except BLK FY2027 EPS, corrected to
+  ~\$65.2–\$65.7 (current Zacks \$65.68) from the dossier's stale \$64.82.
+- **Moat claims CONFIRMED** except two softened superlatives: GS M&A #1
+  confirmed, "#1 equities trading" unverified (softened); BNY AUC/A corrected
+  to **\$63.4T** (Q3 2026); BAC deposits \$2.04T confirmed, "lowest-cost
+  deposit base" unverified (softened).
 
 ## Risk lens & leverage-safety note
 
-Sector concentration: two of the five names are effectively payroll/employment plays (PAYX, CTAS — both tied to hiring and headcount), and the two actionable names are a rich-multiple software name (VEEV) and a debt-funded buyback name (AZO, net_debt_ebitda 3.0x). The highest-risk names are CTAS (FTC binary + record multiple) and VEEV (guide-or-nothing print, ±12% implied move); the steadiest fallback is MS (12.5x, 22%+ ROTCE, \$10.5T client assets). Drawdown reality: a single-session gap of 10–20% is a normal outcome in this mode, not a tail — VEEV has printed −10.6% and +15.2% on beats in the last year, AZO −9% to −11% on a beat. This is the mode where leverage is most obviously destructive: a 2x position turns a normal −10% gap into a −20% day. All picks are cash-only per POLICY.md; the sizing note in `final_pick_2026-11-30.md` applies the earnings cap (2%), the earnings halving and the pilot halving.
+- **Sector concentration:** the top 4 are all Financials — banks and asset
+  managers whose prints cluster Jan 14–19. A sector-wide print (JPM/BAC on
+  Jan 14–15) moves all four at once; the ranking is not diversified, and the
+  panel knows it.
+- **Highest-risk vs steadiest:** FAST and CTAS are the highest-risk names
+  (37.4x / 35.7x forward, both priced for perfection); PAYX and AZO are the
+  cheapest vs their own history but carry the worst reaction records; BNY is
+  the steadiest compounder and GS the deepest washout.
+- **Leverage-safety:** a single-session gap of 10–20% is a normal outcome in
+  this mode, not a tail — this is where leverage is most obviously destructive.
+  Cash-only; every position is sized so a gap is an annoyance, not an event.
+  This is risk education, not a leverage recommendation.
 
 ## Thesis-break / trap triggers to watch
 
-- **VEEV (Dec 3):** a Q4 guide that merely reaffirms FY27 (the loss case); Salesforce's Dec 2 print cutting either way; a billings wobble.
-- **AZO (Dec 8):** a fifth straight revenue miss; DIY comps still negative while O'Reilly grows; the interim CFO declining to re-underwrite FY27.
-- **CTAS (Dec 17):** an FTC suit or clearance headline Dec 11–17 (either direction swamps the quarter); a reaffirm instead of a fifth raise.
-- **PAYX (Dec 18):** Management Solutions growth below ~4%; a FY guide trim to the low end; the Dec 2 ADP employment report as a pre-read; the Dec 17 vs Dec 18 date — verify the morning of Dec 17.
-- **MS (Jan 14):** a Q4 trading-revenue miss against the +41% equities comp; any AI-loan / data-centre exposure disclosure; expenses outpacing revenue again. Re-verify the date in early January (ESTIMATED, no IR confirmation yet).
+- **The trap (priced-in print), per name:** GS — a +30% beat fading again
+  (Q3 proved it); BLK — a beat with soft flows (Q3 proved it); BNY — a 2027
+  outlook at consensus reading as a disappointment; BAC — a Q4 beat with a
+  sub-8% 2027 NII guide; PG — a volume print back at 0–1%; MMM — a FY27
+  guide below ~\$9.75; CTAS — a beat-and-raise failing to lift a 35.7x stock,
+  again; FAST — an in-line penny meet selling off, again; PAYX — a
+  reaffirmation costing another −8.8%; AZO — a fifth straight revenue miss.
+- **Cancel-the-trade triggers (any of these before the event):** the report
+  date moving; a negative pre-announcement; a peer's print revealing a
+  sector-wide problem; an estimate-revision wave downward in the final two
+  weeks; a CFO departure before the print. For CTAS specifically: any UniFirst
+  litigation development (ruling, walk-away hint, fee crystallisation) moves
+  the stock more than EPS. For AZO specifically: the interim CFO's first call
+  is today — the communication risk is the print.
 
-## Watchlist (names reporting beyond the actionable window)
+## Watchlist (reporting beyond the actionable window)
 
-| Ticker | Report date | Days | Why it is queued |
-|---|---|---|---|
-| CTAS | 2026-12-17 BMO (EST) | 17 | Best business in the field; enters when within ~10 days, if the FTC binary has resolved |
-| PAYX | 2026-12-18 BMO (EST) | 18 | Cheapest bar in the field; enters when within ~10 days, after the Dec 2 ADP read and the Dec 17 date check |
-| MS | 2027-01-14 BMO (EST) | 45 | Best setup in the field (Borda #1); enters when within ~10 days, after the early-January date re-verification |
+| Ticker | Report date | Days out | Status | Note |
+|--------|-------------|---------:|--------|------|
+| BLK | 2027-01-14 or 01-21 | 37* | DISPUTED | Best reaction record; date unresolved — do not trade on either date |
+| BNY | 2027-01-15 | 38 | CONFIRMED | Date CONFIRMED Jan 15 BMO; yesterday's pick, re-underwritten at rank 3 |
+| BAC | 2027-01-15 | 38 | CONFIRMED | Date CONFIRMED Fri Jan 15 BMO; cheapest setup, guide-down loss case |
+| GS | 2027-01-19 | 42 | CONFIRMED | Date CONFIRMED Jan 19 BMO; the pick — see final_pick_2026-12-08.md |
+| FAST | 2027-01-19 | 42 | ESTIMATED | Date ESTIMATED; quarter ~100% pre-announced; wait for Dec sales (~Jan 5) |
+| MMM | 2027-01-19 | 42 | ESTIMATED | Date ESTIMATED; the print is a FY27-guide event |
+| PG | 2027-01-22 | 45 | ESTIMATED | Date ESTIMATED; at 52-week high; volume must repeat |
 
-## Close-row discipline (addendum §3)
+\* BLK days-out is to Jan 14; to Jan 21 it is 44 days.
 
-- **ADSK (2026-11-21 single, Plan B):** printed 2026-11-24 AMC — beat-and-raise fell 3.5–5% after hours; the Plan B trigger (first session up) NEVER fired. No `kind=close` row exists in the ledger for it yet. Owed: a close row with `exit_reason=event_exit`, `exit_price` = price_at_pick (\$255.33). Named here per the addendum; the close row itself is the owner's action, not this run's.
-- VEEV singles 2026-11-19–11-30 print 2026-12-03 — not yet happened, no close row owed yet. The VEEV 2026-11-12 ledger row still carries a stale next_earnings of 2026-11-25 (verified print is Dec 3).
-
-## Disclaimer
-
-This is a research memo from a daily consistency experiment, not investment advice. The ranking is the panel's output under a fixed protocol; the numbers are as researched and verified on 2026-11-30. No order has been placed and none is recommended without the user's own review.
+*This is research output, not financial advice. Dated 2026-12-08. Screen:
+output/earnings/shortlist_2026-12-08.json (generated 2026-12-08 09:29:16).
+Dossier: output/earnings/research_dossier_2026-12-08.md. Triage:
+output/earnings/parts/2026-12-08/triage.md. Ballots:
+output/earnings/parts/2026-12-08/ballot_{A,B,C,D}.md. Verification:
+output/earnings/parts/2026-12-08/verification.md. Single pick:
+output/earnings/final_pick_2026-12-08.md.*
