@@ -1,11 +1,11 @@
-> Run by: Muse Spark (Muse Spark 1.3) — full panel
+> Run by: Muse Spark (unknown) — full panel
 
-# Final pick — earnings — 2026-12-09
+# Final pick — earnings — 2026-12-10
 
 ## ⚠️ NO SAFE FALLBACK
 
 Gate B (the 12–18 month fallback EV) does **not** clear the +15% guardrail: EV
-\$857.25 vs price \$806.23 is **+6.3%**. This is a trade with no acceptable place
+\\$857.00 vs price \\$801.50 is **+6.9%**. This is a trade with no acceptable place
 to land if the print goes wrong — a bad gap becomes a permanent loss rather
 than an inconvenience, unless the exit rule below is followed. Do not hold
 through the print on the strength of the fallback; the fallback is not the plan.
@@ -15,394 +15,439 @@ print (Plan A) recommendation. GS is the pick, and it is a Plan B pick: enter
 only after the number, on a confirmed beat-and-raise with a positive first
 session.
 
-## THE PICK: GS — Goldman Sachs Group — \$806.23
+**Thin-field caveat — read first.** The actionable set this run is two names:
+CTAS (Dec 17) and PAYX (Dec 22), and both are weak setups (penny beats, poor
+reaction records). The screen, not the panel, made that decision. GS is a
+January watchlist name (reports Jan 19) re-underwritten for the third straight
+day (single pick 2026-12-08 and 2026-12-09 as well) — the same trade, not a
+fresh position. Nothing in this run is a fresh actionable trade for this week.
 
-Financial Services / Capital Markets. Market cap \$231.2B. Reports **Tue Jan 19, 2027,
-BMO — COMPANY-CONFIRMED** (Goldman Sachs press release, Dec 18, 2025; results
-~7:30 a.m. ET, call 9:30 a.m. ET).
+**One-position conflict.** A standing BNY Plan B pick (2026-12-07/08) would
+enter 2027-01-16 on its own trigger. POLICY.md §1.5 allows one earnings
+position at a time, so if BNY is open then GS waits or is skipped.
+
+## THE PICK: GS — Goldman Sachs Group — \\$801.50
+
+Financial Services / Capital Markets. Market cap \\$231.2B. Reports **Tue Jan 19, 2027,
+BMO — COMPANY-CONFIRMED** (Goldman Sachs press releases Dec 18, 2025 and May 27,
+2026; results ~7:30 a.m. ET, call 9:30 a.m. ET). Verification: date, consensus,
+reactions, next-quarter bar and moat all CONFIRMED (see "What was verified").
 
 **One-paragraph thesis:** Goldman owns the strongest beat-and-raise setup in the
 field on pure earnings momentum — twelve straight EPS beats averaging a +25.4%
 surprise, the largest in the field by a wide margin, with revenue growing +23%
-in the latest quarter, so the beat is top-line driven, not manufactured — and
-the stock has given back the entire Q2 pop, down 23.3% in three months to
-~11x forward earnings, so none of that momentum is priced in. The bar is also
-low: Q4 consensus EPS \$15.85 sits well below the Q2 and Q3 actuals (\$20.98
-and \$17.01), and the FY2027 bar is only +4% EPS. The catch, and the reason
-this is Plan B rather than Plan A, is that the market only pays for a
-*historic* beat — Q3's +32% beat closed -0.2% — so the trade is to let the
-print prove it is historic, then buy the drift, rather than to gamble on the
-reaction.
+TTM, so the beat is top-line driven, not manufactured — and the stock has given
+back the entire Q2 pop, down 30.5% from its high to ~11x forward earnings, so
+none of that momentum is priced in. The bar is also low: Q4 consensus EPS
+\\$15.53 (Zacks) sits well below the Q2 and Q3 actuals (\\$20.98 and \\$17.01) and
+has not been raised in ~6 weeks. The catch, and it is real, is Q3: a +32% beat
+closed flat, so this pick is a bet on backlog tone, not just the headline
+number — which is exactly why it is Plan B, not Plan A.
 
 ## THE EVENT PLAN
 
 ### THE DISQUALIFIER CHECKLIST — run first, before any prose
 
-Any single box ticked means **no Plan A trade**. Two boxes are ticked, so there
-is no Plan A. GS drops to Plan B.
+Gate A1 (any box ticked ends the Plan A case):
 
-- [ ] 1. Stock up **more than 15%** over the 21 sessions into the print — **CLEAR.** `ret_21d` is −6.3% in this run's screen (research: 1-month -11.0%, 3-month -23.3%). The stock is down into the print, not up.
-- [x] 2. **Either of the last two prints** was a beat that the stock fell on — **TICKED.** Q3 2026 (Oct 13): EPS \$17.01 vs \$12.86 consensus (+32.3%), revenue beat +11.0% — and the stock closed **-0.2%** (verified close-to-close in Phase 3.5; the screen's +5% for this print is the premarket print). Q2 2026 rose +9.0%, but the most recent print is the one that fell.
-- [ ] 3. Guidance was **raised between quarters** — **CLEAR.** GS does not guide numerically, and no pre-announcement, analyst-day raise, or conference remark raising the guide was found.
-- [ ] 4. The report **date is not confirmed** on the company's own IR page — **CLEAR.** COMPANY-CONFIRMED: Tue Jan 19, 2027, BMO (GS press release, Dec 18, 2025; reaffirmed May 27, 2026). Verified in Phase 3.5.
-- [x] 5. The expected move is **inside the name's own `reaction_avg_abs_move`** (or inside the options-implied move where found) — **TICKED.** Probability-weighted expected print move is **+0.5%** (see event scenarios below) vs the name's own `reaction_avg_abs_move` of **3.5%** and an options-implied move of ±3.9%. The thesis is the market's base case, not an edge — for the print itself.
-- [ ] 6. Next-quarter consensus implies an **acceleration the last 2-3 quarters have not shown** — **CLEAR.** Q1 2027 consensus EPS \$19.04 sits above Q1 2026 (\$17.55) and Q3 2026 (\$17.01) but **below** the Q2 2026 record (\$20.98) — it is within the range the business has already shown, not an acceleration beyond it. FY2027 EPS ~\$74 (+4%) is a flat bar, not an acceleration.
+1. [ ] Stock up **more than 15%** over the 21 sessions into the print — **CLEAR.**
+   `ret_21d` is −6.3%; `run_into_print_flag` is False.
+2. [x] **Either of the last two prints** was a beat that the stock fell on — **TICKED.**
+   Q3 2026: a +32% EPS beat closed −0.2% (premarket +3.5% faded to flat).
+   Q2 2026 ripped +9.0%, but the most recent print is the one that counts.
+3. [ ] Guidance was **raised between quarters** — **CLEAR.** GS gives no numeric
+   guide to raise. CFO Coleman's Dec 8 remarks ("pretty constructive" 2027,
+   robust IB pipeline, strong Q4 activity) are tone, not a raise.
+4. [ ] The report **date is not confirmed** on the company's own IR page — **CLEAR.**
+   Confirmed by GS's own press releases (Dec 18, 2025; May 27, 2026).
+5. [x] The expected move is **inside the name's own `reaction_avg_abs_move`**
+   (3.5%) or inside the options-implied move (±3.9%) — **TICKED.** The
+   probability-weighted expected move is **+2.7%** (see below), inside both.
+6. [ ] Next-quarter consensus implies an **acceleration the last 2–3 quarters
+   have not shown** — **CLEAR.** Q1 2027 EPS ~\\$19.55 and FY2027 EPS ~\\$74.61
+   imply ~\\$18.7/quarter — at the H2-2026 run-rate (Q2 \\$20.98, Q3 \\$17.01),
+   not above it.
+
+**Two boxes ticked (2 and 5): no Plan A trade.** GS drops to Plan B. A ticked box
+is not a debate; it is the answer.
 
 ### Which plan, and why
 
-**Plan B — buy the drift (the DEFAULT).** Two disqualifier boxes are ticked, so
-holding through the print is off the table: the most recent beat fell, and the
-expected print move is inside the name's own average absolute move. Two of the
-four lenses argued Plan A (qualified) on the de-rating (A and D; C argued Plan
-A for BNY, not GS; B argued Plan B for GS outright) — the checklist settles it
-in B's favour. The entry is right; the hold-through is not earned. There is no
-"why not just wait for the number" paragraph here because Plan A is not being
-recommended: the answer to that question is the checklist above.
+**Plan B — buy the drift (the default).** Enter only *after* the number, and only
+if all three confirm: (a) the company beat on EPS **and** revenue, (b) the
+guide-equivalent was firm — for GS there is no numeric guide, so this means a
+constructive IB backlog / trading-activity tone on the call, not a "backlog
+declined slightly" remark, (c) the market rewarded it, i.e. the first full
+session after the print closed **up**. Entry on the session after the reaction
+session; hold for the drift, typically 20–40 sessions, with the exit rule
+written in advance. The gap risk is gone because the gap has already happened,
+in public, and you declined to be in it.
+
+Three of four lenses argued Plan A (marginal) on the washout pricing and the
+flat bar; the checklist overrules them. The panel's Plan A case is honest about
+its own weakness — Q3 proved a GS beat can close flat — and the checklist is
+what stops a good story from talking its way past a bad setup.
 
 ### The pre-registered prediction
 
 - **Direction:** up
-- **Expected move:** **+0.5%** (probability-weighted across the event scenarios below, using the four ballots' scenario midpoints)
-- **Implied move for comparison:** **3.5%** (the name's own `reaction_avg_abs_move`; options-implied ±3.9%)
+- **Expected move:** **+2.7%** (probability-weighted across the event scenarios
+  below: 50% × +7% beat-and-constructive, 30% × +0.5% in-line/flat tone,
+  20% × −5% miss/soft backlog = +2.65%)
+- **Move already in the price:** 3.5% (`reaction_avg_abs_move`; options-implied
+  ±3.9% where found — larger than the realised proxy)
 
-Recorded in the ledger at pick time (`event_pred_dir=up`, `event_pred_move=0.5`,
-`event_implied_move=3.5`). The close row will make this falsifiable: the
-prediction is the print reaction, and the Plan B trigger then decides the entry.
+Recorded in the ledger at pick time (`event_pred_dir`, `event_pred_move`,
+`event_implied_move`). Without these, the close row records only what happened
+and never whether the panel called it.
 
 ### Entry
 
-**Plan B trigger — all three must confirm:**
-
-(a) The company beats on **EPS and revenue** vs consensus \$15.85 / \$17.72B;
-(b) the guide-equivalent is **firm or better** — GS gives no numeric guide, so
-this means IB backlog tone firm (not "slowing" or "elongated"), FICC not soft
-a third time in four prints, and capital return intact (buyback pace not
-constrained by the 12.4% CET1 ratio); and
-(c) the market rewards it — the **first full session after the print (Tue Jan
-19) closes up**.
-
-**Enter Wed Jan 20, 2027** — the session after the reaction session — at the
-open, if and only if all three conditions fired. If any one fails, there is no
-trade: a beat that fades (the Q3 template) is a pass, not an entry.
+**Plan B:** enter Tue Jan 20, 2027 (the session after the reaction session),
+only if the three triggers above all fire. A beat must clear the street-wide
+consensus cluster (~\\$15.85 EPS / ~\\$17.72B revenue), not just the Zacks
+headline (\\$15.53 / \\$17.23B) — clearing the lower number while missing the
+higher one is not a beat. If any trigger fails, there is no trade; a trade not
+taken is an outcome.
 
 ### Event scenarios with rough probabilities
 
-Scenario sketches over a single session (Jan 19), anchored to GS's own recent
-reaction history (last four closes: +4.6%, -1.9%, +9.0%, -0.2%) and the ±3.9%
-implied move. Probabilities are the panel's judgment, not a default split:
-the beat streak (12/12) makes a beat the modal outcome, but the Q3 fade makes a
-*historic* beat — the only kind the market pays for — a minority outcome.
+Scenario sketches over a single session, anchored to GS's own recent reaction
+history and the implied move:
 
-| Scenario | Probability | Expected move |
+| scenario | probability | expected move |
 |---|---|---|
-| Beat-and-raise (historic-size beat, firm FICC + backlog tone) | 35% | +3% to +7% (panel mid +5.25%) |
-| In-line / merely large beat (the Q3 fade template) | 40% | -2% to +2% (panel mid -0.25%) |
-| Miss or soft FICC / weak backlog tone | 25% | -4% to -6% (panel mid -5.0%) |
+| Beat-and-constructive (backlog tone firm) | 50% | +5% to +9% (Q2 template: +9.0%) |
+| In-line / beat with flat-to-soft backlog tone | 30% | −1% to +2% (Q3 template: −0.2%) |
+| Miss / backlog down | 20% | −4% to −6% |
 
-Probability-weighted expected move: 0.35 × 5.25 + 0.40 × (-0.25) + 0.25 × (-5.0) =
-**+0.5%**. That is inside the name's 3.5% average absolute move — Gate A1
-box 5, and the reason there is no Plan A. For Plan B, Gate A2 is computed on
-the *drift*, not the print: conditional on the trigger firing (a historic beat
-the market rewarded), the panel's judgment is +2% to +4% of further drift over
-the following 20–40 sessions (the PEAD pattern), because the trigger filters
-out exactly the fade cases where the drift is negative. That drift estimate is
-a judgment, not a measurement — the dossier carries no drift figure — and it is
-the reason the trade exists at all.
+Probability-weighted expected move: **+2.7%**. These are scenario sketches, not
+a forecast; the honest framing is that holding through a print is a bet on a
+*reaction*, not just on a business, and this repo's own measurement puts the
+beat-to-up-move rate at ~54%.
 
 ### Exit rule, written before the event
 
-- **Drift horizon:** 20–40 sessions from the Jan 20 entry (≈ Feb 17 to Mar 17,
-  2027). Exit by the end of session 40 at the latest, drift or no drift.
-- **Early exit:** the drift thesis is dead the moment the stock **closes back
-  below its Jan 19 reaction-day close** — that is an exit, not a dip to add to.
-- **Gap down:** if the print gaps down, the trigger never fired and there is
-  no position to exit. Do not buy the gap.
-- **Close row due:** a `kind=close` ledger row with `exit_reason=event_exit`
-  must be written within a few days of the print under Plan A, or at the end
-  of the drift horizon under Plan B — **by ~2027-03-17** at the latest, or at
-  the early exit if one fires. If the trigger never fires (miss, soft guide,
-  or a down first session), the close row still gets written:
-  `exit_reason=event_exit`, `exit_price` equal to `price_at_pick`, thesis line
-  saying the trigger never fired. A trade not taken is an outcome.
+**Plan B:** hold for the drift, typically 20–40 sessions. The drift thesis is
+dead the moment the stock closes back below its reaction-day close, and that is
+an exit, not a dip to add to. On a gap *down* there is no entry at all — the
+trigger never fired, and the close row records `event_exit` with `exit_price`
+equal to `price_at_pick`. Do not hold past the drift horizon hoping the thesis
+reasserts itself.
 
 ### What converts the trade into a hold
 
-Narrow, pre-stated, decided now: only if the print is a historic beat (+30%
-or more) **and** IB backlog tone is firm **and** FICC is not soft **and** the
-stock holds above the reaction-day close for five straight sessions — then the
-position may convert to the 12–18 month fallback hold, with the bear target
-\$682 as the stop. If any of those four fails, the drift exit rule governs and
-the position comes off by session 40. "It gapped down 12% but the long-term
-thesis is intact" is not a conversion — it is how an event trade turns into an
-accidental position.
+Almost nothing. A beat-and-constructive print that gaps up and then holds above
+its reaction-day close for the full drift horizon is the trade working, not a
+reason to convert it into a long-term hold. Conversion would require a
+pre-stated fundamental re-rating (e.g. a structural IB fee-share gain confirmed
+on the call *and* a multiple re-rating toward the \\$1,022.67 analyst mean
+target) — decided now, not in the moment. The default is to exit on the rule.
 
-## The print
+## THE PRINT
 
-- **Date:** Tue Jan 19, 2027, BMO — **COMPANY-CONFIRMED** (GS press release,
-  Dec 18, 2025; reaffirmed May 27, 2026; results ~7:30 a.m. ET, call 9:30 a.m. ET). Verified in Phase
-  3.5. Jan 19 is the Tuesday after MLK Day (Jan 18, market closed).
-- **Quarter:** Q4 FY2026 (quarter ended Dec 31, 2026).
-- **Consensus:** EPS **\$15.85** / revenue **\$17.72B** (Finviz/arincen, Dec 8–9,
-  2026; Zacks lower at \$15.53 — normal vendor spread). +13% EPS
-  YoY vs \$14.01 in Q4 2025; +32% revenue vs \$13.45B — flattered by the Q4
-  2025 comp. Zacks consensus **unchanged over 30 days** (per prior run).
+- **Date:** Tue Jan 19, 2027, BMO (results ~7:30 a.m. ET, call 9:30 a.m. ET) —
+  **COMPANY-CONFIRMED** (GS press releases Dec 18, 2025 and May 27, 2026).
+  Ignore aggregator noise (Zacks Jan 21, Finviz Jan 13 — stale/estimated).
+- **Quarter:** Q4 2026.
+- **Consensus EPS:** ~\\$15.53 (Zacks, Dec 3, 2026; verified Dec 7 vintage);
+  street-wide cluster \\$15.65–\\$15.85. Year-ago Q4 2025 EPS was \\$14.01, so
+  consensus implies ~+11% YoY.
+- **Consensus revenue:** ~\\$17.23B (Zacks) vs ~\\$17.72B (arincen/TipRanks).
+  Year-ago Q4 2025 revenue was \\$13.45B, so consensus implies ~+28–32% YoY —
+  a big YoY bar, but Q4 2025 was a soft comp.
+- **Whisper number:** not found. (Q3 whisper was \\$12.95 vs \\$12.90 consensus —
+  the whisper barely exceeded consensus then.)
+- **Estimate revisions:** Zacks (Nov 26, 2026) — GS 2026 and 2027 EPS estimates
+  unchanged over the past month. The bar has NOT been raised into this print.
 
-## The record
+## THE RECORD
 
-| Quarter | Consensus EPS | Reported EPS | Surprise | Revenue vs cons. | Next-session reaction (close) |
-|---|---|---|---|---|---|
-| Q4 2025, Jan 15, 2026 | ~\$11.70 | \$14.01 | +19.7% | Miss (-7.3% vs cons.) | +4.6% |
-| Q1 2026, Apr 13, 2026 | \$16.47 | \$17.55 | +6.6% | Beat +1.4% | -1.9% |
-| Q2 2026, Jul 14, 2026 | \$14.54 | \$20.98 | +44.3% | Beat +25.3% | +9.0% |
-| Q3 2026, Oct 13, 2026 | \$12.86 | \$17.01 | +32.3% | Beat +11.0% | -0.2% |
+Last four prints (researched series, close-to-close next-session reactions):
 
-12 straight EPS beats. The table is the doctrine's core evidence: the market
-pays only when the beat is historic (Q2) and fades a merely large beat (Q3).
-Verification note: the screen's reaction series for GS (-1%, +9%, +2%, +5%)
-does not match the verified closes — its most-recent figure (+5%) is the
-premarket print, and its Q1 entry was the open; the closes above are the
-verified figures (recomputed from Finnhub daily closes in Phase 3.5).
-
-## Why the beats are real
-
-Revenue is doing the work: latest quarter +23.0% YoY, Q2 revenue +39% YoY.
-The beats are top-line driven, not cost cuts or reserve releases. Earnings
-quality: the screen's LOW_CASH_CONVERSION flag is **benign** — for a dealer
-bank, operating cash flow is dominated by balance-sheet flows (9M 2026 OCF
--\$21.6B against \$17.6B net income, while GS Bank USA generated +\$29.7B
-operating cash in the same period). Judge earnings quality on CET1 (12.4%)
-and ROE (20.7% annualized 9M 2026) — both healthy. The caveat is
-composition: Q3 equities +72% YoY is a spike, not a run-rate, and FICC was
-flat in Q3.
-
-## What's priced in (THE TRAP)
-
-- **Run into the print:** `ret_21d` -6.3% (this run's screen), 1-month -11.0%,
-  3-month -23.3%. The stock has given back the entire Q2 pop and sits ~4%
-  above its 52-week low (\$772.74, Nov 25, 2026), -30.1% below the 52-week high
-  (\$1,153.99, Jul 15, 2026).
-- **Options-implied move:** ±3.9% vs the realised 3.5% average — implied is
-  only slightly larger than what the stock has actually done. No event premium.
-- **Valuation:** forward P/E ~10.8x vs trailing ~11.5x — low in absolute
-  terms for a ~20% ROE franchise. A 3–5 year forward-P/E range was not found;
-  do not claim it is at a historical low.
-- **Verdict:** the good news is *not* in the stock — the stock has been sold,
-  not chased. The trap is subtler: a routine 20% beat is already the base case,
-  so the print has to be historic, not just a beat. That is why the trade is
-  Plan B.
-
-## The reaction record
-
-- **Beat-up rate:** 75% (6 of 8 measured beats rose). **Reaction average:**
-  +2.6%. **Average absolute move:** 3.5%. **Worst:** -2.0%.
-- **Last four (verified closes):** +4.6%, -1.9%, +9.0%, -0.2%. What this stock
-  has historically done with its own good news: it pays for historic beats and
-  fades merely large ones. The Q3 fade is the most recent data point and the
-  most relevant — a +32% beat closed down.
-
-## The guide
-
-GS does not guide numerically — the "guide" is IB backlog tone, trading
-commentary, and capital return. That is the whole loss case: "beat but guided
-soft" here means a cool backlog tone, soft FICC, or buybacks constrained by the
-12.4% CET1 ratio. The forward number the market is carrying is Q1 2027
-consensus EPS **\$19.04** — above every quarter except the record Q2 (\$20.98).
-The run-rate supports it only if equities trading stays hot: Q1 2027 revenue
-\$18.84B vs Q1 2026 \$17.23B (+9%) is a continuation, but Q1 EPS \$19.04 needs
-trading near Q3 levels in the seasonally softest quarter. FY2027 EPS ~\$74
-(+4%) is a flat bar. Dividend raised to \$5.00/qtr (from \$4.50) in Q2.
-No pre-announcement found. Peer read (Q3): JPM missed on FICC, MS beat on
-equities +41% / FICC -7% — GS is the most FICC-exposed of the three.
-
-## The fallback
-
-If the print gaps down and the exit is ugly, this is what you are left holding:
-the #1 M&A advisory franchise (Mergermarket 9M26: \$1.53T advised, 44.3%
-share — confirmed in Phase 3.5) and the #1 equities-trading franchise by
-equities revenue (FY2025 \$16.54B vs MS \$15.63B, JPM \$13.3B — confirmed in
-Phase 3.5, equities-specific only; JPMorgan leads total trading revenue
-including FICC), a balance sheet and client franchise customers cannot
-in-source, at ~11x forward earnings with a 2.5% dividend yield and a buyback
-machine. Irreplaceability 8/10. AI helps pricing, risk and research but does
-not replace advisory relationships or market-making capital. A gap-down to
-~\$682 is ~9.5x forward on a ~20% ROE franchise — the dossier's gap-down test
-calls it an opportunity, not a disaster. **But Gate B fails (EV +6.3% vs the
-+15% guardrail), so the fallback is not a safe landing — see the NO SAFE
-FALLBACK warning at the top.**
-
-## Scenarios & expected value (12–18 month fallback)
-
-Labelled research scenarios, not guarantees. Built bottoms-up on the business's
-drivers, anchored to the trailing-four-quarter baseline. Same builds as the
-2026-12-08 run — nothing in the business changed in one day; only the price
-moved (\$801.50 → \$806.23).
-
-| Scenario | Target | By | What drives it |
-|---|---|---|---|
-| Bear | \$682 (-15.4%) | 2027-Q2 | FICC soft a third time in four prints, equities mean-reverts from the +72% Q3 spike, IB closings slip: FY27 EPS ~\$65 at 10.5x |
-| Base | \$887 (+10.0%) | 2027-Q2 | Trading normalises near Q3 levels, buybacks continue, CET1 rebuilds: FY27 EPS \$73.91 at 12x |
-| Bull | \$1,014 (+25.8%) | 2027-Q3 | Trading holds at Q2/Q3 levels, IB backlog converts: FY27 EPS ~\$78 at 13x |
-
-**Probabilities — 30% bear / 45% base / 25% bull.** Not a default 25/50/25:
-bear is weighted 30% because FICC was soft in 2 of the last 3 prints, the most
-recent beat faded, and Q4 is the seasonally softest trading quarter; bull is
-weighted 25% because it needs the Q2/Q3 trading spike to hold *and* the IB
-backlog to convert at the same time, which compounds the risk.
-
-**Expected value:** EV = 0.30 × 682 + 0.45 × 887 + 0.25 × 1,014 = **\$857.25**,
-**+6.3%** over the current \$806.23. **Gate B: below the +15% guardrail — NO
-SAFE FALLBACK.** The bear target doubles as the fallback bear case, **not** the
-stop: in this mode the event exit rule, not the bear target, governs the
-position (the bear target becomes the stop only if the trade converts to a
-hold under the narrow conditions above).
-
-**Market-implied scenario:** between bear and base, closer to base — the price
-sits below the \$1,022.67 analyst mean target (+26.8%), which looks stale-high
-after the -23.3% three-month slide.
-
-## Key swing factors
-
-1. **FICC revenue** — soft in 2 of the last 3 prints; a third soft print is the bear case.
-2. **Equities trading vs the +72% Q3 spike** — mean-reversion or a new run-rate?
-3. **IB backlog conversion** — advisory fees were the Q4 2025 story (+41%); the comp for that is now tough.
-4. **CET1 / buyback pace** — 12.4% constrains the buyback machine after two heavy quarters.
-5. **Q1 2027 EPS bar (\$19.04)** — above every quarter except record Q2; the number the guide-equivalent will be judged against.
-
-## EPIC driver table
-
-| Driver | Effect | Predictability | Independence | Consensus-gap |
+| print | EPS reported vs consensus | revenue reported vs consensus | guide / call tone | next-session reaction |
 |---|---|---|---|---|
-| Trading revenue durability (equities + FICC) | ✓ — moves value materially | ✓ — quarterly prints give a clean read | ✓ — the market prices GS on the last print, not the run-rate | The market treats the Q3 equities spike as a one-off; if it is a run-rate, the FY27 bar is too low |
-| IB backlog conversion | ✓ — advisory fees are the swing line | — — closings slip a quarter without warning | ✓ — backlog is the only forward indicator GS gives, and it is under-discussed | Consensus assumes a normal conversion pace; a backlog build is not in the number |
-| Capital return (buybacks / dividend) at 12.4% CET1 | ✓ — \$4–5B/quarter moves the share count | ✓ — CET1 and payout are disclosed quarterly | — — the market already prices the buyback | No gap: everyone sees the buyback; the question is whether CET1 allows it to continue |
+| Q3 2026, Oct 13 | \\$17.01 vs ~\\$12.90, **+32%** | \\$18.68B vs ~\\$16.87B, **+11%** | No numeric guide. Equities +72% YoY to \\$6.44B; IB fees +21% to \\$3.22B; FICC flat \\$3.47B; opex +20% YoY flagged | **−0.2%** |
+| Q2 2026, Jul 14 | \\$20.98 vs ~\\$14.47, **+45%** (record) | \\$20.34B vs ~\\$16.2–16.4B, **+24%** (record) | No numeric guide. Record GBM; Equities \\$7.42B (+72%); dividend raised 11% to \\$5.00 | **+9.0%** |
+| Q1 2026, Apr 13 | \\$17.55 vs ~\\$16.39–16.47, **+7%** | \\$17.23B vs ~\\$16.93B, **+2%** | No numeric guide. FICC missed Street by ~\\$0.9B; IB fee backlog "declined slightly" | **−1.9%** |
+| Q4 2025, Jan 15 | \\$14.01 vs ~\\$11.70, **+20%** | \\$13.45B (consensus not found) | No numeric guide | **+4.6%** |
 
-Why these three beat the deprioritised ones: the quarter is decided by trading
-lines and backlog tone, not by the dividend (already raised twice) or by
-deposit growth (not a GS story). A thesis with no consensus gap is just buying
-beta — the gap here is narrow (the market may be under-pricing trading
-durability), which is why the conviction is 7, not 9, and why the trade is
-Plan B.
+Pattern: beats are enormous and routine (12 of the last 12 EPS beats), but the
+reaction is binary on the *composition*, not the headline — Q2's
+record-everything print ripped +9%; Q3's +32% beat went nowhere because revenue
+stepped down from Q2's record, expenses rose 20% and the IB backlog had shrunk.
 
-## Sizing note (from POLICY.md)
+**Screen-data correction (found by verification):** the screen's
+`reaction_last4` series flips the sign of Q1 2026 (+2% on the screen vs −1.9%
+researched) and rounds Q4 2025 to +5% (researched +4.6%). The screen's
+`beat_up_rate` of 0.75 is therefore overstated: on the researched series GS
+rose on 2 of its last 4 beats (Q2, Q4 2025) and fell/flat on 2 (Q1, Q3) — a
+50% rate, a coin flip. The writeup uses the researched series; the screen
+figures are quoted only where labelled as such.
 
-Pre-committed policy applied, not personalised advice. EV \$857.25 vs price
-\$806.23 (+6.3%); bear \$682 (-15.4%).
-`raw = (857.25 / 806.23 − 1) / (1 − 682 / 806.23) = 0.063 / 0.154 = 0.41`;
-`size = min(2%, 2.5 × 0.41) = 1.03%` — the 2% earnings per-pick cap
-(POLICY.md §1.5) is not binding. Halved for earnings (applies to every pick in
-this mode by construction) → **0.51%**, then halved again under the pilot regime
-(§5, until a full quarter of scorecard checks plus the backtest report) →
-**0.26%** of investable capital. The 15% system cap applies across all open
-picks. At that hit rate and that variance, the edge is thin, and POLICY.md
-§1.5's 2% cap → halved → halved again **is** the risk control. Cash-only; no
-leverage.
+## WHY THE BEATS ARE REAL
 
-**Conflict note:** POLICY.md §1.5 allows **one earnings position at a time**.
-The standing BNY Plan B pick (Dec 7/8 runs) would enter Fri Jan 16, 2027 if
-its trigger fires — the day after its Jan 15 print, and four days before this
-GS pick would enter (Wed Jan 20). If BNY is open, GS waits or is skipped; the
-two are not two positions. This run re-underwrites BNY at rank 3 — the same
-trade, not a second position — and it stays open on its own terms.
+Revenue is growing underneath the beats, not shrinking: TTM revenue growth
++22.5%, latest-quarter revenue +22.5% YoY (Q3 revenue \\$18.68B, +11% vs
+consensus and up sharply YoY). The Q3 beat was equities-led (+72% YoY) with
+record advisory fees — a trading and deal franchise firing, not accruals. The
+earnings-quality flag `LOW_CASH_CONVERSION` is **benign**: 9M 2026 net income
++\\$17.55B vs operating cash flow −\\$21.58B is dealer-bank balance-sheet
+mechanics (trading assets/liabilities, repo, collateral — 10-Q filed Nov 2,
+2026), not earnings running ahead of cash; GS Bank USA 9M operating cash flow
+was +\\$29.7B and cash rose over the period. Earnings are not manufactured here.
 
-## Holding period & exit plan
+## WHAT'S PRICED IN (THE TRAP)
 
-- **Holding period:** the trade is the drift — 20–40 sessions from the Jan 20
-  entry (≈ Feb 17 to Mar 17, 2027). The fallback horizon (12–18 months) applies
-  only if the exit is ugly and the fallback thesis takes over under the narrow
-  pre-stated conditions above, which must be decided now, not in the moment.
-- **Base target \$887 by ~2027-Q2; bull target \$1,014 by ~2027-Q3 if trading
-  holds and the backlog converts; exit if it closes back below the Jan 19
-  reaction-day close, or by session 40 at the latest.**
-- **Thesis-break exit triggers (any of these before the event is a reason to
-  cancel the trade, not to size down):** the report date moving (a delayed
-  filing is a red flag in itself); a negative pre-announcement; a peer's print
-  revealing a sector-wide problem (JPM/MS report Jan 13–14, before GS);
-  an estimate-revision wave downward in the final two weeks; a CFO departure
-  before the print.
-- **Leverage-safety note:** a single-session gap of 10–20% is a normal outcome
-  here, not a tail — this is the mode where leverage is most obviously
-  destructive. Cash-only; every position is sized so a gap is an annoyance, not
-  an event. This is risk education, not a leverage recommendation.
+- `ret_21d` −6.3%; 1-month −10.3%; −30.5% below the 52-week high (\\$1,153.99 →
+  \\$801.50), only ~+3.7% above the 52-week low; below both the 50-day (~\\$879)
+  and 200-day (~\\$949).
+- Forward P/E 10.8x; analyst mean target \\$1,022.67 (+27.6% above spot). The
+  stock trades *below* its mean target by a wide margin.
+- Options-implied move ±3.9% vs the 3.5% realised proxy — roughly at par, not
+  dear. The market is not giving the move away cheap, but nothing in the tape
+  is crowded.
+- **Verdict:** the good news is emphatically not in the price on valuation —
+  the trap is qualitative, not positional. GS pays only for backlog/trading
+  composition, not the headline: Q3's +32% beat closed −0.2% and Q1's "backlog
+  declined slightly" cost −1.9% on a beat. A headline beat alone does not pay
+  here.
 
-## Key risks
+## THE REACTION RECORD
 
-- **The trap (priced-in print):** a +30% beat that closes flat (Q3 proved it).
-  The print has to be historic, not just a beat — and the trigger is designed
-  to refuse the trade if it is not.
-- **FICC softness** for a third time in four prints, with equities
-  mean-reverting at the same time in the seasonally softest quarter.
-- **The Q1 2027 bar (\$19.04)** — above every quarter except record Q2; a soft
-  Q4 trading print threatens the forward number even if Q4 beats.
-- **CET1 12.4%** constraining the buyback pace after two heavy quarters.
-- **Sector concentration:** the top of the field is Financials; JPM/MS report
-  Jan 13–14 and a sector-wide print moves GS the next morning.
+- `beat_up_rate` 0.75 on the screen (overstated — see the correction above;
+  researched rate is 2/4, i.e. 50%).
+- `reaction_avg_move` +2.6% (screen); `reaction_avg_abs_move` 3.5%;
+  `reaction_worst` −1.9% (researched; screen −2.0%).
+- Last four reactions (researched): −0.2% / +9.0% / −1.9% / +4.6%.
+- One line on what this stock has historically done with its own good news: it
+  pays for record-everything prints (+9.0% in Q2) and pays nothing for a beat
+  whose composition disappoints (−0.2% in Q3 on +32%) — the reaction is a
+  referendum on the call, not the EPS line.
 
-## What was verified
+## THE GUIDE
 
-Phase 3.5 verification (`parts/2026-12-09/verification.md`):
+GS does not guide numerically — there is no number to raise or cut. The
+"guide" is the call's IB backlog and trading-activity tone, plus the forward
+bar it is judged against:
 
-- **Dates CONFIRMED against company sources:** GS Tue Jan 19, 2027 BMO (GS
-  press releases Dec 18, 2025 and May 27, 2026); BNY Fri Jan 15, 2027 BMO (BNY
-  press release, Aug 4, 2026). BLK's date stays **CONTESTED** (Jan 14 vs Jan
-  21): Jan 14 is the better pattern-based estimate (BLK always reports Jan
-  12–15) and Zacks' feed is demonstrably wrong on GS/BNY dates, but Jan 21 is
-  carried by TradingView, Barchart, MarketBeat and others too, not by Zacks
-  alone — the writeup must not imply the dissent is a single-vendor quirk.
-  Zacks' claim that "BlackRock has announced" Jan 21 is false; BLK has
-  announced nothing.
-- **Consensus CONFIRMED** within vendor spread for all three names checked
-  (GS \$15.85 / \$17.72B; BLK \$15.52–15.53 / \$7.94–7.98B; BNY \$2.34–2.37 /
-  \$5.72B).
-- **Last-quarter reactions CONFIRMED** (two most recent per name, recomputed
-  from Finnhub daily closes): GS Q3 -0.2% / Q2 +9.0%; BLK Q3 +0.7% / Q2
-  +6.6%; BNY Q3 +3.2% / Q2 +5.1%. **In every name the researched close is
-  right and the screen's most-recent figure is the premarket print.** GS Q1
-  2026 corrected to -1.9% (close). **New this run:** the screen's BLK Q3
-  reaction (+4%) is also wrong — the researched +0.7% is correct; BLK joins
-  GS/FAST/CTAS on the screen-reaction mismatch list.
-- **Next-quarter consensus CONFIRMED** except BLK FY2027 EPS, which must be
-  presented with the vendor spread: \$65.48–65.68 (Zacks) vs \$65.10–65.21 on
-  other aggregators.
-- **Moat claims CONFIRMED:** GS M&A #1 confirmed (Mergermarket 9M26: \$1.53T,
-  44.3% share); the literal "#1 equities trading" — unverified yesterday — is
-  now **resolved as confirmed on an equities-revenue basis** (FY2025 \$16.54B
-  vs MS \$15.63B, JPM \$13.3B), with the qualifier that JPMorgan leads total
-  trading revenue including FICC. BNY AUC/A **\$63.4T** confirmed from the Q3
-  10-Q. BLK AUM **\$15.49T** and Q3 net inflows **\$205.47B** confirmed from
-  the Q3 release.
+- **Next-quarter consensus (Q1 2027):** EPS ~\\$19.55; **full-year FY2027:**
+  EPS ~\\$74.61 (19-analyst average; Zacks \\$73.87) on ~+1% revenue growth.
+- **Run-rate support:** 9M 2026 EPS is already \\$55.54; Q4 consensus lands
+  FY2026 at ~\\$71.1–71.4. FY2027 at \\$74.61 implies ~\\$18.7/quarter — below
+  the Q2 print (\\$20.98) but above Q3 (\\$17.01), i.e. right at the recent
+  run-rate. Supportable if trading normalises near H2-2026 levels; NOT
+  supportable if Q2 was the peak and activity mean-reverts to 2025 levels
+  (FY2025 EPS was \\$54.08 — a 2025-like year would miss FY2027 by ~25%).
+- **Guide history (8 quarters):** no numeric guide to raise/reaffirm/cut; the
+  qualitative equivalent is the backlog remark, which cost −1.9% in Q1 2026
+  ("declined slightly") and the whole beat in Q3 2026.
+- **Raised between quarters?** No. CFO Coleman's Dec 8 remarks (2027 "pretty
+  constructive", robust IB pipeline, ECM above 5- and 10-year averages) are
+  tone, not a raise — but they are the reason the backlog remark on Jan 19
+  matters so much.
+- **What changed this quarter:** Q4 activity strong per the CFO; FICC flat YoY
+  in Q3 is the line to watch; some 2026 activity was pulled forward by election
+  results, which could flatter Q4 and soften Q1 2027.
 
-## The panel
+## THE FALLBACK
 
-- **A (earnings-momentum):** GS, conviction 8, runner-up BLK. Plan A (qualified on the Dec 9 Fed decision).
-- **B (setup/positioning skeptic):** BLK, conviction 7, runner-up GS. Plan B.
-- **C (quality/moat):** BNY, conviction 7, runner-up BLK. Plan A.
-- **D (contrarian/risk skeptic):** GS, conviction 6, runner-up BNY. Plan A (qualified on the Dec 9 Fed decision).
+If the print gaps down and the exit is ugly, this is a business worth owning
+for 18 months: the #1 M&A adviser for 20+ years (confirmed from GS's own
+earnings presentations), equities-trading leadership (GS led the top-5 US banks
+with >\\$19B equities revenue in 9M 2026, +57% YoY, per CNBC analysis),
+\\$4.10T AWM (+19% YoY), ROE 18.7–23.5%, ROTE 20.5–25.5%, a \\$5.00 quarterly
+dividend (~2.5% yield) and buybacks, at 10.8x forward. Irreplaceability is high
+— no customer can in-source a bulge-bracket franchise. The disaster case is a
+multi-year deal/trading drought, which the Dec 8 CFO remarks argue against.
+That said, Gate B says the fallback EV is only +6.9% — the fallback is sound
+as a business, but it is not a +15% return. Do not let it quietly become the
+plan.
 
-**Single-pick vote: GS 5–4 over BLK (weighted: GS 2 top picks + 1 runner-up;
-BLK 1 top + 2 runner-ups; BNY 1 top + 1 runner-up). Borda: GS 37** (4/4
-ballots, 2 #1 votes, avg place 1.75). The panel is split on the name and on
-the entry: A and D argued Plan A (qualified) for GS, B argued Plan B for GS
-and picked BLK, C picked BNY on the moat. The disqualifier checklist settles
-the split — boxes 2 and 5 are ticked, so Plan A is not available regardless of
-the vote. GS wins the name; Plan B wins the entry. B's BLK is the honest
-counterweight: the best reaction record in the field with the implied move
-*smaller* than its own average absolute move — and the date is unresolved,
-which is exactly why it does not win.
+## SCENARIOS & EXPECTED VALUE (12–18 month fallback)
 
-## Screen metrics (GS, from shortlist_2026-12-09.json)
+Bottoms-up on the business's drivers, anchored to the trailing-four-quarter
+baseline (9M 2026 EPS \\$55.54; FY2026 ~\\$71.1–71.4; FY2027 consensus
+~\\$74.61). Labelled research scenarios, not guarantees.
 
-Price \$806.23 (Dec 8 close). Market cap \$231.2B. Composite 0.852 (field #1).
-EPS beats 4/4, avg surprise +25.4%, surprise trend +23.5. Revenue growth TTM
-+22.5%, latest quarter +23.0%, rev_accel +0.005. EPS YoY +38.9%. Beat-up rate
-75%, reaction avg move +2.6%, avg abs move 3.5%, worst -2.0%. Forward P/E
-10.8x, trailing 11.5x, analyst upside +26.8%. Operating margin 39.5%, ROE
-17.7%. Dist to 52w high -30.1%. Earnings-quality
-flag LOW_CASH_CONVERSION — benign (bank balance-sheet flows).
+| scenario | price | % vs \\$801.50 | by when | what has to happen |
+|---|---|---|---|---|
+| Bear | \\$680 | −15.2% | 2027-Q2 | Print misses AND the miss reveals something structural: activity mean-reverts toward 2025 levels, the IB pipeline dries up, trading normalises down — a cyclical trough that lasts |
+| Base | \\$890 | +11.0% | 2027-Q2 | Business compounds roughly as the last four quarters did: FY2027 EPS ~\\$74.61 at ~12x |
+| Bull | \\$1,010 | +26.0% | 2027-Q3 | Beat-and-raise cadence continues, the multiple holds toward ~13.5x on FY2027 earnings |
 
-*This is research output, not financial advice. Dated 2026-12-09. Screen:
-output/earnings/shortlist_2026-12-09.json (generated 2026-12-09 09:44:30).
-Dossier: output/earnings/research_dossier_2026-12-09.md. Triage:
-output/earnings/parts/2026-12-09/triage.md. Ballots:
-output/earnings/parts/2026-12-09/ballot_{A,B,C,D}.md. Verification:
-output/earnings/parts/2026-12-09/verification.md. Ranking:
-output/earnings/final_ranking_2026-12-09.md.*
+Probabilities (with reasoning, never a default 25/50/25): bear 30% — the
+recent tape (−30% off highs, Q3's flat close on a blowout) says the market is
+already pricing a cooldown, and a soft backlog remark is a live risk; base
+45% — the run-rate supports FY2027 at ~\\$18.7/quarter and the franchise is
+intact; bull 25% — a re-rating needs both the print *and* the pipeline to
+confirm, and the market has refused to pay for beats twice in a row.
+
+**Expected value:** EV = 0.30 × 680 + 0.45 × 890 + 0.25 × 1010 = **\\$857.00**,
+**+6.9%** over the current price. **Gate B: does NOT clear +15% — NO SAFE
+FALLBACK** (see the warning at the top).
+
+**Market-implied scenario:** the current price sits between bear and base,
+closer to base — the market is pricing a cooldown, not a collapse, and the
+stock trades well below the \\$1,022.67 analyst mean target.
+
+## KEY SWING FACTORS
+
+1. **IB backlog tone on the Jan 19 call** — the single variable that decides
+   whether a beat pays or not (Q1 and Q3 templates).
+2. **Equities trading revenue** — +72% YoY in both Q2 and Q3; a normalisation
+   here is the biggest EPS risk.
+3. **FICC** — flat YoY in Q3; a second flat quarter would erase the revenue
+   beat.
+4. **Opex** — +20% YoY in Q3; expense creep against a normalising revenue line
+   compresses the beat.
+5. **The FY2027 bar itself** — \\$74.61 implies only +3–4% growth; a print
+   that reaffirms the H2-2026 run-rate keeps it alive, a soft tone kills it.
+
+## EPIC DRIVER TABLE
+
+| driver | Effect | Predictability | Independence | Consensus-gap |
+|---|---|---|---|---|
+| 12/12 beat streak at +25.4% avg surprise vs a flat bar | ✓ | ✓ | ✓ | The market prices GS as peak-cycle trading; the streak says the bar is set low |
+| Washout valuation (10.8x, −30% off highs) into a confirmed Jan 19 print | ✓ | ✓ | — | The tape says cooldown; the CFO says robust pipeline — one of them is wrong |
+| Backlog tone as the real guide (no numeric guide exists) | ✓ | — | ✓ | The market pays for composition, not the headline — Q3 proved it |
+
+Why these drivers beat the deprioritised ones: the dividend/buyback story and
+the AWM growth are real but slow-moving; they do not decide a January print.
+The three above are the only ones that move the stock in the event window.
+
+## SIZING NOTE (from POLICY.md)
+
+The owner's pre-committed policy, applied with this pick's numbers — not
+personalised advice. EV \\$857.00, price \\$801.50, bear \\$680:
+
+- `raw = (857.00 / 801.50 − 1) / (1 − 680 / 801.50) = 0.0692 / 0.1516 = 0.457`
+- `size = min(5%, 2.5 × 0.457) = 1.14%` of investable capital
+- Earnings per-pick cap is **2%** (POLICY.md §1.5), so 1.14% stands
+- **Halved** for earnings (applies to every pick in this mode by construction):
+  **0.57%**
+- **Halved again** (pilot regime, POLICY.md §1.4): **0.29%** of investable capital
+
+The halving is not a penalty for this doctrine but the reason it is survivable:
+at a ~54% beat-to-up rate and a 5.9% average absolute move, the edge is thin,
+and the 2% cap → halved → halved again **is** the risk control. **One earnings
+position at a time** — see the BNY conflict note at the top. Cash-only; no
+leverage (POLICY.md §2).
+
+## HOLDING PERIOD & EXIT PLAN
+
+- **Holding period:** days, not quarters. Plan B: enter Jan 20 on the three
+  triggers; hold the drift 20–40 sessions; exit early the moment the stock
+  closes back below its reaction-day close.
+- **Targets with timing:** base target \\$890 by ~2027-Q2; bull target \\$1,010
+  by ~2027-Q3 if the beat-and-raise cadence continues and the multiple holds;
+  exit if any thesis-break trigger fires (below).
+- **The event exit rule governs this position, NOT the bear target.** The
+  ledger's `bear_target` (\\$680) is the fallback bear case 12–18 months out,
+  recorded so the scorecard stays consistent; the real risk control is the
+  exit rule above, which no script can enforce.
+
+**Thesis-break exit triggers** — observable events meaning "cancel the trade,
+do not size down": the report date moving (a delayed filing is a red flag in
+itself); a negative pre-announcement; a peer's print revealing a sector-wide
+problem; an estimate revision wave downward in the final two weeks; a CFO
+departure before the print.
+
+**Leverage-safety note:** a single-session gap of 10–20% is a normal outcome
+in this mode, not a tail — this is the mode where leverage is most obviously
+destructive. Cash-only per POLICY.md §2. This is risk education, not a
+personalised leverage recommendation.
+
+## KEY RISKS
+
+- **The trap (priced-in print):** a beat with a soft backlog remark is the
+  loss case — Q1 and Q3 both did exactly this. The checklist already prices
+  this in by forcing Plan B.
+- **FICC disappointment** erasing the revenue beat.
+- **Pulled-forward activity:** Coleman admitted some 2026 activity was pulled
+  forward by election results — Q4 could flatter and Q1 2027 soften.
+- **Opex creep** (+20% YoY in Q3) against normalising revenue.
+- **BLK/BNY date and flow risk does not apply to GS** — GS's date is confirmed
+  — but a weak bank print elsewhere in the January wave could set the tone.
+
+## WHAT WAS VERIFIED
+
+Phase 3.5 verification (`output/earnings/parts/2026-12-10/verification.md`),
+independent subagent, primary sources where possible:
+
+- **GS (winner) — all 5 claims CONFIRMED.** Date from GS's own Dec 18, 2025
+  press release (Tue Jan 19, 2027, BMO, 7:30am results / 9:30am call). Zacks
+  consensus \\$15.53 / \\$17.23B confirmed (Dec 7 vintage). Q1 2027 \\$19.55
+  and FY2027 \\$74.61 reproduce exactly. Q3 reaction −0.2% and Q2 +9%
+  confirmed. #1 M&A confirmed from GS's own earnings presentations;
+  equities-trading leadership confirmed (GS led the top-5 US banks with
+  >\\$19B equities revenue in 9M 2026, +57% YoY, per CNBC analysis).
+- **BLK — 4 of 5 confirmed; the DATE is UNVERIFIED and must NOT be traded on.**
+  No BlackRock company confirmation exists (IR events page lists no Q4 2026
+  event); the split has widened to three dates (Jan 13 / Jan 14 / Jan 21) and
+  aggregator weight has shifted toward Jan 21 since the dossier. The \\$15.53
+  EPS identical to GS's is real, not a dossier error. AUM \\$15.49T / \\$205B
+  inflows confirmed from BLK's own Q3 release.
+- **BNY — all 5 claims CONFIRMED.** Date from the Aug 4, 2026 company PR (Fri
+  Jan 15, 2027, BMO, 6:30am/11am). Zacks \\$2.37 / \\$5.75B, Q1 2027 \\$2.47,
+  FY2027 \\$10.42 confirmed. Q3 +3.2% and Q2 +5.1% reactions confirmed; three
+  straight guide raises confirmed; largest-custodian moat confirmed (BNY's own
+  page: "\\$63.4T AUC/A… world's largest global custodian").
+- **Screen-data correction:** the screen's GS `reaction_last4` flips the sign
+  of Q1 2026 (+2% screen vs −1.9% researched), overstating the beat-up rate
+  (0.75 screen vs 2/4 researched). BLK's screen Q3 entry (+4%) is a 2-day
+  move, not the +0.7% print-day close. The dossier's researched series is
+  preferred throughout this writeup. No headline claim was CONTRADICTED; no
+  blocker to publishing the GS pick.
+
+## THE PANEL
+
+- **A (earnings-momentum):** GS, Plan A (marginal), conviction 7/10. Runner-up
+  BLK.
+- **B (setup/positioning skeptic):** GS, Plan A (marginal), conviction 6/10.
+  Runner-up BLK.
+- **C (quality/moat):** BLK, Plan B, conviction 6/10. Runner-up BNY.
+- **D (contrarian/risk skeptic):** GS, Plan A (marginal), conviction 6/10.
+  Runner-up BAC.
+
+Adjudication: GS wins the single-pick vote 3–1 and the Borda tally (38 pts vs
+BLK 35, BNY 30). The panel's Plan A case is real — washout pricing, a flat bar,
+a 12/12 beat record — but the disqualifier checklist (boxes 2 and 5 ticked)
+overrules it: the most recent beat closed flat and the expected move sits
+inside the name's own average absolute move. GS publishes as a Plan B pick.
+C's BLK case (best moat, cleanest reactions) is respected in the ranking but
+cannot be the pick: its date is unverified and the market yawns at its beats
+(+0.7% on a +11% print).
+
+## SCREEN METRICS (GS, from shortlist_2026-12-10.json)
+
+Price \\$801.50 (Dec 9 close); market cap \\$231.2B; composite 0.852 (rank 1 of
+9); 4/4 beats, avg surprise +25.4%, surprise trend +23.5; beat-up rate 0.75
+(screen — see the correction above); reaction avg +2.6%, avg abs 3.5%, worst
+−2.0% (screen); ret_21d −6.3%, run-into-print flag False; dist to 52w high
+−29.3%, dist to SMA200 −14.1%; forward PE 10.8x; analyst mean target
+\\$1,022.67; operating margin 39.5%; ROE 17.7%; TTM revenue growth +22.5%;
+earnings-quality flag `LOW_CASH_CONVERSION` — benign for a dealer bank (see
+"Why the beats are real").
+
+## CLOSE-ROW BACKLOG (owner action)
+
+Before publishing, the ledger was checked for prior earnings picks whose print
+has already happened and which still have no `kind=close` row. Only **one**
+earnings close row exists in the entire ledger (PAYX, picked 2026-09-22, closed
+2026-09-23). **22 distinct single picks** have prints that already happened
+with no close row; the most recent are **A (print Nov 23), ADSK (Nov 24),
+VEEV (Nov 25 and Dec 3), NTAP (Dec 1)** — plus all earlier single picks (PEP,
+GS, BLK, BAC, BNY, CME, APH, FSLR, CAT, BMY, REGN, IDXX, AME, Q, CPAY, PH,
+OXY) and all rank-10 rows. The owner writes close rows when acting on
+scorecard alerts; this run writes none. Every earnings pick in this run must
+produce a `kind=close` row with `exit_reason=event_exit` within days of its
+print (Plan A) or at the end of its drift horizon (Plan B) — GS's close row is
+due after the Jan 19 print / Jan 20 entry window.
+
+## DISCLAIMER
+
+This is research output, not financial advice. Dated 2026-12-10. All scenario
+numbers are research estimates, not guarantees. The pre-registered prediction
+(up +2.7% vs 3.5% implied) is the panel's call on the reaction, recorded so the
+close row can score it — it is not a promise the stock moves that way.
