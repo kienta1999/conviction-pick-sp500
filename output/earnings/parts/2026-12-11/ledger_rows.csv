@@ -1,0 +1,78 @@
+2026-12-11,earnings,single,1,BLK,1134.03,1240,2027-Q2,1420,2027-Q3,,"Borda winner (37 pts, 3/4 #1, avg place 1.75); A+B+C pick BLK (conv 7/6/6), D NO TRADE actionable with GS queue; 8/8 beats +9.6% surprise, beat-up 87.5%, framework only raised; queued Plan B - Gate A1 boxes 4+5 ticked (date UNCONFIRMED Jan 13/14/21 split; exp move +1.4% inside 4.59% avg abs) - NO Plan A. Gate B EV +7.7% - NO SAFE FALLBACK. Bear target is fallback bear, NOT stop (event exit rule governs); CONFLICT: standing GS (Dec 8-10) and BNY (Dec 5-7) Plan B queues overlap January - one earnings position at a time; verification: BLK claims confirmed, date unconfirmed; BNY date corrected to company-CONFIRMED Jan 15",output/earnings/final_pick_2026-12-11.md,950,2027-Q2,0.25,0.45,0.3,1221.5,2027-01-14,,,,up,1.4,4.6
+2026-12-11,earnings,rank10,1,BLK,1134.03,1240,2027-Q2,1420,2027-Q3,,"Borda 37 (4/4, 3 #1, avg place 1.75); 8/8 beats, beat-up 87.5%; queued Plan B, Gate A1 boxes 4+5 ticked, date unconfirmed; EV +7.7% NO SAFE FALLBACK; pre-registered up +1.4% vs 4.6% implied",output/earnings/final_ranking_2026-12-11.md,950,2027-Q2,0.25,0.45,0.3,1221.5,2027-01-14,,,,up,1.4,4.6
+2026-12-11,earnings,rank10,2,BNY,143.59,157,2027-Q2,180,2027-Q3,,"Borda 36 (4/4, 0 #1, avg place 2.00); 8/8 beats, guide raised 3x in 2026, date company-CONFIRMED Jan 15 (dossier corrected); Plan B; EV +6.7% below guardrail; pre-registered up +0.7% vs 3.0% implied",output/earnings/final_ranking_2026-12-11.md,125,2027-Q2,0.3,0.45,0.25,153.15,2027-01-15,,,,up,0.7,3.0
+2026-12-11,earnings,rank10,3,GS,801.5,890,2027-Q2,1010,2027-Q3,,"Borda 33 (4/4, 1 #1, avg place 2.75); 8/8 beats +25.4% surprise, Q3 +32% beat sold -0.2%; date CONFIRMED Jan 19 BMO; Plan B; EV +6.9% below guardrail; pre-registered up +2.7% vs 3.5% implied",output/earnings/final_ranking_2026-12-11.md,680,2027-Q2,0.3,0.45,0.25,857.0,2027-01-19,,,,up,2.7,3.5
+2026-12-11,earnings,rank10,4,BAC,46.54,,,,,,"Borda 20 (4/4, avg place 6.00); washed out 8.8x fwd, pre-guided Dec 9, 2027 NII guide assumes 3 hikes; Plan B",output/earnings/final_ranking_2026-12-11.md,,,,,,,2027-01-15,,,,,,
+2026-12-11,earnings,rank10,5,MMM,191.08,,,,,,"Borda 19 (4/4, avg place 6.25); FY27 guide initiation print, guide-risk 7/10, date estimated; Plan B",output/earnings/final_ranking_2026-12-11.md,,,,,,,2027-01-19,,,,,,
+2026-12-11,earnings,rank10,6,CTAS,220.14,,,,,,"Borda 18 (4/4, avg place 6.50, tie broken sooner print); only actionable name but priced-in print 35.8x, UniFirst FTC suit; Plan B only, no pre-position",output/earnings/final_ranking_2026-12-11.md,,,,,,,2026-12-17,,,,,,
+2026-12-11,earnings,rank10,7,PAYX,115.92,,,,,,"Borda 18 (4/4, avg place 6.50); beat-and-drop record beat-up 57.1%, receivables flag benign; Plan B",output/earnings/final_ranking_2026-12-11.md,,,,,,,2026-12-22,,,,,,
+2026-12-11,earnings,rank10,8,PG,176.77,,,,,,"Borda 18 (4/4, avg place 6.50); quality at 52w high, priced-in 8/10, date estimated; Plan B",output/earnings/final_ranking_2026-12-11.md,,,,,,,2027-01-22,,,,,,
+2026-12-11,earnings,rank10,9,FAST,53.04,,,,,,"Borda 17 (4/4, avg place 6.75); ~0% surprises sold on prints, 36.5x above target, date estimated; Plan B",output/earnings/final_ranking_2026-12-11.md,,,,,,,2027-01-19,,,,,,
+# NEEDS_CLOSE_ROWS_BELOW_DO_NOT_APPEND_AS_IS exit_price is owner fill, not fabricated; kind=close, exit_reason=event_exit, date/mode/ticker copy original pick row
+# NEEDS_CLOSE date=2026-09-17 ticker=FSLR print=2026-10-29 price_at_pick=201.16 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-09-21 ticker=GS print=2026-10-13 price_at_pick=942.00 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-09-28 ticker=PEP print=2026-10-08 price_at_pick=128.63 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-09-29 ticker=PEP print=2026-10-08 price_at_pick=128.5 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-09-30 ticker=PEP print=2026-10-08 price_at_pick=128.50 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-10-01 ticker=PEP print=2026-10-08 price_at_pick=125.60 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-10-02 ticker=PEP print=2026-10-08 price_at_pick=125.60 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-10-04 ticker=BLK print=2026-10-14 price_at_pick=1059.63 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-10-03 ticker=GS print=2026-10-13 price_at_pick=896.67 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-10-05 ticker=BLK print=2026-10-14 price_at_pick=1059.63 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-10-06 ticker=BNY print=2026-10-15 price_at_pick=143.75 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-10-07 ticker=BLK print=2026-10-14 price_at_pick=1066.45 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-10-08 ticker=BLK print=2026-10-14 price_at_pick=1066.45 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-10-09 ticker=BLK print=2026-10-14 price_at_pick=1079.42 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-10-10 ticker=BNY print=2026-10-15 price_at_pick=142.71 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-10-11 ticker=BLK print=2026-10-14 price_at_pick=1082.39 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-10-12 ticker=BAC print=2026-10-14 price_at_pick=54.32 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-10-13 ticker=CME print=2026-10-21 price_at_pick=277.24 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-10-14 ticker=CME print=2026-10-21 price_at_pick=277.24 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-10-15 ticker=CME print=2026-10-21 price_at_pick=278.03 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-10-16 ticker=CME print=2026-10-21 price_at_pick=278.03 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-10-17 ticker=CME print=2026-10-21 price_at_pick=278.03 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-10-18 ticker=APH print=2026-10-28 price_at_pick=79.35 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-10-19 ticker=CAT print=2026-10-29 price_at_pick=730.76 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-10-21 ticker=APH print=2026-10-28 price_at_pick=79.69 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-10-22 ticker=BMY print=2026-10-29 price_at_pick=62.60 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-10-23 ticker=BMY print=2026-10-29 price_at_pick=63.00 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-10-24 ticker=BMY print=2026-10-29 price_at_pick=63.0 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-10-25 ticker=BMY print=2026-10-29 price_at_pick=61.48 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-10-26 ticker=AME print=2026-11-03 price_at_pick=244.69 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-10-27 ticker=APH print=2026-10-28 price_at_pick=76.03 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-10-28 ticker=REGN print=2026-10-30 price_at_pick=803.37 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-10-29 ticker=Q print=2026-11-04 price_at_pick=122.79 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-10-30 ticker=CPAY print=2026-11-04 price_at_pick=397.97 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-10-31 ticker=PH print=2026-11-05 price_at_pick=911.92 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-11-01 ticker=CPAY print=2026-11-04 price_at_pick=400.94 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-11-02 ticker=IDXX print=2026-11-02 price_at_pick=551.21 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-11-03 ticker=PH print=2026-11-05 price_at_pick=899.82 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-11-04 ticker=PH print=2026-11-05 price_at_pick=899.82 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-11-05 ticker=PH print=2026-11-05 price_at_pick=910.19 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-11-06 ticker=OXY print=2026-11-09 price_at_pick=56.36 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-11-07 ticker=NTAP print=2026-12-01 price_at_pick=169.38 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-11-08 ticker=OXY print=2026-11-09 price_at_pick=56.38 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-11-09 ticker=ADSK print=2026-11-24 price_at_pick=261.72 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-11-10 ticker=NTAP print=2026-12-01 price_at_pick=174.95 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-11-11 ticker=NTAP print=2026-12-01 price_at_pick=174.95 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-11-12 ticker=VEEV print=2026-11-25 price_at_pick=304.77 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-11-13 ticker=ADSK print=2026-11-24 price_at_pick=260.01 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-11-14 ticker=A print=2026-11-23 price_at_pick=173.96 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-11-15 ticker=A print=2026-11-23 price_at_pick=173.96 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-11-16 ticker=A print=2026-11-23 price_at_pick=173.96 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-11-17 ticker=A print=2026-11-23 price_at_pick=173.96 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-11-18 ticker=ADSK print=2026-11-24 price_at_pick=255.22 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-11-19 ticker=VEEV print=2026-12-03 price_at_pick=288.41 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-11-20 ticker=VEEV print=2026-12-03 price_at_pick=262.92 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-11-21 ticker=ADSK print=2026-11-24 price_at_pick=244.48 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-11-22 ticker=VEEV print=2026-12-03 price_at_pick=266.22 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-11-23 ticker=VEEV print=2026-12-03 price_at_pick=266.22 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-11-24 ticker=VEEV print=2026-12-03 price_at_pick=268.65 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-11-25 ticker=VEEV print=2026-12-03 price_at_pick=268.65 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-11-26 ticker=VEEV print=2026-12-03 price_at_pick=271.90 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-11-27 ticker=VEEV print=2026-12-03 price_at_pick=271.90 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-11-28 ticker=VEEV print=2026-12-03 price_at_pick=271.60 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-11-29 ticker=VEEV print=2026-12-03 price_at_pick=271.60 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-11-30 ticker=VEEV print=2026-12-03 price_at_pick=271.60 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-12-01 ticker=VEEV print=2026-12-03 price_at_pick=271.60 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
+# NEEDS_CLOSE date=2026-12-02 ticker=VEEV print=2026-12-03 price_at_pick=271.6 exit_price=OWNER_FILL exit_date=OWNER exit_reason=event_exit
