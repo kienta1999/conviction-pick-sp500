@@ -1,3 +1,5 @@
+> Run by: Muse Spark (unknown) — full panel
+
 # momentum consensus — as of 2026-12-12 (5 runs: 2026-12-08 → 2026-12-12)
 
 **Consensus top 3:** GE, AMZN, WST

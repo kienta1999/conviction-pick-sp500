@@ -1,3 +1,5 @@
+> Run by: Muse Spark (unknown) — full panel
+
 # dip consensus — as of 2026-12-12 (5 runs: 2026-12-08 → 2026-12-12)
 
 **Consensus top 3:** KLAC, VRT, CAT
