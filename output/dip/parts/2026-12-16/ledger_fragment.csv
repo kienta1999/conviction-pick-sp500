@@ -1,0 +1,12 @@
+date,mode,kind,rank,ticker,price_at_pick,base_target,base_by,bull_target,bull_by,exit_price,thesis,source,bear_target,bear_by,p_bear,p_base,p_bull,ev_price,next_earnings,size_pct,exit_date,exit_reason,event_pred_dir,event_pred_move,event_implied_move
+2026-12-16,dip,single,1,NVDA,123.62,200,2027-Q4,250,2028-Q2,,Governance/export overhang discount on accelerating orders; trap flag controls/accruals,output/dip/final_pick_2026-12-16.md,105,2027-Q4,0.3,0.45,0.25,184.00,2027-02-24,,,,,,
+2026-12-16,dip,rank10,1,NVDA,123.62,200,2027-Q4,250,2028-Q2,,Governance/export overhang discount on accelerating orders; trap flag controls/accruals,output/dip/final_ranking_2026-12-16.md,105,2027-Q4,0.3,0.45,0.25,184.00,2027-02-24,,,,,,
+2026-12-16,dip,rank10,2,MSFT,428.19,560,2027-Q4,680,2028-Q2,,Azure/backlog intact; capex-optics dip,output/dip/final_ranking_2026-12-16.md,370,2027-Q4,0.3,0.45,0.25,533.00,2027-01-27,,,,,,
+2026-12-16,dip,rank10,3,BKNG,151.40,205,2027-Q4,245,2028-Q2,,AI fear contradicted by referral data; agent-toll flag,output/dip/final_ranking_2026-12-16.md,95,2027-Q4,0.2,0.55,0.25,193.00,2027-02-24,,,,,,
+2026-12-16,dip,rank10,4,AVGO,348.12,,,,,,Beat-and-raise sold on multiple; guarantee tail,output/dip/final_ranking_2026-12-16.md,,,,,,,2027-03-03,,,,,,
+2026-12-16,dip,rank10,5,VRT,170.58,,,,,,Beat-and-raise sold on permitting politics,output/dip/final_ranking_2026-12-16.md,,,,,,,2027-02-10,,,,,,
+2026-12-16,dip,rank10,6,GOOGL,266.59,,,,,,Cloud surge vs search monetisation fear,output/dip/final_ranking_2026-12-16.md,,,,,,,2027-02-03,,,,,,
+2026-12-16,dip,rank10,7,FIX,1091.75,,,,,,Backlog +90% stock halved net cash,output/dip/final_ranking_2026-12-16.md,,,,,,,2027-02-18,,,,,,
+2026-12-16,dip,rank10,8,KEYS,303.38,,,,,,Record orders supply-constrained,output/dip/final_ranking_2026-12-16.md,,,,,,,2027-02-23,,,,,,
+2026-12-16,dip,rank10,9,TPR,121.22,,,,,,Coach beat-and-raise holiday test,output/dip/final_ranking_2026-12-16.md,,,,,,,2027-02-04,,,,,,
+2026-12-16,dip,rank10,10,MU,739.65,,,,,,HBM oligopoly peak-earnings trap flag,output/dip/final_ranking_2026-12-16.md,,,,,,,2026-12-17,,,,,,
