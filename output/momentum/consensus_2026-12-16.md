@@ -1,3 +1,5 @@
+> Run by: Muse Spark (Muse Spark) — full panel
+
 # momentum consensus — as of 2026-12-16 (5 runs: 2026-12-12 → 2026-12-16)
 
 **Consensus top 3:** META, GE, LLY
