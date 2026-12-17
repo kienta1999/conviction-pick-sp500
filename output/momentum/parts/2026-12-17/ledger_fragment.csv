@@ -1,0 +1,12 @@
+date,mode,kind,rank,ticker,price_at_pick,base_target,base_by,bull_target,bull_by,exit_price,thesis,source,bear_target,bear_by,p_bear,p_base,p_bull,ev_price,next_earnings,size_pct,exit_date,exit_reason,event_pred_dir,event_pred_move,event_implied_move
+2026-12-17,momentum,single,1,MU,801.79,1125,2027-12,1425,2028-06,,Sold-out HBM and take-or-pay SCAs through 2030 priced as temporary cycle at 3.9x fwd PE; EV +32.7%,output/momentum/final_pick_2026-12-17.md,520,2027-12,0.25,0.45,0.3,1063.75,2026-12-17,,,,,,
+2026-12-17,momentum,rank10,1,MU,801.79,1125,2027-12,1425,2028-06,,"Sold-out HBM, SCAs through 2030, 3.9x fwd PE",output/momentum/final_ranking_2026-12-17.md,520,2027-12,0.25,0.45,0.3,1063.75,2026-12-17,,,,,,
+2026-12-17,momentum,rank10,2,LLY,1331.11,1520,2027-12,1750,2028-06,,"Incretin duopoly leader, volume runway, price erosion cap",output/momentum/final_ranking_2026-12-17.md,950,2027-12,0.2,0.5,0.3,1475.0,2027-02-03,,,,,,
+2026-12-17,momentum,rank10,3,META,677.91,840,2027-12,980,2028-06,,"Attention scarcity impressions+price up at 19.1x, capex flag",output/momentum/final_ranking_2026-12-17.md,540,2027-12,0.25,0.45,0.3,807.0,2027-01-27,,,,,,
+2026-12-17,momentum,rank10,4,VRTX,516.94,,,,,,"CF monopoly patents to 2039, saturation cap",output/momentum/final_ranking_2026-12-17.md,,,,,,,2027-02-11,,,,,,
+2026-12-17,momentum,rank10,5,WST,381.56,,,,,,"Filing-locked containment bottleneck to 2028, rich multiple",output/momentum/final_ranking_2026-12-17.md,,,,,,,2027-02-18,,,,,,
+2026-12-17,momentum,rank10,6,ANET,204.11,,,,,,"AI Ethernet surge, white-box bypass flag",output/momentum/final_ranking_2026-12-17.md,,,,,,,2027-02-09,,,,,,
+2026-12-17,momentum,rank10,7,EMR,156.92,,,,,,Hard backlog +11% and project funnel,output/momentum/final_ranking_2026-12-17.md,,,,,,,2027-02-02,,,,,,
+2026-12-17,momentum,rank10,8,REGN,1022.52,,,,,,"Dupixent #1 immunology at 14.1x, biosimilar erosion",output/momentum/final_ranking_2026-12-17.md,,,,,,,2027-01-28,,,,,,
+2026-12-17,momentum,rank10,9,APP,448.21,,,,,,"Price-led ad scarcity, platform trap flag",output/momentum/final_ranking_2026-12-17.md,,,,,,,2027-02-10,,,,,,
+2026-12-17,momentum,rank10,10,ABBV,284.5,,,,,,"Skyrizi/Rinvoq capture, patents 2033/37",output/momentum/final_ranking_2026-12-17.md,,,,,,,2027-02-03,,,,,,

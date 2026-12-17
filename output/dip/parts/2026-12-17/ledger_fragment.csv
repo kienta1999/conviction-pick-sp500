@@ -1,0 +1,12 @@
+date,mode,kind,rank,ticker,price_at_pick,base_target,base_by,bull_target,bull_by,exit_price,thesis,source,bear_target,bear_by,p_bear,p_base,p_bull,ev_price,next_earnings,size_pct,exit_date,exit_reason,event_pred_dir,event_pred_move,event_implied_move
+2026-12-17,dip,single,1,KLAC,140.91,195,2028-01,245,2028-06,,Process-control tollbooth halved while revenue/margin/guide rose; 2027 WFE >200B frame is catalyst,output/dip/final_pick_2026-12-17.md,105,2027-12,0.22,0.48,0.3,190.2,2027-01-28,,,,,,
+2026-12-17,dip,rank10,1,KLAC,140.91,195,2028-01,245,2028-06,,Process-control tollbooth halved while revenue/margin/guide rose; 2027 WFE >200B frame is catalyst,output/dip/final_ranking_2026-12-17.md,105,2027-12,0.22,0.48,0.3,190.2,2027-01-28,,,,,,
+2026-12-17,dip,rank10,2,MSFT,422.29,560,2028-01,660,2028-06,,Azure +48% and 677B RPO de-rated on OpenAI/capex fear; Jan print test,output/dip/final_ranking_2026-12-17.md,340,2027-12,0.18,0.52,0.3,550.4,2027-01-27,,,,,,
+2026-12-17,dip,rank10,3,AVGO,360.68,500,2028-01,620,2028-06,,Dec raise to 125B FY27 AI validates dip; concentration/guarantees cap,output/dip/final_ranking_2026-12-17.md,260,2027-12,0.28,0.47,0.25,462.8,2027-03-03,,,,,,
+2026-12-17,dip,rank10,4,BKNG,146.09,,,,,,Priced for AI stall not in take rate/room nights; front-door trap flag,output/dip/final_ranking_2026-12-17.md,,,,,,,2027-02-24,,,,,,
+2026-12-17,dip,rank10,5,GOOG,261.96,,,,,,Full AI stack at 17x forward; capex discipline gate Feb,output/dip/final_ranking_2026-12-17.md,,,,,,,2027-02-03,,,,,,
+2026-12-17,dip,rank10,6,NVDA,123.28,,,,,,Cheapest quality AI franchise; governance/legal/China tail flag,output/dip/final_ranking_2026-12-17.md,,,,,,,2027-02-24,,,,,,
+2026-12-17,dip,rank10,7,ISRG,407.17,,,,,,Installed surgical base; pricing cut and Hugo/OTTAVA competition,output/dip/final_ranking_2026-12-17.md,,,,,,,2027-01-21,,,,,,
+2026-12-17,dip,rank10,8,ODFL,162.42,,,,,,Best LTL operator net cash tonnage inflecting; recovery priced,output/dip/final_ranking_2026-12-17.md,,,,,,,2027-02-03,,,,,,
+2026-12-17,dip,rank10,9,VRT,181.13,,,,,,Orders/prepayments real; dual-sourced moat Feb conversion test,output/dip/final_ranking_2026-12-17.md,,,,,,,2027-02-10,,,,,,
+2026-12-17,dip,rank10,10,CRM,156.77,,,,,,Priced for seat death numbers disagree; agent trap flag leverage,output/dip/final_ranking_2026-12-17.md,,,,,,,2027-02-24,,,,,,
