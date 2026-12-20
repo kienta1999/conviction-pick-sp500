@@ -1,0 +1,40 @@
+> Run by: Muse Spark (unknown) — full panel
+
+# Agent C — Quality/moat and irreplaceability ballot — earnings 2026-12-20
+
+Lens: fallback first. I rank by margins, returns on capital, balance-sheet resilience, and whether customers could in-source, substitute, or route around the business with AI-native alternatives. The question is not only who beats, but who I would be happy stuck holding after a bad print. Research scores every kept name Plan B, so this is a Plan B watchlist/queue pick, not a buy-before-print call.
+
+## Ballot 1 — Single pick
+
+- **Top pick:** BNY — Plan B queue pick, confirmed BMO 2027-01-15.
+- **Runner-up:** MA — Plan B queue pick, estimated late-January/early-February date, not IR-confirmed.
+- **Thesis:** BNY is the best fallback-adjusted quality name in the kept 14: the world's largest custodian at about \$62.6T AUC/A, embedded in client operations with enormous switching costs that customers cannot credibly in-source and AI is being deployed inside the platform rather than routing around it. It pairs that irreplaceability with roughly 29-31% ROTCE, a 38.5-39% pre-tax margin, steady 12-13% revenue growth through 2026, and a forward P/E of 13.5 at \$140.61, below its own history and 14.3% below the 52-week high. The guide has been raised three times in 2026 and each raise was rewarded, while the print reaction record is unusually survivable, with 3.0% average absolute move and worst reaction only -2.0% in the screen. If the January print disappoints on 2027 outlook language, I am left holding a high-return custody toll with buybacks and a raised dividend, not a broken franchise.
+- **Key evidence:** Eight straight beats, beat-up rate 0.88, last four reactions +3%/+5%/+2%/+2%; Q3 2026 adjusted EPS \$2.37 versus \$2.26-2.27 consensus on revenue \$5.68B, with the FY26 guide raised again. Revenue grew +13%/+13%/+12% year on year in Q1-Q3 2026, fee revenue +12% in Q3, and NII +15% year on year in Q3 despite a sequential dip. Screen operating margin is 38.4%, forward P/E 13.5 versus trailing about 15.5x and 3y/5y average P/E about 16.0x/15.4x in the dossier. Capital return supports the fallback: \$10B buyback authorisation from April 2026 and dividend raised 19% to \$0.63. Moat/AI score in research is 8/10, with substitute risk framed as State Street/JPM custody competition and fee pressure, not disintermediation.
+- **Priced-in risk:** Medium — research priced-in 5/10. The stock is down 4.9% over 21 days and about 11% over three months to \$140.61, put/call open interest is put-heavy rather than euphoric, and the multiple is below own history; against that, it is still +21% over 12 months, consensus is anchored to a thrice-raised guide, and front-expiry options pricing in the dossier implies materially more movement than BNY's recent print history.
+- **The guide:** Next-quarter consensus is Q1 2027 EPS \$2.44 on revenue \$5.69B; FY27 consensus is EPS \$10.39 on revenue \$23.61B. Run-rate support for FY26 is strong: 9M26 revenue +12.6% and expenses +6.5% already reported, Q4 consensus revenue \$5.72B (+10.4% year on year) is consistent with the raised guide of revenue around the mid of +12-13%, NII +15%, expenses mid of +7-8%, and nearly 500bp of operating leverage, so no unseen acceleration is needed to land FY26. The stretch is FY27: EPS +10.6% on revenue +5.0% implies another year of roughly 500bp operating leverage against tougher comps and deposit/NII pressure. Beat-but-guided-soft loss case: an in-line or small-beat Q4 paired with a 2027 outlook below about +5% revenue growth or without continued operating leverage reads as the raise cycle ending; on a 3.0% average absolute reaction record that is roughly a -3% to -6% event loss, painful but exactly the stuck-holding case this lens accepts.
+- **Plan A/B justification:** Plan B, matching research. BNY is not actionable-now under the triage split because the confirmed 2027-01-15 print is still outside the roughly 10-day actionable window, and the FY27 guide is the real event. It becomes a stronger queue candidate, potentially Plan A on re-verification inside the window, if it dips toward about \$132 with the guide intact or if management pairs a beat/in-line Q4 with a 2027 outlook at or above consensus-implied leverage.
+- **Fallback 12-18mo:** Opportunity, not disaster. Even if custody fees compress in a market drawdown, NII cushions revenue, ROTCE near 29-31% funds buybacks, and the custody installed base does not churn quickly. The bear case is a slower, lower-multiple compounder at 13.5x forward earnings, not franchise impairment; that is the definition of an acceptable stuck holding for this lens.
+- **Event scenario %:** Beat-raise 35% / in-line 45% / miss or guide-soft 20%.
+- **Top risk:** The 2027 outlook disappoints the FY27 consensus leverage assumption, especially if NII falls sequentially again on deposit-margin compression while expense growth creeps above the 7-8% guide.
+- **Conviction:** 7/10 — high for a Plan B queue pick on fallback quality, capped because the print is a 2027-guide event and entry today is not Plan A.
+
+## Ballot 2 — Ranked top 10
+
+1. BNY — Irreplaceable custody, elite ROTCE, cheap
+2. MA — Purest network, sixty-percent margins
+3. BLK — Scale infrastructure, flows, Aladdin moat
+4. MS — Sticky wealth, de-rated quality compounder
+5. LLY — Molecule moat, superb margins, crowded
+6. PH — Certified components, aftermarket, accelerating organic
+7. LRCX — Physical bottleneck, net cash, cyclical
+8. GS — Franchise strength, peak-cycle earnings risk
+9. REGN — Antibody platform, cash-rich, vertical price
+10. IDXX — Recurring diagnostics annuity, extreme multiple
+
+### Top 3 detail
+
+- **BNY:** Record/setup is eight straight beats, beat-up rate 0.88, last four reactions +3%/+5%/+2%/+2%, confirmed 2027-01-15 BMO, and a thrice-raised FY26 guide that 9M run-rate already supports. Guide risk is concentrated in the first 2027 outlook versus FY27 consensus EPS \$10.39 on revenue \$23.61B, priced-in risk is medium at 5/10 and 13.5x forward earnings, and rough event moves are about +3% on beat-raise versus -3% to -6% on beat-but-guided-soft. Plan B queue pick; re-verify inside the actionable window or on a dip toward about \$132.
+- **MA:** Record/setup is the purest moat in the field — two-network acceptance, tokenisation, fraud/security and services layers, 60.1% screen operating margin, eight straight beats, beat-up rate 0.75, and only 2.8% average absolute reaction, so cost-to-be-wrong is low. The risk is the debut 2027 guide against FY27 consensus EPS \$23.15 on revenue \$41.95B after a rotation re-rating to 28.2x forward earnings, with priced-in 6.5/10 and an unconfirmed date window spanning about a week; rough moves are about +3% on a validating guide versus -4% on a guide that drops the "high end" qualifier, matching the Q1 2026 beat-and-fall precedent. Plan B; it would need a pullback toward \$600-620 or a confirmed date plus double-digit cross-border evidence to argue Plan A.
+- **BLK:** Record/setup is moat 9/10 infrastructure — \$15.5T AUM, iShares scale, Aladdin, organic base-fee growth 8%/8%/11% through 2026, adjusted operating margin expanding to 47.8% in Q3, eight straight beats with beat-up rate 0.88 and reactions mostly +3% to +7%. Guide risk is not a formal guide but stale-high FY27 consensus after the December reset, plus HPS private-credit gating optics and \$5.9B contingent consideration, with priced-in 5/10 at 17.2x forward earnings and an unconfirmed January date; rough moves are about +4% on strong flows versus -5% if 2027 language resets. Plan B; happy to be stuck holding the franchise, unwilling to pre-pay for December-exposed AUM and performance fees before the date and outlook are confirmed.
+
+- **Left out:** APH, CPAY, PAYX and PFE — APH and CPAY have real substitutes or AI-platform threats and full prices, PAYX faces AI-enabled entrants with core growth near +4% and beats not rewarded, and PFE's patent-cliff moat at 5/10 fails this lens despite a cheap multiple.
