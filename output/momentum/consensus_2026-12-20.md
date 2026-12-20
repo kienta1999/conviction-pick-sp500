@@ -1,3 +1,5 @@
+> Run by: Muse Spark (unknown) — full panel
+
 # momentum consensus — as of 2026-12-20 (5 runs: 2026-12-16 → 2026-12-20)
 
 **Consensus top 3:** MU, META, ANET
