@@ -1,0 +1,91 @@
+> Run by: Muse Spark (unknown) — full panel
+
+# Earnings research batch 1 — RUN_DATE 2026-12-21
+
+Screen prices/metrics: shortlist_2026-12-21.json (generated 2026-12-21). Consensus sources differ by provider/as-of; ranges shown where they conflict. Adjusted EPS unless stated GAAP. Options-implied for January names: not found reliably as of 2026-12-21 except noted; do not treat generic ±12% web claims as verified.
+
+## PAYX — Paychex (screen rank 32, price USD 109.81, fwd P/E 17.2)
+
+1. **Date: CONFIRMED, BMO Tue 2026-12-22**, fiscal Q2 2027 ended 2026-11-30, call 09:30 ET. Company GlobeNewswire/IR release 2026-12-08.
+2. **Consensus:** EPS USD 1.28–1.29, revenue USD 1.62–1.64bn (Zacks updated 2026-12-11 / preview 2026-12-18: 1.29 / ~1.64bn, +5.2% y/y; MarketBeat 2026-12-15: 1.27 / 1.62bn). Whisper USD 1.30 (Earnings Whispers via Finviz preview, Dec 2026). Revisions: Zacks Earnings ESP −2.65%, Rank 4 Sell (2026-12-18) — most-recent estimates below consensus; no upward revision wave.
+3. **Last 4 prints** (EPS/rev vs cons.; guide; reaction = screen last4 / close):
+   - Q1 FY27 2026-09-23: 1.34 vs 1.32–1.33 (+0.8–1.5%), rev 1.631bn vs ~1.62–1.63bn (+0.2–0.8%); FY guide reaffirmed, PEO + client-fund interest raised; **−8.8%**.
+   - Q4 FY26 2026-06-24: 1.32 vs 1.31 (+0.8%), rev 1.606bn vs 1.60bn (+0.3%); initial FY27 guide rev +5–6%, adj EPS +7–9%; **−1.7%**.
+   - Q3 FY26 2026-03-25: 1.71 vs 1.67 (+2.4%), rev 1.81bn vs 1.78bn (+1.5%); FY26 guide reaffirmed, client-fund interest raised; **+3.0%**.
+   - Q2 FY26 2025-12-19: 1.26 vs 1.23 (+2.4%), rev 1.56bn vs 1.55bn (+0.3%); FY26 adj EPS guide raised to +10–11%, rev guide steered low-end; **−1.7%**.
+   Screen: beats 4/4, avg surprise +1.80%, beat→up only 57%, avg abs move 4.13%, worst −9.4%.
+4. **Trend:** Rev y/y decelerating post-Paycor annualisation: +18.3% Q2 FY26, +19.9% Q3, +12.5% Q4, +5.9% Q1 FY27 (1.631bn). Adj op margin Q1 FY27 42.0% vs 40.7% y/y; GAAP op margin 38.0% vs 35.2% (company release 2026-09-23). Management Solutions +4% Q1 (below FY 5–6% guide), PEO/Insurance +12% to USD 367.6m, client-fund interest +5% to USD 49.8m.
+5. **THE GUIDE:** (a) Yes — granular FY guide + occasional next-quarter steer. FY27: rev +5–6%, Mgmt Solutions +5–6%, PEO/Insurance +7–8% (raised Sep from 6–7%), client-fund interest USD 200–210m (raised from 195–205m), adj op margin ~44%, adj EPS +7–9% (= ~USD 5.90–6.01), tax ~24%. Q2 steer: rev ~+4%, adj op margin ~40% (tough comp: prior-year one-offs). (b) Consensus next q (Q3 FY27) EPS 1.87 / rev 1.91bn; FY27 EPS 5.95 / rev 6.86bn (Zacks 2026-12-11) — mid-guide EPS, low-end rev. (c) Run-rate tension: Q2 consensus rev +5.2% sits **above** company ~4% steer; FY rev guide needs H2 acceleration (Mgmt Solutions from +4% to 5–6%) not yet shown. (d) Guide history: FY26 adj EPS guide raised Sep 2025 (9–11%) and Dec 2025 (10–11%), reaffirmed Mar 2026; FY27 set Jun 2026, reaffirmed Sep 2026 with segment raises — raises did **not** reliably lift stock (−8.8% on Sep reaffirm+raise). No cuts found last 8 quarters. (e) No between-quarter raise found. Segment: Oct PEO enrollment window inside this quarter; Paycor synergies ~USD 100m targeted.
+6. **Priced-in:** ret_21d −3.4%, 1m ~−2.5 to −3.4%, 3m ~−4.5%, 6m +16.8% screen / +11.8% Finnhub, −12.9% vs 52w high (127.98 on 2026-09-01). Fwd P/E 17.2 screen (18.1–18.9 other providers) vs 5y median P/E ~26–27 — de-rated, not crowded on multiple. Options-implied ±8.0% as of 2026-12-18 (EarningsWatcher) vs screen avg abs 4.13% and 10y avg ±5.1% — options price a **bigger** move than history; another provider ±4.4%, so treat 8% as upper read. IV rank flagged high.
+7. **Moat/AI 7/10:** payroll/HR/PEO switching costs, compliance, ~840k SMB clients, float; AI (WISE agents) is cost/productivity lever but also the disruption narrative for seat-based HCM and ADP competition. −15% gap held 18mo: opportunity if guide intact (44% adj margin, cash conversion CFO/NI 1.25 screen, no quality flags); disaster only if SMB employment/retention breaks.
+8. **Print risks:** rev miss vs above-guide consensus; Mgmt Solutions staying ~4%; client-fund interest −10% y/y expected (Zacks est USD 48.6m); PEO medical/enrollment commentary; FY guide trim disguised as reaffirm; beat-and-fall pattern (3 of last 4 down).
+9. **Scores: beat-likelihood 6, guide-risk 7 (HIGH=BAD), priced-in 5.** Verdict: small-beat machine whose guide/reaction record, not EPS, is the risk.
+10. **Plan B** (enter after beat+guide hold/raise+up session). Plan A only if pre-print price fell enough to discount a guide trim and position sized for ±8% implied — not the case one day out.
+
+## BLK — BlackRock (screen rank 3, price USD 1,106.31, fwd P/E 17.2)
+
+1. **Date: ESTIMATED / CONFLICT — load-bearing.** Screen says 2027-01-14 BMO; Finviz/Stocknear also Jan 14 est., but Zacks (updated 2026-12-18), TradingView and Arincen say **2027-01-21 estimated**, and no company IR confirmation of either date was found (latest IR item found: CFO at Goldman conference 2026-12-08). Treat Jan 14 as **unconfirmed, possibly a week early**; verify on IR before any hold-through decision.
+2. **Consensus Q4 2026:** EPS USD 15.28–15.47 (Finviz 15.47; Zacks 2026-12-18 15.41; Arincen 15.28), revenue USD 7.92–7.98bn. Revisions **down** last 30d: Zacks 15.53 (2026-11-30/12-02) → 15.49 (12-11) → 15.41 (12-18), ESP −0.88%; 4-week revisions 1 up / 2 down (RightTrader). Whisper: not found.
+3. **Last 4 prints:**
+   - Q3 2026 2026-10-14: adj EPS 15.93 vs 14.32 (+11.2%; GAAP 10.57), rev 7.75bn vs 7.42bn (+4.5%); formal guide reaffirmed (tax/G&A/buyback); **+0.7%**.
+   - Q2 2026 2026-07-15: 13.91 vs 12.69 (+9.6%), rev 7.08bn vs 6.73bn (+5.3%); buyback guide raised/reaffirmed ≥USD 550m/qtr; **+6.3–6.6%**.
+   - Q1 2026 2026-04-14: 12.53 vs 11.65 (+7.6%), rev 6.70bn vs 6.55bn (+2.3%); outlook reaffirmed; **+3.0%**.
+   - Q4 2025 2026-01-15: 13.16 vs 12.24 (+7.5%), rev 7.01bn vs 6.76bn (+3.7%); 2026 outlook set; **+5.8–5.9%**.
+   Screen: beats 8/8, avg surprise +9.58% (4q), beat→up 87.5%, avg abs move 4.59%, ret_21d −4.9%.
+4. **Trend:** Rev y/y +23.5% Q4'25, +27.0% Q1'26, +30.6% Q2, +19.1% Q3 (7.75bn) — decelerating % but on acquisition-inflated base (HPS/Preqin/GIP). Adj op margin 44.5% Q1 → 45.9% Q2 → 47.8% Q3 2026 (+320bp y/y). Q3: net inflows USD 205bn, AUM USD 15.5trn, organic base-fee growth 11% (9th qtr >5%), ETF inflows USD 135bn (company/call summaries 2026-10-14).
+5. **THE GUIDE:** (a) No EPS/revenue guide; guides tax (~25% Q4), FY G&A mid-single-digit growth, buybacks ≥USD 550m in Q4, long-term organic base-fee growth 5%+ / sustainable 6–8%, margin expansion, 2030 targets. (b) Consensus Q1 2027 EPS ~14.88–14.95 / rev ~7.68bn; FY2026 EPS ~57.6–57.8 / rev ~29.1bn; FY2027 EPS ~64.7 / rev ~32.7bn (Zacks 2026-12-18; Finviz). (c) Forward number needs Q4 rev ~7.95bn (+2.6% q/q, +13.5% y/y) — supported by Dec-8 CFO disclosure: iShares flows USD 555bn thru Nov, ~USD 110bn in Q4 to that date, 30–40% of annual iShares flows typically in Q4, USD 50bn private-credit assets not yet fee-earning. No heroic acceleration implied, but performance fees/private-markets marks are swing items. (d) Guide history last 8q: repeatedly reaffirmed/raised narrative (organic growth, buybacks), no formal cut found; stock rose on 7 of last 8 beats per screen. (e) **Between-quarter constructive update:** CFO Martin Small, Goldman Sachs conference 2026-12-08 — organic growth to hold into 2027, record ETF flows, resilient private credit; BofA target raised to USD 1,446 (press summaries 2026-12-09/10). Segment/FX: private markets + technology mix rising; GAAP EPS noisy from acquisition/comp items (Q3 GAAP 10.57 vs adj 15.93) — headline GAAP miss risk vs adj beat.
+6. **Priced-in:** ret_21d −4.9%, 1m +0.4%, 6m +6.3%, 12m +6.1%, −9.3% vs 52w high (screen; Finnhub high 1,242.12 on 2026-11-05). Fwd P/E 17.2 vs trailing 24.9; 5y avg trailing P/E ~23.5–24.9 — forward multiple looks cheap only if adj EPS growth delivers. Options-implied: not found reliably; screen avg abs 4.59%. Crowded long quality, but not extended into print.
+7. **Moat/AI 9/10:** iShares scale, Aladdin, private markets (HPS/GIP), retirement/OCIO, data/tech — AI is distribution/analytics tailwind, not replacement. −15% gap held 18mo: opportunity absent AUM/flow regime break.
+8. **Print risks:** date uncertainty itself; performance-fee shortfall; private-credit redemption headlines; expense/G&A guide up; GAAP vs adj confusion; 2027 organic-growth guide below 6–8% rhetoric; market-level AUM at quarter-end.
+9. **Scores: beat-likelihood 8, guide-risk 4, priced-in 5.** Verdict: strongest beat/flow setup of the four, gated by unconfirmed report date.
+10. **Plan B** until IR confirms date; closest to Plan A — would flip to A on confirmed date + no run-up into print (ret_21d already negative) with size for ~5% move.
+
+## MS — Morgan Stanley (screen rank 11, price USD 168.21, fwd P/E 12.3)
+
+1. **Date: ESTIMATED, likely BMO 2027-01-14; not company-confirmed in sources found.** MarketChameleon/CME calendar call Jan 14 confirmed (~07:30 ET release, 09:30 call, retrieved 2026-12-14/17); Finviz/Zacks label estimated (Zacks even showed Jan 21 in Nov snapshot); one calendar shows Jan 15. Verify IR. Screen Jan 14 is plausible, not proven.
+2. **Consensus Q4 2026:** EPS USD 2.87–2.92, revenue ~USD 20.0–20.1bn (Finviz 2.87/20.06bn; Public 2.92). Revisions down: Zacks 2.93 on 2026-11-30 → 2.87 now. Whisper: not found. Note consensus basis vs carried-interest recast (below) is unclear — comparability risk.
+3. **Last 4 prints** (as originally reported; Q3 recast EPS 3.08):
+   - Q3 2026 2026-10-14: EPS 3.03 vs 2.93 (+3.4%), rev 20.34bn vs 19.93bn (+2.1%); guide: Q4 tax slightly >Q3, modest NII increase, targets unchanged; **−2.7%**.
+   - Q2 2026 2026-07-15: 3.46 vs 2.93 (+18.1%), rev 21.35bn vs 19.67bn (+8.5%); dividend raised to USD 1.15, USD 20bn buyback reauthorised; **+0.1%** (screen last4 shows −4% for one of middle prints — provider reaction definitions differ; direction: beat not rewarded).
+   - Q1 2026 2026-04-15: 3.43 vs 3.02 (+13.6%), rev 20.58bn vs 19.74bn (+4.3%); outlook reaffirmed; **+4.4%**.
+   - Q4 2025 2026-01-15: 2.68 vs 2.43 (+10.3%), rev 17.89bn vs 17.74bn (+0.8%); 2026 outlook set; **+5.8%**.
+   Screen: beats 8/8, avg surprise +11.18%, beat→up only 62.5%, avg abs move 3.62%, ret_21d −7.2%.
+4. **Trend:** Rev 17.89bn Q4'25 → 20.58 → 21.35 → 20.34bn Q3'26 (+11.6% y/y, −4.7% q/q); EPS 2.68 → 3.43 → 3.46 → 3.03. ROTCE 22.6% Q3 (26.6% Q2); Wealth rev record 9.07bn, pre-tax margin 30.4%, net new assets USD 232bn, fee-based flows USD 80.5bn; Institutional 10.03bn (+18% y/y, equities-led); Investment Mgmt 1.46bn as reported (−12% y/y), recast 1.76bn (company release/supplement 2026-10-14; 8-K 2026-11-20).
+5. **THE GUIDE:** (a) No EPS/rev guide; strategic targets only: ROTCE 20%, Wealth pre-tax margin 30%, efficiency ~70%; near-term steers on tax (FY 22–23%, Q4 slightly above Q3 23.3%) and Wealth NII (modest Q4 increase; expand in 2027 on loan growth). (b) Consensus Q1 2027 EPS 3.55 / rev 22.13bn; FY2026 EPS ~12.8 / rev ~82.4bn; FY2027 EPS ~13.35 / rev ~86.2bn (Zacks 2026-11-30, Finviz). (c) Q1'27 consensus implies strong seasonal rebound (+24% EPS q/q vs Q4 cons.) — normal for MS (Q1'26 3.43) but requires trading/IB staying hot; Q4 cons. rev 20.06bn is below Q1–Q3 run-rate, so Q4 bar is not heroic. (d) Guide history: targets unchanged through 2026; Q3 Wealth NII fell 1.2% q/q despite prior modest-increase steer — small guide miss; no formal cut/raise. Stock fell on last two beats per screen. (e) **Between-quarter change — accounting:** 2026-11-20 8-K, effective 2026-10-01, carried interest now recognised only when significant reversal not probable; retained earnings −USD 719m at 2026-09-30, Q3 EPS recast 3.03→3.08, FY25 EPS 10.21→10.14, Q3 IM rev 1.459→1.760bn. First print on new basis = Q4; lumpy catch-up recognition possible, do not annualise.
+6. **Priced-in:** ret_21d −7.2%, 6m −25.1%, 12m −1.6%, −25.5% vs 52w high — de-rated into print, least priced-in of four. Fwd P/E 12.3, trailing 13.3 (own-history fwd range not found reliably). Options-implied: not found reliably (one low-quality source ±12.2% — disregard); screen avg abs 3.62%. Not crowded; bank-rout de-rating noted in Dec press.
+7. **Moat/AI 8/10:** Wealth scale (USD 8.4trn client assets, ~21m relationships), equities/IB franchise, AI-capex financing pipeline; AI augments advisors/trading, doesn't replace balance sheet/trust. −15% gap held 18mo: opportunity if ROTCE ≥20% and Wealth flows hold; disaster if gap signals credit/trading loss.
+8. **Print risks:** carried-interest recast confusion/catch-up; Wealth NII steer missed again; comp ratio / non-comp +20% y/y in Q3; equities normalisation; IPO-driven net new assets ( >half of Q3) not repeating; provision (USD 148m Q3) rising; same-morning JPM/C/WFC read-across.
+9. **Scores: beat-likelihood 7, guide-risk 5, priced-in 3.** Verdict: cheap, de-rated beat candidate whose beats lately go unrewarded and whose accounting basis just changed.
+10. **Plan B.** Plan A only after IR date confirmation + evidence consensus is on recast basis; otherwise wait for beat+up session.
+
+**Earnings-quality flags (MS):**
+- HIGH_ACCRUALS (accrual ratio 0.0515 screen): **Benign bank-model artefact, with a watch item** — accruals are dominated by trading/derivative/loan balance-sheet growth (assets USD 1.42trn→1.69trn in 9m to 2026-09-30, 10-Q filed 2026-11-05), not receivables stuffing; carried-interest deferral actually reduces accrual aggressiveness.
+- LOW_CASH_CONVERSION (CFO/NI −2.85 screen; 9m operating cash flow −USD 55.9bn vs net income USD 16.1bn, 10-Q): **Benign for a broker-dealer** — operating cash flow swings with trading assets/liabilities, collateral and loan growth, so CFO/NI is not a meaningful quality gauge here; judge via ROTCE, CET1 (14.9% Q3), leverage (Tier 1 leverage 6.0%, SLR 4.8%) instead. Neither flag alone says earnings ahead of cash; leverage-ratio drift is the real monitor.
+
+## BNY — Bank of New York Mellon (screen rank 6, price USD 140.61, fwd P/E 13.5)
+
+1. **Date: CONFIRMED, BMO Fri 2027-01-15**, release ~06:30 ET, call 11:00 ET. Company announcement 2026-08-04 listing 2027 earnings calls (Q4 2026 Jan 15). Matches screen.
+2. **Consensus Q4 2026:** EPS USD 2.34–2.36, revenue USD 5.72–5.73bn (Finviz 2.34/5.72bn; Zacks updated 2026-12-18 2.36/5.73bn). Revisions: Zacks ESP −1.87%; last 30d 0 up / 1 down for quarter, FY 1 up / 2 down — slight negative drift. Whisper: not found.
+3. **Last 4 prints** (adj EPS):
+   - Q3 2026 2026-10-15: 2.37 vs 2.27 (+4.4%; GAAP 2.34), rev 5.68bn vs 5.55bn (+2.3%); FY guide **raised 3rd time**; **+3.2%**.
+   - Q2 2026 2026-07-15: 2.46 vs 2.23 (+10.3%), rev 5.70bn vs 5.40bn (+5.6%); FY guide raised sharply; **+5.1%**.
+   - Q1 2026 2026-04-16: 2.25 vs 1.96 (+14.8%), rev 5.41bn vs 5.18bn (+4.4%); FY guide raised; **+2.2%**.
+   - Q4 2025 2026-01-13: 2.02 vs 1.91 (+5.8%), rev 5.18bn vs 5.14bn (+0.7%); initial 2026 guide + medium-term targets; **+1.9%**.
+   Screen: beats 8/8, avg surprise +9.25%, beat→up 87.5%, avg abs move 3.02% (lowest of four), ret_21d −4.9%.
+4. **Trend:** Rev 5.18bn Q4'25 → 5.41 → 5.70 → 5.68bn Q3'26 (+12% y/y, flat q/q); fee rev 4.08bn (+12% y/y, ~72% of rev), NII 1.42bn (+15% y/y, −2% q/q, NIM 1.43%). Pre-tax margin 38.5% Q3 (39.8% Q2, 36.4% y/y), ROTCE 29.0%, AUC/A ~USD 63.4trn (company release 2026-10-15). Growth accelerating y/y through 2026, sequential plateau at seasonal peak.
+5. **THE GUIDE:** (a) Yes — granular FY guide, no EPS guide: FY26 rev ex-notables mid of +12–13% (market-dependent), NII +15%, expenses ex-notables mid of +7–8%, positive operating leverage nearly 500bp. (b) Consensus Q1 2027 EPS 2.40 / rev 5.72bn; FY26 EPS 9.39 / rev 22.48bn; FY27 EPS 10.39 / rev 23.61bn (Zacks 2026-12-18; Finviz). (c) Guide midpoint implies Q4 rev ~USD 5.75bn / EPS ~2.32 (third-party recap of Oct guide) — consensus 5.72–5.73bn / 2.34–2.36 sits right on it; no unshown acceleration needed, but also no cushion. FY27 cons. rev growth +5% implies sharp deceleration from +12.5% — guide for 2027 at this print is the swing factor. (d) Guide history 2026: Jan rev ~+5%, op lev ≥100bp → Apr ~+6% → Jul +10–11%, ~400bp → Oct mid 12–13%, ~500bp; raised every quarter, stock up on each print (+1.9/+2.2/+5.1/+3.2%). Prior-year (2025) guide path not verified — not found. (e) No between-quarter raise found. Segment: Issuer Services fees +43% y/y Q3 (corporate trust/pass-through), Wealth net new assets USD 48bn; expense guide raised +100bp in Oct on revenue-related costs.
+6. **Priced-in:** ret_21d −4.9%, 1m −0.5%, 6m −3.2%, 12m +26.0%, −14.3% vs 52w high (165.84 on 2026-09-04). Fwd P/E 13.5 vs 5y P/E median ~15.0 (range 9.5–20.0) — mid-history, de-rated from Sep high (stock fell from ~151 on 2026-12-01 to 140.61 on 12-18). Options-implied: not found; screen avg abs 3.02%. Moderately crowded quality, recently de-risked.
+7. **Moat/AI 8/10:** custody/administration scale (USD 62–63trn AUC/A), issuer services, platform/AI deployment; switching costs high, AI is efficiency not replacement. −15% gap held 18mo: opportunity if fee/NII algorithm holds; disaster only on market-level collapse hitting AUC/A fees + deposit flight.
+8. **Print risks:** 2027 guide below FY27 consensus (deceleration optics); NII deposit-margin compression continuing; expense growth outrunning rev (Q3 sequential op lev −184bp); notable items; market-dependent rev guide; buybacks executed at ~USD 160 in Q3 vs current price (capital-allocation optics).
+9. **Scores: beat-likelihood 8, guide-risk 5, priced-in 4.** Verdict: cleanest guide-raise compounder here; risk is 2027 outlook, not Q4 beat.
+10. **Plan B** (default; enter after beat + 2027 guide at/above consensus + up session). Plan A arguable given confirmed date, low avg move and pullback — flip only if sized for guide-disappointment gap and willing to hold through 2027-guide reset.
+
+## Summary scores
+
+| Ticker | Date status | Beat 0–10 | Guide-risk 0–10 | Priced-in 0–10 | Moat 0–10 | Plan |
+|---|---|---:|---:|---:|---:|---|
+| PAYX | Confirmed 2026-12-22 BMO | 6 | 7 | 5 | 7 | B |
+| BLK | Estimated, Jan 14 vs Jan 21 conflict | 8 | 4 | 5 | 9 | B (nearest A) |
+| MS | Estimated 2027-01-14 BMO | 7 | 5 | 3 | 8 | B |
+| BNY | Confirmed 2027-01-15 BMO | 8 | 5 | 4 | 8 | B |
+

@@ -1,0 +1,40 @@
+> Run by: Muse Spark (unknown) — full panel
+
+## Single-pick ballot
+
+- **Top pick:** BNY
+- **Runner-up:** GS
+- **Thesis (3-5 sentences):** BNY is the cleanest setup in the field, not merely a good fundamental candidate: it has beaten 4/4 quarters by an average of 9.2%, raised its FY26 guide at every 2026 print, and been rewarded every time, yet it enters the queue window down 4.9% over 21 days and 14.3% below its 52-week high. Its reaction record is the one I trust most here — 0.88 beat-up rate, average move +2.5%, average absolute move only 3.0%, worst move -2.0% — so the event has historically paid holders without demanding heroic sizing. At 13.5x forward earnings versus a roughly 15.0x five-year median, the multiple is not asking the print to justify perfection. The risk is the initial 2027 outlook, which is why this is a Plan B queue pick to re-verify within 10 days of the confirmed 2027-01-15 print, not a position to carry blindly for 25 days. I explicitly reject the actionable name, PAYX, on setup alone (see ranked ballot): a 0.57 beat-up rate with three of the last four beats sold is a coin flip dressed as a de-rated multiple.
+- **Key evidence from the record:** Beats 4/4 (8/8 over eight quarters), average surprise +9.2%; last four reactions +1.9%, +2.2%, +5.1%, +3.2% — every guide raise was bought. FY26 revenue guide walked from roughly +5% in January to mid of +12-13% in October with operating leverage near 500bp, and consensus Q4 EPS USD 2.34-2.36 on revenue USD 5.72-5.73bn sits right on the guide-implied Q4 (roughly USD 5.75bn / USD 2.32), so no unshown acceleration is required. Ret_21d -4.9% and a fall from roughly USD 151 on 2026-12-01 to USD 140.61 say positioning has already de-risked; the date is company-confirmed BMO 2027-01-15, unlike most of the January queue.
+- **Priced-in risk (THE TRAP):** medium — low for the Q4 beat itself, medium for the 2027 guide. The stock is not extended (negative ret_21d, below its own median multiple, smallest average absolute move in the field), so a normal beat should still be paid, as the last four were. The trap is subtler: FY27 consensus already assumes revenue growth decelerates from roughly +12.5% to +5%, so a 2027 guide that merely confirms deceleration with soft NII or expense language can turn a Q4 beat into a sell-the-guide print. Slight negative estimate drift (ESP -1.87%) is a small warning, not yet a positioning problem.
+- **The guide:** Next-quarter (Q1 2027) consensus is EPS USD 2.40 on revenue USD 5.72bn, and FY27 consensus is EPS USD 10.39 on revenue USD 23.61bn. Run-rate support is real but cushionless: Q3 revenue was USD 5.68bn, fee revenue +12% year on year, NII +15% year on year but -2% sequentially, and the Q4 guide midpoint implies roughly USD 5.75bn — consensus needs the seasonal plateau to hold, not to accelerate. The beat-but-guided-soft loss case: Q4 EPS beats toward USD 2.40+ but management guides 2027 revenue growth below the roughly +5% consensus bridge, NII deposit-margin compression continues, or expense growth (already raised 100bp in October) outruns revenue — the stock then de-rates on 2027 despite the beat, plausibly -3% to -5%, beyond its -2.0% historical worst.
+- **Plan A or Plan B:** Plan B. Plan A (pre-positioning now, 25 days out) pays for a 2027 guide I cannot see, through a bank-week read-across from peers reporting first, for an expected event move of only about 3%. Plan B — re-verify within 10 days of 2027-01-15, then enter after a beat plus a 2027 guide at or above the consensus bridge plus an up session — keeps the reaction record working for me instead of against me; the cost is giving up part of a +3% to +5% gap, which is cheap insurance against the guided-soft case. The same logic rejects Plan A on PAYX tomorrow outright: implied move up to roughly 8% against a 4.1% average absolute move and a 0.57 beat-up rate is negative expectancy pre-print.
+- **Fallback if print disappoints:** Yes, holdable 12-18 months if the disappointment is guide optics rather than franchise damage — custody scale near USD 63trn AUC/A, 38.5% pre-tax margin, 29.0% ROTCE and a 13.5x multiple leave room to compound through a reset year. I would not average down if fee revenue and NII both roll over together, since that breaks the operating-leverage algorithm the setup depends on.
+- **Event scenario:** Beat plus 2027 guide at/above consensus: +3% to +5% (roughly 45% probability). In-line Q4 with an acceptable, decelerating 2027 guide: -1% to +2% (roughly 35%). Miss or beat-but-guided-soft 2027 outlook: -3% to -5% (roughly 20%).
+- **Top risk:** The initial 2027 guide landing below the FY27 consensus bridge (revenue USD 23.61bn / EPS USD 10.39), converting a reliable Q4 beat into a de-rating print.
+- **Conviction (1-10):** 7
+
+## Ranked ballot
+
+1. BNY — rewarded raises, de-risked entry
+2. GS — de-rated, scepticism already priced
+3. BLK — elite record, reward fading
+4. LLY — huge reactions, crowded guide bar
+5. CPAY — paid every beat, at high
+6. PH — serial raiser, raise sold
+7. PFE — bad guide already paid for
+8. MS — cheapest, beats go unrewarded
+9. MA — predictable beat, fully priced
+10. LRCX — violent de-rating, guide unproven
+11. APH — consensus on guide top
+12. IDXX — 42x after repricing print
+13. PAYX — beats sold, implied double history
+14. REGN — run-up paid for one-off
+
+**Top 3 detail:**
+
+1. **BNY (Plan B queue):** Record is 4/4 beats averaging +9.2% with the FY26 guide raised at every 2026 print, and the reaction record is the field's most trustworthy — 0.88 beat-up rate, last four +1.9%/+2.2%/+5.1%/+3.2%, average absolute move 3.0%, worst -2.0%. Guide risk is the 2027 outlook versus FY27 consensus revenue USD 23.61bn, not Q4, where consensus sits on the guide-implied number; priced-in risk is contained with ret_21d -4.9% and 13.5x forward versus a roughly 15.0x median. Rough moves: +3% to +5% on beat-plus-guide, -3% to -5% on guided-soft; enter Plan B after confirmation, re-verifying within 10 days of 2027-01-15.
+2. **GS (Plan B queue):** The biggest beat machine here — 4/4 beats averaging +25.4% — at the most de-rated setup: ret_21d -5.2%, 27.8% below the 52-week high, 11.1x forward versus a roughly 13.6x five-year average, Hold-leaning analysts, and options-implied roughly 3.4% matching the 3.5% average absolute move. But the reaction record is decaying at the peak: a +30-32% EPS beat in Q3 was sold (-1%), beat-up rate is only 0.75, and Q4 consensus demands revenue +27-31% year on year plus an unquantified charitable charge — that is the trap inside the cheap multiple. Rough moves: +4% to +7% if trading/IB holds and 2027 language is constructive, -3% to -5% on beat-and-fall repeat; Plan B, flipping toward A only if the date is IR-confirmed and ret_21d stays negative into the print.
+3. **BLK (Plan B queue):** Fundamentally elite — 4/4 beats averaging +9.6%, 0.88 beat-up rate, average move +3.1%, ret_21d -4.9%, 17.2x forward — but the setup is quietly deteriorating: the Q3 beat of +11.2% earned only +0.7%, estimates have drifted down for 30 days, and the report date itself is conflicted (2027-01-14 versus 2027-01-21, unconfirmed). There is no formal EPS guide to beat, so the print trades on organic base-fee growth rhetoric (6-8% sustainable) and performance fees, where a merely good number can disappoint a crowded quality long. Rough moves: +3% to +6% on a clean flow print, -4% to -6% on soft organic-growth guidance; Plan B until IR confirms the date, re-verify within 10 days.
+
+Left out of the top 10: LRCX, APH, IDXX, PAYX and REGN — each asks me to pay for a guide or multiple the reaction record no longer supports (LRCX last print -12% on a thin beat with guide-risk 8; APH consensus on the guide top at a premium multiple with implied move above history; IDXX 42.1x near highs after a +22% print with implied move roughly half its 11.9% average absolute move; PAYX 0.57 beat-up rate, three of four beats sold, implied up to roughly 8% versus 4.1% history; REGN ret_21d +9.0% and +69% in six months into a print flattered by a one-off USD 1.0bn upfront, with targets at or below price).
