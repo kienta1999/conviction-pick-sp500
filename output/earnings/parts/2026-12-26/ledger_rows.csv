@@ -1,0 +1,12 @@
+date,mode,kind,rank,ticker,price_at_pick,base_target,base_by,bull_target,bull_by,exit_price,thesis,source,bear_target,bear_by,p_bear,p_base,p_bull,ev_price,next_earnings,size_pct,exit_date,exit_reason,event_pred_dir,event_pred_move,event_implied_move
+2026-12-26,earnings,single,1,MS,168.66,195,2027-12,230,2027-12,,Plan B queue only; NO TRADE actionable (0 within 10d); confirmed 2027-01-14 BMO; Gate A1 2 ticks last two beats sold + expected -0.4% inside implied; NO SAFE FALLBACK EV +10.9%,output/earnings/final_pick_2026-12-26.md,128,2027-12,0.25,0.5,0.25,187.0,2027-01-14,,,,down,-0.4,6.3
+2026-12-26,earnings,rank10,1,LLY,1349.81,1500,2027-12,1750,2027-12,,Borda 26 Plan B queue; consensus at guide top FY27 guide event date unconfirmed,output/earnings/final_ranking_2026-12-26.md,950,2027-12,0.3,0.45,0.25,1397.5,2027-02-03,,,,,,
+2026-12-26,earnings,rank10,2,BLK,1142.03,1250,2027-12,1430,2027-12,,Borda 24 Plan B queue; quality compounder date Jan14/21 unconfirmed,output/earnings/final_ranking_2026-12-26.md,890,2027-12,0.3,0.45,0.25,1187.0,2027-01-21,,,,,,
+2026-12-26,earnings,rank10,3,BNY,142.04,156,2027-12,176,2027-12,,Borda 24 Plan B queue; cleanest record FY27 outlook risk confirmed date,output/earnings/final_ranking_2026-12-26.md,112,2027-12,0.28,0.47,0.25,148.68,2027-01-15,,,,,,
+2026-12-26,earnings,rank10,4,MS,168.66,,,,,,Borda 23 Plan B queue single pick; de-rated bar cut last two beats sold,output/earnings/final_ranking_2026-12-26.md,,,,,,,2027-01-14,,,,,,
+2026-12-26,earnings,rank10,5,APH,78.47,,,,,,Borda 22 Plan B queue; orders surge consensus at guide top,output/earnings/final_ranking_2026-12-26.md,,,,,,,2027-01-27,,,,,,
+2026-12-26,earnings,rank10,6,PFE,26.71,,,,,,Borda 18 Plan B queue; guide taken down consensus above guide-implied,output/earnings/final_ranking_2026-12-26.md,,,,,,,2027-02-02,,,,,,
+2026-12-26,earnings,rank10,7,PH,955.7,,,,,,Borda 18 Plan B queue; serial raiser raise spent date split,output/earnings/final_ranking_2026-12-26.md,,,,,,,2027-01-28,,,,,,
+2026-12-26,earnings,rank10,8,LRCX,179.05,,,,,,Borda 16 Plan B queue; halved China legislative guide binary,output/earnings/final_ranking_2026-12-26.md,,,,,,,2027-01-27,,,,,,
+2026-12-26,earnings,rank10,9,MPWR,1435.27,,,,,,Borda 11 Plan B queue; best growth run flag +20.6% trap,output/earnings/final_ranking_2026-12-26.md,,,,,,,2027-02-04,,,,,,
+2026-12-26,earnings,rank10,10,CBOE,373.37,,,,,,Borda 11 Plan B queue; record volumes at target guide cliff,output/earnings/final_ranking_2026-12-26.md,,,,,,,2027-02-05,,,,,,

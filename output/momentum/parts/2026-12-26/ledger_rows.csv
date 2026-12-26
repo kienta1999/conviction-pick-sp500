@@ -1,0 +1,12 @@
+date,mode,kind,rank,ticker,price_at_pick,base_target,base_by,bull_target,bull_by,exit_price,thesis,source,bear_target,bear_by,p_bear,p_base,p_bull,ev_price,next_earnings,size_pct,exit_date,exit_reason,event_pred_dir,event_pred_move,event_implied_move
+2026-12-26,momentum,single,1,AVGO,398.38,520,2027-12,650,2028-06,,USD 186bn non-cancellable RPO demand exceeds supply; dual-source trap flag,output/momentum/final_pick_2026-12-26.md,300,2027-Q4,0.25,0.45,0.3,504.00,2027-03-03,,,,,,
+2026-12-26,momentum,rank10,1,AVGO,398.38,520,2027-12,650,2028-06,,USD 186bn non-cancellable RPO demand exceeds supply; dual-source trap flag,output/momentum/final_ranking_2026-12-26.md,300,2027-Q4,0.25,0.45,0.3,504.00,2027-03-03,,,,,,
+2026-12-26,momentum,rank10,2,MSFT,466.63,580,2027-12,720,2028-06,,Azure demand exceeds supply USD 677bn RPO; capex intensity flag,output/momentum/final_ranking_2026-12-26.md,360,2027-Q4,0.2,0.5,0.3,578.00,2027-01-27,,,,,,
+2026-12-26,momentum,rank10,3,APH,78.47,100,2027-12,125,2028-06,,Record orders 1.19 book-to-bill connector leader; dual-source flag,output/momentum/final_ranking_2026-12-26.md,55,2027-Q4,0.25,0.45,0.3,96.25,2027-01-27,,,,,,
+2026-12-26,momentum,rank10,4,LLY,1349.81,,,,,,GLP-1 leader about 63% US incretin share; price competition flag,output/momentum/final_ranking_2026-12-26.md,,,,,,,2027-02-03,,,,,,
+2026-12-26,momentum,rank10,5,GE,360.12,,,,,,USD 212.1bn RPO engine shortage; rich multiple flag,output/momentum/final_ranking_2026-12-26.md,,,,,,,2027-01-21,,,,,,
+2026-12-26,momentum,rank10,6,META,736.89,,,,,,Ad pricing power impressions and price up; capex drag flag,output/momentum/final_ranking_2026-12-26.md,,,,,,,2027-01-27,,,,,,
+2026-12-26,momentum,rank10,7,HWM,249.84,,,,,,IGT capacity sold out to 2031/32; insourcing deal flag,output/momentum/final_ranking_2026-12-26.md,,,,,,,2027-02-18,,,,,,
+2026-12-26,momentum,rank10,8,VRTX,525.41,,,,,,CF monopoly franchise; single-disease concentration flag,output/momentum/final_ranking_2026-12-26.md,,,,,,,2027-02-11,,,,,,
+2026-12-26,momentum,rank10,9,ANET,234.54,,,,,,AI Ethernet surge USD 8.6bn RPO; Spectrum-X white-box flag,output/momentum/final_ranking_2026-12-26.md,,,,,,,2027-02-09,,,,,,
+2026-12-26,momentum,rank10,10,APP,505.65,,,,,,AI ad auction leader revenue +55%; above target short-report flag,output/momentum/final_ranking_2026-12-26.md,,,,,,,2027-02-10,,,,,,

@@ -1,0 +1,12 @@
+date,mode,kind,rank,ticker,price_at_pick,base_target,base_by,bull_target,bull_by,exit_price,thesis,source,bear_target,bear_by,p_bear,p_base,p_bull,ev_price,next_earnings,size_pct,exit_date,exit_reason,event_pred_dir,event_pred_move,event_implied_move
+2026-12-26,dip,single,1,KLAC,138.60,190,2027-12,220,2028-Q2,,Near-monopoly process control halved on China/WFE fear despite record quarter and guided WFE expansion,output/dip/final_pick_2026-12-26.md,90,2027-Q4,0.25,0.45,0.3,174.00,2027-01-28,,,,,,
+2026-12-26,dip,rank10,1,KLAC,138.60,190,2027-12,220,2028-Q2,,Near-monopoly process control halved on China/WFE fear despite record quarter and guided WFE expansion,output/dip/final_ranking_2026-12-26.md,90,2027-Q4,0.25,0.45,0.3,174.00,2027-01-28,,,,,,
+2026-12-26,dip,rank10,2,KEYS,307.63,380,2027-12,440,2028-Q2,,Record orders and guided 20% growth net cash; trailing valuation rich so EV below guardrail,output/dip/final_ranking_2026-12-26.md,220,2027-Q4,0.3,0.45,0.25,347.00,2027-02-23,,,,,,
+2026-12-26,dip,rank10,3,GOOGL,292.91,370,2027-12,410,2028-Q2,,Cloud doubling and broad moat repriced for capex and negative FCF,output/dip/final_ranking_2026-12-26.md,210,2027-Q4,0.2,0.55,0.25,348.00,2027-02-03,,,,,,
+2026-12-26,dip,rank10,4,VRT,185.55,,,,,,Orders doubled guidance raised thrice multiple halved; AI-capex beta flag,output/dip/final_ranking_2026-12-26.md,,,,,,,2027-02-10,,,,,,
+2026-12-26,dip,rank10,5,MS,168.66,,,,,,Record wealth flows in sector rout at 12.4x forward,output/dip/final_ranking_2026-12-26.md,,,,,,,2027-01-14,,,,,,
+2026-12-26,dip,rank10,6,SCHW,95.54,,,,,,Record asset gathering and NIM expansion; shallow dip,output/dip/final_ranking_2026-12-26.md,,,,,,,2027-01-21,,,,,,
+2026-12-26,dip,rank10,7,ODFL,172.20,,,,,,Best LTL operator yield pricing net cash at peer multiple,output/dip/final_ranking_2026-12-26.md,,,,,,,2027-02-03,,,,,,
+2026-12-26,dip,rank10,8,BKNG,153.00,,,,,,Cheapest quality travel leader; AI and FTC overhangs flagged,output/dip/final_ranking_2026-12-26.md,,,,,,,2027-02-24,,,,,,
+2026-12-26,dip,rank10,9,MU,760.19,,,,,,Sold-out HBM at 3.7x forward; peak-margin trap flag,output/dip/final_ranking_2026-12-26.md,,,,,,,2027-03-24,,,,,,
+2026-12-26,dip,rank10,10,BAC,47.45,,,,,,Guided NII growth at 9.2x; HTM overhang,output/dip/final_ranking_2026-12-26.md,,,,,,,2027-01-15,,,,,,
