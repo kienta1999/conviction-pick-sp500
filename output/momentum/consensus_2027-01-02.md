@@ -1,3 +1,5 @@
+> Run by: Muse Spark (unknown) — full panel
+
 # momentum consensus — as of 2027-01-02 (5 runs: 2026-12-29 → 2027-01-02)
 
 **Consensus top 3:** MSFT, AVGO, LLY

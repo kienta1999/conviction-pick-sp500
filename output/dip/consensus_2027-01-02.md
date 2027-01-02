@@ -1,3 +1,5 @@
+> Run by: Muse Spark (unknown) — full panel
+
 # dip consensus — as of 2027-01-02 (5 runs: 2026-12-29 → 2027-01-02)
 
 **Consensus top 3:** GOOGL, VRT, BKNG
